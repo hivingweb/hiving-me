@@ -12,6 +12,7 @@ Ne jamais casser une de ces adresses sans redirection dans `vercel.json` (voir C
 - https://hiving.me/agence-influence-mode/
 - https://hiving.me/talents/
 - https://hiving.me/cases.html
+- https://hiving.me/glowup/
 - https://hiving.me/talents/shana-b/
 - https://hiving.me/talents/hugo-chassaing/
 - https://hiving.me/talents/ethan-hazard/
