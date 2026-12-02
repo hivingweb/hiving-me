@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-02 · Maxime (avec Claude) · Pied de page de l'accueil : lien « SËNSE · agence social media » vers www.sense.contact (avec suivi utm), à côté de Hiving Food. Aucune page ni URL modifiée.
+
 - 2026-11-30 · Maxime (avec Claude) · Page /glowup/ remplacée par la nouvelle version de Victor (photos et cadrages mis à jour), balises SEO conservées.
 - 2026-11-30 · Maxime (avec Claude) · Nouvelle page hiving.me/glowup/ : casting « Glow Up by Xela » fourni par Victor. Balises SEO et Open Graph ajoutées (image glowup/glowup-xela.jpg), second h1 passé en h2, page ajoutée au sitemap et à docs/urls.md. Le formulaire envoie les candidatures à un script Google Apps Script de Victor ; script.google.com est ajouté au connect-src de la CSP.
 - 2026-11-30 · Maxime (avec Claude) · Ancien site sauvegardé sur la branche sauvegarde/ancien-site (copie de main au 30/11, à ne jamais modifier ni supprimer) avant le lancement du nouveau site par Victor. Nouvelle règle dans CLAUDE.md §7 : une refonte ne remplace que le design et les pages, jamais la data (médias, talents, api, redirections, validations, mentions légales).
