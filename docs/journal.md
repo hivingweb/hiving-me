@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-07 · Maxime (avec Claude) · Lien « SËNSE · agence social media » (même lien et même suivi utm que l'accueil) ajouté au pied de page des 22 autres pages (pages agence, talents), pour aider SËNSE à se positionner sur la recherche « sense ».
+
 - 2026-12-02 · Maxime (avec Claude) · Pied de page de l'accueil : lien « SËNSE · agence social media » vers www.sense.contact (avec suivi utm), à côté de Hiving Food. Aucune page ni URL modifiée.
 
 - 2026-11-30 · Maxime (avec Claude) · Page /glowup/ remplacée par la nouvelle version de Victor (photos et cadrages mis à jour), balises SEO conservées.
