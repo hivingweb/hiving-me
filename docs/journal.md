@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-07 · Maxime (avec Claude) · Formulaires (api/_mail.js) : les espaces du mot de passe d'application Google (SMTP_PASS, affiché par groupes de 4 lettres) sont retirés avant l'envoi. Variables SMTP_USER / SMTP_PASS prévues en variables partagées de l'équipe Vercel, reliées aux 3 sites.
+
 - 2026-12-07 · Maxime (avec Claude) · Lien SËNSE du pied de page (23 pages) : paramètres utm retirés, lien propre vers https://www.sense.contact/ (aucun outil de mesure ne lit les utm sur sense.contact ; un lien propre compte mieux pour le référencement de SËNSE).
 
 - 2026-12-07 · Maxime (avec Claude) · Lien « SËNSE · agence social media » (même lien et même suivi utm que l'accueil) ajouté au pied de page des 22 autres pages (pages agence, talents), pour aider SËNSE à se positionner sur la recherche « sense ».
