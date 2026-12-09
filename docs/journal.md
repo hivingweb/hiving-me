@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : photo de couverture BOSS avec Amandine fournie par Victor (campagnes/media/boss-amandine-cover.webp), sur la page, la carte Campagnes et les projets récents de l'accueil.
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : photos de couverture fournies par Victor pour Tommy Jeans (Noé), adidas (Pablo), Rabanne et Levi's (campagnes/media/*-cover), à la place des captures vidéo. Page Tommy Jeans avec Noé : nouvelle vidéo « Noé × Tommy Jeans UGC V3 » (hiving-me/media/tommy-noe-hd.mp4 sur Vercel Blob, 59 Mo, envoyée à la main par Victor).
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : pages campagne avec la grosse bulle verte de lecture du site Food (clic = vidéo avec le son) au lieu de la lecture muette automatique. Logos des marques sur les cartes de la page Campagnes (en blanc au-dessus du nom, comme la Food ; logos Food repris de hivingfood-fr/campagnes/lg) et au-dessus du titre des pages campagne (campagnes/lg/). Bandeau de l'accueil : 11 grosses marques du CRM ajoutées (Lacoste, Starbucks, Revolut, L'Oréal Paris, Dolce & Gabbana, La Roche-Posay, Gillette, Nesquik, Bolt, Celio, Moulinex). Logos tirés de Wikimedia Commons (Wikidata) et Simple Icons, à valider par Maxime. Pas trouvé de logo propre pour Vichy, Back Market, Make Up For Ever, Innocent, EDF, Betclic, Mixa, Wethenew, CeraVe, Leamo, BforBank, Mon Saint-Lazare, Tommy Jeans, METRO.
