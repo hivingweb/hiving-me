@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : campagne adidas avec Pablo classée PARFUM (carte, page, cartes « D'autres campagnes ») ; logo Leamo rogné (campagnes/lg/leamo.webp) pour avoir la même taille que les autres.
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : logos Leamo (fichier de la fiche Leamo d'Alterfood, trouvé par Victor) et Tommy (drapeau Tommy Hilfiger repris de fr.tommy.com, gardé en couleurs) sur les cartes Campagnes et les pages Leamo et Tommy Jeans. Toutes les campagnes Hiving ont maintenant un logo.
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : logo BOSS remplacé par le seul mot BOSS (logo officiel Hugo Boss 2021 recadré), sur les campagnes et dans le bandeau de l'accueil. Campagnes retirées pour le moment : Wero, Parmigiano Reggiano, Celio × Camaïeu, La Roche-Posay, H&M, METRO (pages, cartes, sitemap, docs/urls.md ; liens « D'autres campagnes » remplacés). Logos ajoutés : CeraVe (site officiel, version d'une couleur), BforBank (site officiel), Saint-Lazare Paris (site du centre, pour Mon Saint-Lazare). Toujours sans logo : Leamo, Tommy Jeans.
