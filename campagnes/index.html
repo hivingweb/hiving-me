@@ -48,6 +48,7 @@ a{color:inherit;text-decoration:none}button{font-family:inherit}
 .cp::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,38,44,.92) 0%,rgba(0,38,44,.4) 38%,rgba(0,38,44,0) 62%),linear-gradient(180deg,rgba(0,38,44,.4) 0%,rgba(0,38,44,0) 22%)}
 .cp .no{position:absolute;left:22px;top:22px;font-size:11px;font-weight:800;letter-spacing:.22em}
 .cp .lo{position:absolute;right:20px;top:18px;height:28px;max-width:44%;object-fit:contain}
+.cp .lgn{display:block;height:24px;width:auto;max-width:55%;object-fit:contain;object-position:left center;margin:0 0 12px;filter:brightness(0) invert(1) drop-shadow(0 2px 6px rgba(0,0,0,.3))}
 .cp .lt{position:absolute;right:20px;top:18px;font-size:10px;font-weight:800;letter-spacing:.16em;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);padding:7px 12px;border-radius:999px}
 .cp .in{position:absolute;left:22px;right:22px;bottom:22px}
 .cp .ty{display:inline-block;padding:5px 11px;border-radius:999px;background:var(--lime);color:var(--petrol);font-size:10px;font-weight:800;letter-spacing:.16em}
@@ -175,58 +176,58 @@ a{color:inherit;text-decoration:none}button{font-family:inherit}
 <div class="fiche" id="fiche" aria-hidden="true"><div class="fc" role="dialog" aria-modal="true" aria-labelledby="fT"><button class="x" id="fx" aria-label="Fermer">×</button><div class="ph"><img id="fI" alt=""></div><div class="tx"><div class="sec-tags" id="fG"></div><h3 id="fT"></h3><div class="who" id="fW"></div><dl id="fD"></dl><div class="kpi" id="fK"></div><div class="acts"><a class="pill lime" href="/#brief">UNE CAMPAGNE COMME ÇA →</a><a class="pill" href="../roster/index.html">VOIR LE ROSTER</a></div></div></div></div>
 <script>
 var C=[
- {u:'gq-stella-artois.html',img:'media/gq-gael.webp',pos:'50% 25%',br:'GQ × Stella Artois',lt:'SOIRÉE',t:'Gaël Monfils',tk:'gael',ty:'ÉVÉNEMENT',p:'sport'},
- {u:'boss-amandine.html',img:'media/boss-amandine-poster.jpg',pos:'50% 30%',br:'BOSS',lt:'PARFUM',t:'Amandine',tk:'amandine',ty:'FILM',p:'lifestyle'},
- {u:'deezer-amandine.html',img:'media/deezer-amandine-mix.webp',pos:'50% 30%',br:'Deezer',lt:'MUSIQUE',t:'Amandine',tk:'amandine',ty:'FILM',p:'lifestyle'},
+ {u:'gq-stella-artois.html',logo:'lg/gq.svg',img:'media/gq-gael.webp',pos:'50% 25%',br:'GQ × Stella Artois',lt:'SOIRÉE',t:'Gaël Monfils',tk:'gael',ty:'ÉVÉNEMENT',p:'sport'},
+ {u:'boss-amandine.html',logo:'lg/boss.svg',img:'media/boss-amandine-poster.jpg',pos:'50% 30%',br:'BOSS',lt:'PARFUM',t:'Amandine',tk:'amandine',ty:'FILM',p:'lifestyle'},
+ {u:'deezer-amandine.html',logo:'lg/deezer.svg',img:'media/deezer-amandine-mix.webp',pos:'50% 30%',br:'Deezer',lt:'MUSIQUE',t:'Amandine',tk:'amandine',ty:'FILM',p:'lifestyle'},
  {u:'cerave-shana.html',img:'media/cerave-shana-poster.jpg',pos:'50% 30%',br:'CeraVe',lt:'SOIN',t:'Shana',tk:'shana',ty:'FILM',p:'lifestyle'},
- {u:'dolce-gabbana-mayer.html',img:'media/mayer-dg-cover.webp',pos:'50% 55%',br:'Dolce & Gabbana',lt:'PARFUM',t:'Mayer',tk:'',ty:'FILM',p:'lifestyle'},
+ {u:'dolce-gabbana-mayer.html',logo:'lg/dolce-gabbana.svg',img:'media/mayer-dg-cover.webp',pos:'50% 55%',br:'Dolce & Gabbana',lt:'PARFUM',t:'Mayer',tk:'',ty:'FILM',p:'lifestyle'},
  {u:'leamo-hugoch.html',img:'media/leamo-cover.webp',pos:'50% 40%',br:'Leamo',lt:'BOISSON',t:'Hugoch',tk:'',ty:'FILM',p:'lifestyle'},
- {u:'cerruti-hugoch.html',img:'media/hugoch-ceruti-poster.jpg',pos:'50% 30%',br:'Cerruti 1881',lt:'PARFUM',t:'Hugoch',tk:'',ty:'FILM',p:'lifestyle'},
- {u:'adidas-pablo.html',img:'media/adidas-pablo-poster.jpg',pos:'50% 30%',br:'adidas',lt:'MODE',t:'Pablo',tk:'pablo',ty:'FILM',p:'collab'},
+ {u:'cerruti-hugoch.html',logo:'lg/cerruti.svg',img:'media/hugoch-ceruti-poster.jpg',pos:'50% 30%',br:'Cerruti 1881',lt:'PARFUM',t:'Hugoch',tk:'',ty:'FILM',p:'lifestyle'},
+ {u:'adidas-pablo.html',logo:'lg/adidas.svg',img:'media/adidas-pablo-poster.jpg',pos:'50% 30%',br:'adidas',lt:'MODE',t:'Pablo',tk:'pablo',ty:'FILM',p:'collab'},
  {u:'bforbank-pablo.html',img:'media/bforbank-pablo-poster.jpg',pos:'50% 30%',br:'BforBank',lt:'FINANCE',t:'Pablo',tk:'pablo',ty:'FILM',p:'collab'},
  {u:'mon-saint-lazare-pablo-aimie.html',img:'media/monsaintlazare-pablo-aimie-poster.jpg',pos:'50% 30%',br:'Mon Saint-Lazare',lt:'SHOPPING',t:'Pablo et Aimie',tk:'pablo',ty:'FILM',p:'collab'},
  {u:'celio-camaieu-aimie-pablo.html',img:'media/celio-camaieu-poster.jpg',pos:'50% 30%',br:'Celio × Camaïeu',lt:'MODE',t:'Aimie et Pablo',tk:'aimie',ty:'FILM',p:'collab'},
- {u:'la-roche-posay-gael-monfils.html',img:'media/laroche-gael-poster.jpg',pos:'50% 30%',br:'La Roche-Posay',lt:'SOIN',t:'Gaël Monfils',tk:'gael',ty:'FILM',p:'collab'},
- {u:'levis-dricecook.html',img:'media/levis-dricecook-poster.jpg',pos:'50% 30%',br:'Levi\'s',lt:'MODE',t:'Dricecook',tk:'drice',ty:'FILM',p:'collab'},
- {u:'wero-matteo.html',img:'media/wero-matteo-poster.jpg',pos:'50% 30%',br:'Wero',lt:'PAIEMENT',t:'Matteo',tk:'matteo',ty:'FILM',p:'collab'},
- {u:'parmigiano-reggiano-matteo.html',img:'media/parmigiano-matteo-poster.jpg',pos:'50% 30%',br:'Parmigiano Reggiano',lt:'FOOD',t:'Matteo',tk:'matteo',ty:'FILM',p:'collab'},
- {u:'rabanne-noe.html',img:'media/rabanne-poster.jpg',pos:'50% 30%',br:'Rabanne',lt:'MODE',t:'Noé',tk:'',ty:'FILM',p:'collab'},
+ {u:'la-roche-posay-gael-monfils.html',logo:'lg/la-roche-posay.svg',img:'media/laroche-gael-poster.jpg',pos:'50% 30%',br:'La Roche-Posay',lt:'SOIN',t:'Gaël Monfils',tk:'gael',ty:'FILM',p:'collab'},
+ {u:'levis-dricecook.html',logo:'lg/levis.svg',img:'media/levis-dricecook-poster.jpg',pos:'50% 30%',br:'Levi\'s',lt:'MODE',t:'Dricecook',tk:'drice',ty:'FILM',p:'collab'},
+ {u:'wero-matteo.html',logo:'lg/wero.svg',img:'media/wero-matteo-poster.jpg',pos:'50% 30%',br:'Wero',lt:'PAIEMENT',t:'Matteo',tk:'matteo',ty:'FILM',p:'collab'},
+ {u:'parmigiano-reggiano-matteo.html',logo:'lg/parmigiano-reggiano.webp',img:'media/parmigiano-matteo-poster.jpg',pos:'50% 30%',br:'Parmigiano Reggiano',lt:'FOOD',t:'Matteo',tk:'matteo',ty:'FILM',p:'collab'},
+ {u:'rabanne-noe.html',logo:'lg/rabanne.svg',img:'media/rabanne-poster.jpg',pos:'50% 30%',br:'Rabanne',lt:'MODE',t:'Noé',tk:'',ty:'FILM',p:'collab'},
  {u:'tommy-jeans-noe.html',img:'media/tommy-noe-1-poster.jpg',pos:'50% 30%',br:'Tommy Jeans',lt:'MODE',t:'Noé',tk:'',ty:'FILM',p:'collab'},
  {u:'tommy-jeans-capsule-noe.html',img:'media/tommy-noe-2-poster.jpg',pos:'50% 30%',br:'Tommy Jeans',lt:'MODE',t:'Noé',tk:'',ty:'FILM',p:'collab'},
- {u:'hm-moana.html',img:'media/hm-moana-poster.jpg',pos:'50% 30%',br:'H&amp;M',lt:'MODE',t:'Moana',tk:'',ty:'FILM',p:'collab'},
+ {u:'hm-moana.html',logo:'lg/hm.svg',img:'media/hm-moana-poster.jpg',pos:'50% 30%',br:'H&amp;M',lt:'MODE',t:'Moana',tk:'',ty:'FILM',p:'collab'},
  {u:'metro-jules.html',img:'media/metro-jules-poster.jpg',pos:'50% 30%',br:'METRO',lt:'FOOD',t:'Jules',tk:'',ty:'FILM',p:'collab'},
- {u:'https://www.hivingfood.fr/campagnes/drice-tui.html',img:'food/drice-tui.webp',pos:'50% 35%',br:'TUI',lt:'VOYAGE',t:'Dricecook',tk:'drice',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/chester-ninja.html',img:'food/chester-ninja.webp',pos:'50% 35%',br:'Ninja',lt:'PRODUIT',t:'Chester Foodies',tk:'chester',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/flo-shayz.html',img:'food/flo-shayz.webp',pos:'50% 35%',br:'Shay’z',lt:'RECETTE',t:'By Flo',tk:'flo',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/swiss-ninja.html',img:'food/swiss-ninja.webp',pos:'50% 35%',br:'Ninja',lt:'PRODUIT',t:'Swiss Fit Cook',tk:'swiss',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/flo-yepoda.html',img:'food/flo-yepoda.webp',pos:'50% 35%',br:'Yepoda',lt:'BEAUTÉ',t:'By Flo',tk:'flo',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/chefologue-amour-boeuf.html',img:'food/chefologue-amour-boeuf.webp',pos:'50% 35%',br:'Amour Bœuf',lt:'RECETTE',t:'Le Chefologue',tk:'chefologue',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/dorian-ninja.html',img:'food/dorian-ninja.webp',pos:'50% 35%',br:'Ninja',lt:'RECETTE DE FÊTES',t:'Dorian',tk:'dorian',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/swiss-more-nutrition.html',img:'food/swiss-more-nutrition.webp',pos:'50% 35%',br:'More Nutrition',lt:'AFFILIATION',t:'Swiss Fit Cook',tk:'swiss',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/qistoh-fiers-de-nos-terres.html',img:'food/qistoh-fiers-de-nos-terres.webp',pos:'50% 35%',br:'Fiers de nos Terres',lt:'RECETTE DE FÊTES',t:'Qistoh',tk:'qistoh',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/swiss-mms.html',img:'food/swiss-mms.webp',pos:'50% 35%',br:'M&M\'s',lt:'RECETTE',t:'Swiss Fit Cook',tk:'swiss',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/chester-leclerc.html',img:'food/chester-leclerc.webp',pos:'50% 35%',br:'E.Leclerc',lt:'RECETTE',t:'Chester Foodies',tk:'chester',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/drice-lidl.html',img:'food/drice-lidl.webp',pos:'50% 35%',br:'Lidl',lt:'PRODUIT',t:'Dricecook',tk:'drice',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/qistoh-metro.html',img:'food/qistoh-metro.webp',pos:'50% 35%',br:'Metro',lt:'RECETTE DE FÊTES',t:'Qistoh',tk:'qistoh',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/dorian-capri-sun.html',img:'food/dorian-capri-sun.webp',pos:'50% 35%',br:'Capri-Sun',lt:'TROMPE-L’ŒIL',t:'Dorian',tk:'dorian',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/qistoh-lidl.html',img:'food/qistoh-lidl.webp',pos:'50% 35%',br:'Lidl',lt:'RECETTE',t:'Qistoh',tk:'qistoh',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/flo-victorinox.html',img:'food/flo-victorinox.webp',pos:'50% 35%',br:'Victorinox',lt:'RECETTE',t:'By Flo',tk:'flo',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/qistoh-ninja.html',img:'food/qistoh-ninja.webp',pos:'50% 35%',br:'Ninja',lt:'RECETTE DE FÊTES',t:'Qistoh',tk:'qistoh',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/dorian-pyrex.html',img:'food/dorian-pyrex.webp',pos:'50% 35%',br:'Pyrex',lt:'RECETTE',t:'Dorian',tk:'dorian',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/swiss-interfel.html',img:'food/swiss-interfel.webp',pos:'50% 35%',br:'Interfel',lt:'RECETTE',t:'Swiss Fit Cook',tk:'swiss',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/andji-harrys.html',img:'food/andji-harrys.webp',pos:'50% 35%',br:'Harry\'s',lt:'RECETTE',t:'Andji',tk:'andji',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/flo-dr-oetker.html',img:'food/flo-dr-oetker.webp',pos:'50% 35%',br:'Dr. Oetker',lt:'LIFESTYLE',t:'By Flo',tk:'flo',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/dorian-nivea.html',img:'food/dorian-nivea.webp',pos:'50% 35%',br:'Nivea',lt:'TROMPE-L’ŒIL',t:'Dorian',tk:'dorian',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/flo-doritos.html',img:'food/flo-doritos.webp',pos:'50% 35%',br:'Doritos',lt:'RECETTE',t:'By Flo',tk:'flo',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/dorian-rowenta.html',img:'food/dorian-rowenta.webp',pos:'50% 35%',br:'Rowenta',lt:'PRODUIT',t:'Dorian',tk:'dorian',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/swiss-mortadella-salamini.html',img:'food/swiss-mortadella-salamini.webp',pos:'50% 35%',br:'Mortadella et Salamini',lt:'RECETTE',t:'Swiss Fit Cook',tk:'swiss',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/flo-dyson.html',img:'food/flo-dyson.webp',pos:'50% 35%',br:'Dyson',lt:'INTÉGRATION',t:'By Flo',tk:'flo',ty:'FOOD',p:'food'},
- {u:'https://www.hivingfood.fr/campagnes/drice-staub.html',img:'food/drice-staub.webp',pos:'50% 35%',br:'Staub',lt:'RECETTE',t:'Dricecook',tk:'drice',ty:'FOOD',p:'food'}
+ {u:'https://www.hivingfood.fr/campagnes/drice-tui.html',logo:'lg/tui.svg',img:'food/drice-tui.webp',pos:'50% 35%',br:'TUI',lt:'VOYAGE',t:'Dricecook',tk:'drice',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/chester-ninja.html',logo:'lg/ninja.webp',img:'food/chester-ninja.webp',pos:'50% 35%',br:'Ninja',lt:'PRODUIT',t:'Chester Foodies',tk:'chester',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/flo-shayz.html',logo:'lg/shayz.webp',img:'food/flo-shayz.webp',pos:'50% 35%',br:'Shay’z',lt:'RECETTE',t:'By Flo',tk:'flo',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/swiss-ninja.html',logo:'lg/ninja.webp',img:'food/swiss-ninja.webp',pos:'50% 35%',br:'Ninja',lt:'PRODUIT',t:'Swiss Fit Cook',tk:'swiss',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/flo-yepoda.html',logo:'lg/yepoda.webp',img:'food/flo-yepoda.webp',pos:'50% 35%',br:'Yepoda',lt:'BEAUTÉ',t:'By Flo',tk:'flo',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/chefologue-amour-boeuf.html',logo:'lg/amour-boeuf.webp',img:'food/chefologue-amour-boeuf.webp',pos:'50% 35%',br:'Amour Bœuf',lt:'RECETTE',t:'Le Chefologue',tk:'chefologue',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/dorian-ninja.html',logo:'lg/ninja.webp',img:'food/dorian-ninja.webp',pos:'50% 35%',br:'Ninja',lt:'RECETTE DE FÊTES',t:'Dorian',tk:'dorian',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/swiss-more-nutrition.html',logo:'lg/more-nutrition.webp',img:'food/swiss-more-nutrition.webp',pos:'50% 35%',br:'More Nutrition',lt:'AFFILIATION',t:'Swiss Fit Cook',tk:'swiss',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/qistoh-fiers-de-nos-terres.html',logo:'lg/fiers-de-nos-terres.webp',img:'food/qistoh-fiers-de-nos-terres.webp',pos:'50% 35%',br:'Fiers de nos Terres',lt:'RECETTE DE FÊTES',t:'Qistoh',tk:'qistoh',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/swiss-mms.html',logo:'lg/mms.webp',img:'food/swiss-mms.webp',pos:'50% 35%',br:'M&M\'s',lt:'RECETTE',t:'Swiss Fit Cook',tk:'swiss',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/chester-leclerc.html',logo:'lg/leclerc.webp',img:'food/chester-leclerc.webp',pos:'50% 35%',br:'E.Leclerc',lt:'RECETTE',t:'Chester Foodies',tk:'chester',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/drice-lidl.html',logo:'lg/lidl.svg',img:'food/drice-lidl.webp',pos:'50% 35%',br:'Lidl',lt:'PRODUIT',t:'Dricecook',tk:'drice',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/qistoh-metro.html',logo:'lg/metro.webp',img:'food/qistoh-metro.webp',pos:'50% 35%',br:'Metro',lt:'RECETTE DE FÊTES',t:'Qistoh',tk:'qistoh',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/dorian-capri-sun.html',logo:'lg/capri-sun.webp',img:'food/dorian-capri-sun.webp',pos:'50% 35%',br:'Capri-Sun',lt:'TROMPE-L’ŒIL',t:'Dorian',tk:'dorian',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/qistoh-lidl.html',logo:'lg/lidl.svg',img:'food/qistoh-lidl.webp',pos:'50% 35%',br:'Lidl',lt:'RECETTE',t:'Qistoh',tk:'qistoh',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/flo-victorinox.html',logo:'lg/victorinox.webp',img:'food/flo-victorinox.webp',pos:'50% 35%',br:'Victorinox',lt:'RECETTE',t:'By Flo',tk:'flo',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/qistoh-ninja.html',logo:'lg/ninja.webp',img:'food/qistoh-ninja.webp',pos:'50% 35%',br:'Ninja',lt:'RECETTE DE FÊTES',t:'Qistoh',tk:'qistoh',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/dorian-pyrex.html',logo:'lg/pyrex.webp',img:'food/dorian-pyrex.webp',pos:'50% 35%',br:'Pyrex',lt:'RECETTE',t:'Dorian',tk:'dorian',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/swiss-interfel.html',logo:'lg/interfel.webp',img:'food/swiss-interfel.webp',pos:'50% 35%',br:'Interfel',lt:'RECETTE',t:'Swiss Fit Cook',tk:'swiss',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/andji-harrys.html',logo:'lg/harrys.webp',img:'food/andji-harrys.webp',pos:'50% 35%',br:'Harry\'s',lt:'RECETTE',t:'Andji',tk:'andji',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/flo-dr-oetker.html',logo:'lg/dr-oetker.webp',img:'food/flo-dr-oetker.webp',pos:'50% 35%',br:'Dr. Oetker',lt:'LIFESTYLE',t:'By Flo',tk:'flo',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/dorian-nivea.html',logo:'lg/nivea.webp',img:'food/dorian-nivea.webp',pos:'50% 35%',br:'Nivea',lt:'TROMPE-L’ŒIL',t:'Dorian',tk:'dorian',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/flo-doritos.html',logo:'lg/doritos.webp',img:'food/flo-doritos.webp',pos:'50% 35%',br:'Doritos',lt:'RECETTE',t:'By Flo',tk:'flo',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/dorian-rowenta.html',logo:'lg/rowenta.webp',img:'food/dorian-rowenta.webp',pos:'50% 35%',br:'Rowenta',lt:'PRODUIT',t:'Dorian',tk:'dorian',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/swiss-mortadella-salamini.html',logo:'lg/mortadella-salamini.webp',img:'food/swiss-mortadella-salamini.webp',pos:'50% 35%',br:'Mortadella et Salamini',lt:'RECETTE',t:'Swiss Fit Cook',tk:'swiss',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/flo-dyson.html',logo:'lg/dyson.webp',img:'food/flo-dyson.webp',pos:'50% 35%',br:'Dyson',lt:'INTÉGRATION',t:'By Flo',tk:'flo',ty:'FOOD',p:'food'},
+ {u:'https://www.hivingfood.fr/campagnes/drice-staub.html',logo:'lg/staub.webp',img:'food/drice-staub.webp',pos:'50% 35%',br:'Staub',lt:'RECETTE',t:'Dricecook',tk:'drice',ty:'FOOD',p:'food'}
 ];
 var TY=['TOUTES'];C.forEach(function(c){if(TY.indexOf(c.ty)<0)TY.push(c.ty)});
 document.getElementById('flt').innerHTML=TY.map(function(t,i){return '<button class="'+(i?'':'on')+'" data-t="'+t+'">'+t+'</button>'}).join('');
 function pad(i){return (i<9?'0':'')+(i+1)}
-document.getElementById('wall').innerHTML=C.map(function(c,i){return '<a class="cp" href="'+(c.u||'#')+'" data-i="'+i+'" data-t="'+c.ty+'"><img class="ph" src="'+c.img+'" style="object-position:'+c.pos+'" alt="'+c.br+' avec '+c.t+'" loading="lazy">'+(c.logo?'<img class="lo" src="'+c.logo+'" alt="">':'<span class="lt">'+c.lt+'</span>')+'<div class="in"><span class="ty">'+c.ty+'</span><h3>'+c.br+'</h3><span class="who">'+(c.tk?'<img src="../roster/m/'+c.tk+'.webp" alt="">':'')+'avec '+c.t+'</span>'+(c.k?'<span class="k">'+c.k+'</span>':'')+'</div><span class="op" aria-hidden="true">↗</span></a>'}).join('');
+document.getElementById('wall').innerHTML=C.map(function(c,i){return '<a class="cp" href="'+(c.u||'#')+'" data-i="'+i+'" data-t="'+c.ty+'"><img class="ph" src="'+c.img+'" style="object-position:'+c.pos+'" alt="'+c.br+' avec '+c.t+'" loading="lazy">'+'<span class="lt">'+c.lt+'</span>'+'<div class="in">'+(c.logo?'<img class="lgn" src="'+c.logo+'" alt="" loading="lazy">':'')+'<span class="ty">'+c.ty+'</span><h3>'+c.br+'</h3><span class="who">'+(c.tk?'<img src="../roster/m/'+c.tk+'.webp" alt="">':'')+'avec '+c.t+'</span>'+(c.k?'<span class="k">'+c.k+'</span>':'')+'</div><span class="op" aria-hidden="true">↗</span></a>'}).join('');
 document.getElementById('flt').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(this.children,function(x){x.classList.toggle('on',x===b)});var t=b.dataset.t;document.querySelectorAll('.cp').forEach(function(c){c.classList.toggle('off',!(t==='TOUTES'||c.dataset.t===t))})});
 var F=document.getElementById('fiche');
 document.getElementById('wall').addEventListener('click',function(e){var a=e.target.closest('.cp');if(!a)return;var c=C[+a.dataset.i];if(c.u)return;e.preventDefault();

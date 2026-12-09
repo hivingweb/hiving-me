@@ -237,6 +237,8 @@ a.cn:hover,a.cw:hover{transform:translateY(-2px)}
 .cv-gal.g4 .gp.wd{grid-column:span 2;grid-row:span 1}
 .cv-gal.g4 .gp img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
 @media (max-width:900px){.cv-gal.g4{display:flex;gap:10px}.cv-gal.g4 .gp{flex:0 0 auto}.cv-gal.g4 .gp img{height:380px;width:214px}.cv-gal.g4 .gp.wd img{width:300px;height:380px}}
+.big-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border:0;padding:0;background:linear-gradient(0deg,rgba(0,38,44,.45),rgba(0,38,44,0) 45%);cursor:pointer;transition:opacity .3s}.big-play span{display:flex;align-items:center;justify-content:center;width:78px;height:78px;border-radius:50%;background:var(--lime);box-shadow:0 14px 30px rgba(0,0,0,.2);transition:transform .25s}.big-play:hover span{transform:scale(1.07)}.big-play svg{width:28px;height:28px;margin-left:5px;fill:var(--petrol)}.cv-f.on .big-play{opacity:0;pointer-events:none}.cv-f .cv-snd{display:none}.cv-f.on .cv-snd{display:inline-flex}
+.blg{display:inline-block;height:30px;margin:6px 0 4px;background:var(--petrol);-webkit-mask:var(--m) left center/contain no-repeat;mask:var(--m) left center/contain no-repeat}.blg img{height:100%;width:auto;visibility:hidden;display:block}
 </style><link rel="canonical" href="https://hiving.me/campagnes/levis-dricecook.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hiving">
@@ -260,9 +262,10 @@ a.cn:hover,a.cw:hover{transform:translateY(-2px)}
 <main class="cv">
  <a class="back" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg> TOUTES LES CAMPAGNES</a>
  <div class="cv-g">
-  <div class="cv-m"><div class="cv-f"><video id="vid" src="https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/levis-dricecook.mp4" poster="media/levis-dricecook-poster.jpg" autoplay muted loop playsinline preload="metadata"></video><button class="cv-snd" id="snd" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg><span>ACTIVER LE SON</span></button></div></div>
+  <div class="cv-m"><div class="cv-f"><video id="vid" src="https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/levis-dricecook.mp4" poster="media/levis-dricecook-poster.jpg" playsinline preload="metadata"></video><button class="big-play" id="play" type="button" aria-label="Lire la vidéo"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.9l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z"/></svg></span></button><button class="cv-snd" id="snd" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg><span>ACTIVER LE SON</span></button></div></div>
   <div class="cv-t">
    <div class="sec-tags"><span class="tg lime">FILM MODE</span><span class="tg navy">COLLAB</span></div>
+   <span class="blg" aria-hidden="true" style="--m:url(lg/levis.svg)"><img src="lg/levis.svg" alt=""></span>
    <h1>Levi's</h1>
    <div class="cnets"><a class="cw" href="../talents/drice.html"><img src="../t/drice.webp" alt="">Dricecook</a></div>
    <p class="cv-s">Une journée en Levi's.</p>
@@ -291,7 +294,11 @@ a.cn:hover,a.cw:hover{transform:translateY(-2px)}
   <div class="ft-bot"><span>© 2026 Hiving. Tous droits réservés.</span><div><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Politique de confidentialité</a></div></div>
  </div>
 </footer><script id="camp-js">addEventListener('scroll',function(){document.getElementById('top').classList.toggle('sc',scrollY>10)},{passive:true});
-(function(){var v=document.getElementById('vid'),b=document.getElementById('snd');if(!v||!b)return;b.onclick=function(){v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play()}b.classList.toggle('on',!v.muted);b.setAttribute('aria-pressed',v.muted?'false':'true');b.querySelector('span').textContent=v.muted?'ACTIVER LE SON':'COUPER LE SON'}})();
+(function(){var v=document.getElementById('vid'),b=document.getElementById('snd'),pl=document.getElementById('play');if(!v||!b||!pl)return;var f=v.parentNode;}
+ . q{function ui(){b.classList.toggle('on',!v.muted);b.setAttribute('aria-pressed',v.muted?'false':'true');b.querySelector('span').textContent=v.muted?'ACTIVER LE SON':'COUPER LE SON'}}
+ . q{function go(){v.muted=false;var p=v.play();if(p&&p.catch)p.catch(function(){v.muted=true;v.play()});f.classList.add('on');ui()}}
+ . q{pl.onclick=go;v.onclick=function(){if(v.paused){v.play()}else{v.pause();f.classList.remove('on')}};v.onended=function(){f.classList.remove('on')};}
+ . q{b.onclick=function(){v.muted=!v.muted;ui()};ui()})();
 (function(){var L=document.getElementById('lb');if(!L)return;var I=L.querySelector('img');function c(){L.classList.remove('on');L.setAttribute('aria-hidden','true')}document.querySelectorAll('.gp').forEach(function(g){g.onclick=function(){I.src=g.dataset.src;L.classList.add('on');L.setAttribute('aria-hidden','false')}});L.onclick=c;addEventListener('keydown',function(e){if(e.key==='Escape')c()})})()</script><script id="acc">/* titres en capitales avec accents ou cedille, un peu plus d air entre les lignes pour que rien ne se touche */(function(){function run(){document.querySelectorAll("h1,h2,h3").forEach(function(e){var c=getComputedStyle(e);if(c.textTransform!=="uppercase")return;if(!/[àâäéèêëîïôöùûüçœ]/i.test(e.textContent))return;var fs=parseFloat(c.fontSize),lh=parseFloat(c.lineHeight);if(lh/fs<1.02)e.style.lineHeight="1.02"})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run()})();</script><!-- ===== flèches du site : uniquement le petit chevron, sans tige (commun à toutes les pages) ===== -->
 <style id="chv-css">svg.chv{position:static!important;display:inline-block!important;width:1em!important;height:1em!important;margin:0!important;vertical-align:-.15em;fill:none!important;stroke:currentColor!important;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;animation:none!important;flex:none;overflow:visible}svg.chv path{fill:none!important;stroke:currentColor!important;stroke-width:2.6!important;stroke-dasharray:none!important}</style>
 <script id="chv">
