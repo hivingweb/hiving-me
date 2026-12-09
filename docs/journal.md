@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : les 5 vidéos des pages campagne (CeraVe, Deezer, Cerruti, Leamo, Dolce & Gabbana) pointent directement vers Vercel Blob, dossier hiving-me/media/ (dossier déjà existant), au lieu de campagnes/media/. Fichiers à envoyer par Victor, liste dans docs/medias.md.
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : campagnes Gaël & Friends, BOSS, Krups et Captain Morgan retirées (page Campagnes, projets récents de l'accueil, blocs « D'autres campagnes » complétés à 3 cartes) ; pages campagnes/gael-and-friends-roland-garros.html et campagnes/boss-amandine.html supprimées (jamais en ligne, pas de redirection), sitemap, docs/urls.md et docs/medias.md à jour. Numéros « N° » retirés des cartes de la page Campagnes. Les logos Krups et Boss de la bande des marques et les mentions de marques dans les textes restent.
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : page Campagnes, ajout des 27 campagnes food déjà publiées sur hivingfood.fr (filtre « FOOD »), chaque carte renvoie vers sa page sur www.hivingfood.fr/campagnes/ ; photos reprises du dépôt hivingfood-fr dans campagnes/food/ (1,7 Mo). Krups, déjà présente, n'est pas doublée.

@@ -45,12 +45,12 @@ Originaux : sauvegarde OVH du 2026-11-09 sur le Mac de Maxime.
 
 ## Vidéos des campagnes du nouveau site (2026-12-09, à envoyer)
 
-Pages `campagnes/*.html` (branche modif/nouveau-site). À envoyer à la main par Victor sur Vercel Blob, sous le même chemin, pour que la redirection `.mp4` de `vercel.json` les trouve. Tant qu’lles ne sont pas envoyées, les pages campagne affichent l’image d’ttente sans vidéo. Originaux dans le dossier `hiving-nouveau-site/campagnes/media/` de Victor.
+Pages `campagnes/*.html` (branche modif/nouveau-site). À envoyer à la main par Victor sur Vercel Blob, dans le dossier hiving-me/media/ (les pages campagne pointent directement vers ces adresses). Tant qu’lles ne sont pas envoyées, les pages campagne affichent l’image d’ttente sans vidéo. Originaux dans le dossier `hiving-nouveau-site/campagnes/media/` de Victor.
 
 | Taille | Chemin | Adresse Blob attendue |
 |---|---|---|
-| 14.0 Mo | `campagnes/media/cerave-shana-hd.mp4` | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/campagnes/media/cerave-shana-hd.mp4 |
-| 11.1 Mo | `campagnes/media/deezer-amandine-hd.mp4` | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/campagnes/media/deezer-amandine-hd.mp4 |
-| 7.2 Mo | `campagnes/media/hugoch-ceruti-hd.mp4` | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/campagnes/media/hugoch-ceruti-hd.mp4 |
-| 8.7 Mo | `campagnes/media/leamo-hugoch-hd.mp4` | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/campagnes/media/leamo-hugoch-hd.mp4 |
-| 3.8 Mo | `campagnes/media/mayer-dg-hd.mp4` | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/campagnes/media/mayer-dg-hd.mp4 |
+| 14.0 Mo | `media/cerave-shana-hd.mp4` (dans Blob) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/cerave-shana-hd.mp4 |
+| 11.1 Mo | `media/deezer-amandine-hd.mp4` (dans Blob) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/deezer-amandine-hd.mp4 |
+| 7.2 Mo | `media/hugoch-ceruti-hd.mp4` (dans Blob) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/hugoch-ceruti-hd.mp4 |
+| 8.7 Mo | `media/leamo-hugoch-hd.mp4` (dans Blob) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/leamo-hugoch-hd.mp4 |
+| 3.8 Mo | `media/mayer-dg-hd.mp4` (dans Blob) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/mayer-dg-hd.mp4 |
