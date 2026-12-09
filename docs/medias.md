@@ -51,6 +51,6 @@ Pages `campagnes/*.html` (branche modif/nouveau-site). À envoyer à la main par
 |---|---|---|
 | 14.0 Mo | `media/cerave-shana-hd.mp4` (dans Blob) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/cerave-shana-hd.mp4 |
 | 11.1 Mo | `media/deezer-amandine-hd.mp4` (dans Blob) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/deezer-amandine-hd.mp4 |
-| 7.2 Mo | `media/hugoch-ceruti-hd.mp4` (dans Blob) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/hugoch-ceruti-hd.mp4 |
+| 7.5 Mo | `media/cerruti-hugo.mp4` (dans Blob, vidéo déjà présente) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/cerruti-hugo.mp4 |
 | 8.7 Mo | `media/leamo-hugoch-hd.mp4` (dans Blob) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/leamo-hugoch-hd.mp4 |
 | 3.8 Mo | `media/mayer-dg-hd.mp4` (dans Blob) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/mayer-dg-hd.mp4 |
