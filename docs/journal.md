@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : campagne BOSS avec Amandine remise (page campagnes/boss-amandine.html, page Campagnes, projets récents de l'accueil, sitemap, docs/urls.md) ; vidéo lue depuis Vercel Blob (hiving-me/media/boss-amandine-hd.mp4).
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : vidéos des campagnes envoyées par Victor sur Vercel Blob (hiving-me/media/) ; la page Cerruti lit cerruti-hugo.mp4, vidéo déjà présente sur Blob.
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : les 5 vidéos des pages campagne (CeraVe, Deezer, Cerruti, Leamo, Dolce & Gabbana) pointent directement vers Vercel Blob, dossier hiving-me/media/ (dossier déjà existant), au lieu de campagnes/media/. Fichiers à envoyer par Victor, liste dans docs/medias.md.

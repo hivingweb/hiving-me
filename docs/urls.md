@@ -44,6 +44,7 @@ Ne jamais casser une de ces adresses sans redirection dans `vercel.json` (voir C
 - https://hiving.me/talents/vincent.html
 - https://hiving.me/talents/xela.html
 - https://hiving.me/campagnes/
+- https://hiving.me/campagnes/boss-amandine.html
 - https://hiving.me/campagnes/cerave-shana.html
 - https://hiving.me/campagnes/cerruti-hugoch.html
 - https://hiving.me/campagnes/deezer-amandine.html
