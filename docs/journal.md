@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : filtres (TOUTES, ÉVÉNEMENT, FILM, FOOD) masqués pour le moment sur la page Campagnes (attribut hidden, à retirer pour les remettre). Les campagnes de cette page et les projets de l'accueil sont mélangés au hasard à chaque visite.
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : mise en page pour les vidéos horizontales sur les pages campagne (vidéo en 16:9 sur toute la largeur, texte en dessous). Elle s'active toute seule quand la vidéo est horizontale ; Deezer (1280×720) l'a d'office. Les 8 autres vidéos sont verticales.
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : page Rabanne avec Noé réécrite d'après le bon brief, fourni par Victor (One Million en carte blanche, et non Million Gold Elixir). Titre, sous-titre, textes et description Google. La validation de script par la marque n'est pas reprise sur le site. Livrables inchangés (1 TikTok).

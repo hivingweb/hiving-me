@@ -759,6 +759,7 @@ var P=[
 {u:'campagnes/adidas-pablo.html',img:'campagnes/media/adidas-pablo-cover.jpg',pos:'50% 30%',br:'adidas Vibes',lt:'PARFUM',t:'Pablo',ti:'t/pablo.webp',tag:'FILM'},
 {u:'campagnes/rabanne-noe.html',img:'campagnes/media/rabanne-cover.webp',pos:'50% 50%',br:'Rabanne',lt:'PARFUM',t:'Noé',tag:'FILM'}];
 function card(x){return '<a class="pj" href="'+(x.u||'campagnes/index.html')+'"><img class="ph" src="'+x.img+'" style="object-position:'+x.pos+'" alt="'+x.br+' avec '+x.t+'" loading="lazy">'+(x.logo?'<img class="lo" src="'+x.logo+'" alt="">':'<span class="lo-t">'+x.lt+'</span>')+'<div class="pin"><span class="tag">'+x.tag+'</span><b class="br">'+x.br+'</b><span class="who">'+(x.ti?'<img src="'+x.ti+'" alt="">':'')+'avec '+x.t+'</span>'+(x.k?'<span class="kpi">'+x.k+'</span>':'')+'</div></a>'}
+for(var i_=P.length-1;i_>0;i_--){var j_=Math.floor(Math.random()*(i_+1)),t_=P[i_];P[i_]=P[j_];P[j_]=t_}
 var r=document.getElementById('prail');r.innerHTML=P.map(card).join('');
 var pv=document.querySelector('.pjs .prev'),nx=document.querySelector('.pjs .next');
 function step(){var c=r.querySelector('.pj');return c?c.offsetWidth+18:340}

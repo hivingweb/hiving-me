@@ -150,7 +150,7 @@ a{color:inherit;text-decoration:none}button{font-family:inherit}
  <h1>Ce qu’on a fait<br>avec les <span>marques.</span></h1>
  <p class="sec-s">Des campagnes pensées avec nos talents.</p>
  <p class="sec-p">De l’idée au tournage, jusqu’à la diffusion. Cliquez sur une campagne pour la découvrir.</p>
- <div class="flt" id="flt"></div>
+ <div class="flt" id="flt" hidden></div>
 </section>
 <div class="kp"><div><b>+500</b><span>MARQUES ACCOMPAGNÉES</span></div><div><b>28</b><span>TALENTS EN EXCLUSIVITÉ</span></div></div>
 
@@ -214,6 +214,7 @@ var C=[
  {u:'https://www.hivingfood.fr/campagnes/flo-dyson.html',logo:'lg/dyson.webp',img:'food/flo-dyson.webp',pos:'50% 35%',br:'Dyson',lt:'INTÉGRATION',t:'By Flo',tk:'flo',ty:'FOOD',p:'food'},
  {u:'https://www.hivingfood.fr/campagnes/drice-staub.html',logo:'lg/staub.webp',img:'food/drice-staub.webp',pos:'50% 35%',br:'Staub',lt:'RECETTE',t:'Dricecook',tk:'drice',ty:'FOOD',p:'food'}
 ];
+for(var i_=C.length-1;i_>0;i_--){var j_=Math.floor(Math.random()*(i_+1)),t_=C[i_];C[i_]=C[j_];C[j_]=t_}
 function lgh(i){var r=i.naturalWidth/i.naturalHeight||1;i.style.setProperty('--h',Math.max(14,Math.min(22,22*Math.pow(r,-.28))).toFixed(1)+'px')}
 var TY=['TOUTES'];C.forEach(function(c){if(TY.indexOf(c.ty)<0)TY.push(c.ty)});
 document.getElementById('flt').innerHTML=TY.map(function(t,i){return '<button class="'+(i?'':'on')+'" data-t="'+t+'">'+t+'</button>'}).join('');
