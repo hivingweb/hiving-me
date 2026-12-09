@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : les 27 campagnes Hiving Food de la page Campagnes ont maintenant leur page sur hiving.me (campagnes/<nom>.html, même contenu que sur hivingfood.fr). Vidéos lues depuis le Blob hivingfood-fr (rien de nouveau à envoyer), posters copiés dans campagnes/p/, logos dans campagnes/lg/. Lien canonique vers la page hivingfood.fr (pas de contenu en double pour Google), donc pas ajoutées au sitemap. « D'autres campagnes » refait sur les 37 pages (Hiving et Food mélangées). Krups (Dorian) n'était pas dans la liste, pas importée. Filtres vraiment masqués (display:none).
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : filtres (TOUTES, ÉVÉNEMENT, FILM, FOOD) masqués pour le moment sur la page Campagnes (attribut hidden, à retirer pour les remettre). Les campagnes de cette page et les projets de l'accueil sont mélangés au hasard à chaque visite.
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : mise en page pour les vidéos horizontales sur les pages campagne (vidéo en 16:9 sur toute la largeur, texte en dessous). Elle s'active toute seule quand la vidéo est horizontale ; Deezer (1280×720) l'a d'office. Les 8 autres vidéos sont verticales.
