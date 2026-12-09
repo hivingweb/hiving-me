@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : campagnes retirées pour le moment, à revoir plus tard : BforBank, Mon Saint-Lazare, Tommy Jeans (les deux pages). Pages, cartes, sitemap, docs/urls.md, posters et logos qui ne servaient qu'à elles ; liens « D'autres campagnes » remplacés. La vidéo tommy-noe-hd.mp4 n'est donc plus à envoyer pour l'instant.
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : bouton « DÉCOUVRIR NOS CAMPAGNES » dans la section 03 de l'accueil (Ce qu'on a fait avec les marques), vers la page Campagnes, comme le bouton du roster.
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : logo Nesquik du bandeau de l'accueil corrigé (fond blanc retiré, il faisait un bloc plein), fichier mq/nesquik-v2.svg.
