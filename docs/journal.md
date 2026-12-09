@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : 13 pages campagne ajoutées pour les collabs déjà publiées sur l'ancien site (adidas, BforBank, Mon Saint-Lazare, Celio × Camaïeu avec Pablo et Aimie ; La Roche-Posay avec Gaël Monfils ; Levi's avec Dricecook ; Wero et Parmigiano Reggiano avec Matteo ; Rabanne et Tommy Jeans x2 avec Noé ; H&M avec Moana ; METRO avec Jules), cartes sur la page Campagnes, sitemap et docs/urls.md. Vidéos déjà sur Vercel Blob (hiving-me/media/), images tirées des vidéos dans campagnes/media/*-poster.jpg. Kaporal laissé de côté à la demande de Victor. Textes courts repris de l'ancien site, à valider par Maxime.
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : campagne BOSS avec Amandine remise (page campagnes/boss-amandine.html, page Campagnes, projets récents de l'accueil, sitemap, docs/urls.md) ; vidéo lue depuis Vercel Blob (hiving-me/media/boss-amandine-hd.mp4).
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : vidéos des campagnes envoyées par Victor sur Vercel Blob (hiving-me/media/) ; la page Cerruti lit cerruti-hugo.mp4, vidéo déjà présente sur Blob.
