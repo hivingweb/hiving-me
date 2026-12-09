@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : logo Nesquik du bandeau de l'accueil corrigé (fond blanc retiré, il faisait un bloc plein), fichier mq/nesquik-v2.svg.
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : livrables des 5 campagnes (BOSS, CeraVe, Cerruti, adidas Vibes, Rabanne) affichés dans une carte « LES LIVRABLES », comme la carte « LE FORMAT » des pages campagne Hiving Food.
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : nouvelle photo d'Aimie (fournie par Victor), recadrée en 3:4, 900×1200 (roster/m/aimie-v2.webp et t/aimie-v2.webp), partout où l'ancienne était utilisée.
