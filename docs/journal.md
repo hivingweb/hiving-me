@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : page Rabanne avec Noé réécrite d'après le bon brief, fourni par Victor (One Million en carte blanche, et non Million Gold Elixir). Titre, sous-titre, textes et description Google. La validation de script par la marque n'est pas reprise sur le site. Livrables inchangés (1 TikTok).
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : « en exclusivité » retiré des 28 pages talent (étiquette EN EXCLUSIVITÉ, phrase « En exclusivité chez Hiving » devenue « Hiving l'accompagne au quotidien… », description Google). Le reste du site non touché.
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : pages talent Gaël et Pablo, « D'autres talents du pôle sport » devient « D'autres talents de l'agence » (le pôle sport n'a que deux talents, les cartes montrent aussi des talents lifestyle).
