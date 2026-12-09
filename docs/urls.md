@@ -27,7 +27,6 @@ Ne jamais casser une de ces adresses sans redirection dans `vercel.json` (voir C
 - https://hiving.me/talents/ethan.html
 - https://hiving.me/talents/flo.html
 - https://hiving.me/talents/gael.html
-- https://hiving.me/talents/index.html
 - https://hiving.me/talents/julios.html
 - https://hiving.me/talents/kilian.html
 - https://hiving.me/talents/lola.html

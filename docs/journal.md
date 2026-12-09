@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : contrôle complet avant mise en ligne (84 pages testées sur l'aperçu en largeur téléphone et ordinateur, 3 224 liens internes, 38 vidéos, anciennes adresses redirigées). Deux corrections : logos du pied de page des pages 404, mentions légales et confidentialité en chemin absolu (/grp/, sans changer aucun texte), et /talents/index.html retirée du sitemap et de docs/urls.md car elle redirige vers /roster/. Formulaire de brief non testé par un envoi réel.
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : les 27 campagnes Hiving Food de la page Campagnes ont maintenant leur page sur hiving.me (campagnes/<nom>.html, même contenu que sur hivingfood.fr). Vidéos lues depuis le Blob hivingfood-fr (rien de nouveau à envoyer), posters copiés dans campagnes/p/, logos dans campagnes/lg/. Lien canonique vers la page hivingfood.fr (pas de contenu en double pour Google), donc pas ajoutées au sitemap. « D'autres campagnes » refait sur les 37 pages (Hiving et Food mélangées). Krups (Dorian) n'était pas dans la liste, pas importée. Filtres vraiment masqués (display:none).
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : filtres (TOUTES, ÉVÉNEMENT, FILM, FOOD) masqués pour le moment sur la page Campagnes (attribut hidden, à retirer pour les remettre). Les campagnes de cette page et les projets de l'accueil sont mélangés au hasard à chaque visite.
