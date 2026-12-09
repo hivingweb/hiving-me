@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : mise en page pour les vidéos horizontales sur les pages campagne (vidéo en 16:9 sur toute la largeur, texte en dessous). Elle s'active toute seule quand la vidéo est horizontale ; Deezer (1280×720) l'a d'office. Les 8 autres vidéos sont verticales.
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : page Rabanne avec Noé réécrite d'après le bon brief, fourni par Victor (One Million en carte blanche, et non Million Gold Elixir). Titre, sous-titre, textes et description Google. La validation de script par la marque n'est pas reprise sur le site. Livrables inchangés (1 TikTok).
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : « en exclusivité » retiré des 28 pages talent (étiquette EN EXCLUSIVITÉ, phrase « En exclusivité chez Hiving » devenue « Hiving l'accompagne au quotidien… », description Google). Le reste du site non touché.
