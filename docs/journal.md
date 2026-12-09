@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : cartes de la page Campagnes présentées comme sur la page campagnes de Hiving Food (format vertical 9/16, 4 colonnes, 2 sur téléphone, étiquette blanche en haut à gauche, logo juste au-dessus du nom de la marque, « avec » en vert, plus de pastille verte « FILM »).
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : photo de couverture BOSS avec Amandine fournie par Victor (campagnes/media/boss-amandine-cover.webp), sur la page, la carte Campagnes et les projets récents de l'accueil.
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : photos de couverture fournies par Victor pour Tommy Jeans (Noé), adidas (Pablo), Rabanne et Levi's (campagnes/media/*-cover), à la place des captures vidéo. Page Tommy Jeans avec Noé : nouvelle vidéo « Noé × Tommy Jeans UGC V3 » (hiving-me/media/tommy-noe-hd.mp4 sur Vercel Blob, 59 Mo, envoyée à la main par Victor).
