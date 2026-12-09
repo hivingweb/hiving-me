@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : logo BOSS remplacé par le seul mot BOSS (logo officiel Hugo Boss 2021 recadré), sur les campagnes et dans le bandeau de l'accueil. Campagnes retirées pour le moment : Wero, Parmigiano Reggiano, Celio × Camaïeu, La Roche-Posay, H&M, METRO (pages, cartes, sitemap, docs/urls.md ; liens « D'autres campagnes » remplacés). Logos ajoutés : CeraVe (site officiel, version d'une couleur), BforBank (site officiel), Saint-Lazare Paris (site du centre, pour Mon Saint-Lazare). Toujours sans logo : Leamo, Tommy Jeans.
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : cartes de la page Campagnes présentées comme sur la page campagnes de Hiving Food (format vertical 9/16, 4 colonnes, 2 sur téléphone, étiquette blanche en haut à gauche, logo juste au-dessus du nom de la marque, « avec » en vert, plus de pastille verte « FILM »).
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : photo de couverture BOSS avec Amandine fournie par Victor (campagnes/media/boss-amandine-cover.webp), sur la page, la carte Campagnes et les projets récents de l'accueil.
