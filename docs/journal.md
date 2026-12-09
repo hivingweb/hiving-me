@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Accueil et icône, demandes de Victor après la mise en ligne. Carrousel « Ce qu'on a fait avec les marques » : il puise maintenant dans les 37 campagnes de la page Campagnes (Hiving et Food), 12 cartes tirées au hasard à chaque visite, les talents du roster passent avant les talents hors roster (Mayer, Hugoch, Noé), qui n'y apparaissent donc plus. Icône d'onglet : même symbole Hiving que hivingfood.fr (favicon.svg, favicon.ico, favicon-96.png, apple-touch-icon.png, icon-192.png, icon-512.png), à la place du « h » sur carré jaune-vert. Halo vert de la première section : le conteneur du décor ne le rogne plus.
+
 - 2026-12-09 · Victor (avec Claude) · Accueil, deux retouches demandées par Victor après la mise en ligne. Le halo vert du bas de la première section n'est plus coupé net par une ligne : il déborde en douceur sur la section « Trois univers » (première section en overflow clip visible, fond de la section pôles transparent). Le bouton « Côté cuisine ? » ouvre maintenant hivingfood.fr dans un nouvel onglet (il ne menait nulle part).
 
 - 2026-12-09 · Victor (avec Claude) · MISE EN LIGNE du nouveau site sur hiving.me, sur le « on peut mettre en ligne » de Victor. La branche modif/nouveau-site est passée sur main en avance rapide (aucune réécriture, aucun push forcé). L'ancien site reste sur les branches sauvegarde/ancien-site et sauvegarde/ancien-site-2026-12-09. Pour revenir en arrière, annuler ce passage par un commit de retour sur main, jamais par un push forcé.
