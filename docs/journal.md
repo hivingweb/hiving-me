@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : textes et livrables des briefs (maj-campagnes-site-hiving.zip) sur BOSS Bottled Beyond for Her, CeraVe Awards 2026, Cerruti 1881 VIVO Elixir, adidas Vibes et Rabanne Million Gold Elixir (titres, sous-titres, descriptions, paragraphe Livrables). Rien de confidentiel des briefs repris. Photo du flacon BOSS ajoutée sous la vidéo. Rabanne classé PARFUM. adidas Vibes et Rabanne ajoutés aux projets récents de l'accueil.
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : campagne adidas avec Pablo classée PARFUM (carte, page, cartes « D'autres campagnes ») ; logo Leamo rogné (campagnes/lg/leamo.webp) pour avoir la même taille que les autres.
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : logos Leamo (fichier de la fiche Leamo d'Alterfood, trouvé par Victor) et Tommy (drapeau Tommy Hilfiger repris de fr.tommy.com, gardé en couleurs) sur les cartes Campagnes et les pages Leamo et Tommy Jeans. Toutes les campagnes Hiving ont maintenant un logo.

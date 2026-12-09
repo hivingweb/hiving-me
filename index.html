@@ -755,6 +755,8 @@ var P=[
 {u:'campagnes/dolce-gabbana-mayer.html',img:'campagnes/media/mayer-dg-cover.webp',pos:'50% 55%',br:'Dolce & Gabbana',lt:'PARFUM',t:'Mayer',tag:'FILM'},
 {u:'campagnes/leamo-hugoch.html',img:'campagnes/media/leamo-cover.webp',pos:'50% 40%',br:'Leamo',lt:'BOISSON',t:'Hugoch',tag:'FILM'},
 {u:'campagnes/cerruti-hugoch.html',img:'campagnes/media/hugoch-ceruti-poster.jpg',pos:'50% 30%',br:'Cerruti 1881',lt:'PARFUM',t:'Hugoch',tag:'FILM'}];
+{u:'campagnes/adidas-pablo.html',img:'campagnes/media/adidas-pablo-cover.jpg',pos:'50% 30%',br:'adidas Vibes',lt:'PARFUM',t:'Pablo',ti:'t/pablo.webp',tag:'FILM'},
+{u:'campagnes/rabanne-noe.html',img:'campagnes/media/rabanne-cover.webp',pos:'50% 50%',br:'Rabanne',lt:'PARFUM',t:'Noé',tag:'FILM'},
 function card(x){return '<a class="pj" href="'+(x.u||'campagnes/index.html')+'"><img class="ph" src="'+x.img+'" style="object-position:'+x.pos+'" alt="'+x.br+' avec '+x.t+'" loading="lazy">'+(x.logo?'<img class="lo" src="'+x.logo+'" alt="">':'<span class="lo-t">'+x.lt+'</span>')+'<div class="pin"><span class="tag">'+x.tag+'</span><b class="br">'+x.br+'</b><span class="who">'+(x.ti?'<img src="'+x.ti+'" alt="">':'')+'avec '+x.t+'</span>'+(x.k?'<span class="kpi">'+x.k+'</span>':'')+'</div></a>'}
 var r=document.getElementById('prail');r.innerHTML=P.map(card).join('');
 var pv=document.querySelector('.pjs .prev'),nx=document.querySelector('.pjs .next');
