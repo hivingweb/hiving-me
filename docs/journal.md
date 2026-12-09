@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : bouton « DÉCOUVRIR NOS CAMPAGNES » dans la section 03 de l'accueil (Ce qu'on a fait avec les marques), vers la page Campagnes, comme le bouton du roster.
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : logo Nesquik du bandeau de l'accueil corrigé (fond blanc retiré, il faisait un bloc plein), fichier mq/nesquik-v2.svg.
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : livrables des 5 campagnes (BOSS, CeraVe, Cerruti, adidas Vibes, Rabanne) affichés dans une carte « LES LIVRABLES », comme la carte « LE FORMAT » des pages campagne Hiving Food.
