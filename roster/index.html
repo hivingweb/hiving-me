@@ -1,0 +1,300 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Le roster · Hiving</title>
+<meta name="description" content="Les talents Hiving en exclusivité, en lifestyle, en sport et en food. Composez votre sélection, elle part avec votre brief.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--petrol:#00363E;--lime:#C6EE8B;--mute:#5A6383}
+*{box-sizing:border-box}html,body{margin:0;background:#fff;color:var(--petrol);font-family:Poppins,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}button{font-family:inherit}
+.tg{display:inline-block;padding:6px 12px;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.18em;line-height:1.2;white-space:nowrap}
+.tg.lime{background:var(--lime);color:var(--petrol)}
+.tg.navy{background:var(--petrol);color:#fff}
+.tg.out{border:1.5px solid rgba(11,18,53,.25);color:var(--mute);font-weight:700;letter-spacing:.3em;padding:5px 12px;background:#fff}
+.tg.out.wh{border-color:rgba(255,255,255,.55);color:#fff;background:rgba(0,38,44,.35)}
+.tg.navy.wh{background:#fff;color:var(--petrol)}
+.tg.pole{display:inline-flex;align-items:center;padding:7px 14px}
+.tg.pole i{display:block;height:15px;aspect-ratio:var(--r);background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.tg.pole.out{color:var(--petrol);padding:6px 13px}
+.sec-tags{display:flex;flex-wrap:wrap;gap:8px}
+.sec-s{margin:0;max-width:20em;font-size:clamp(18px,1.6vw,26px);font-weight:800;line-height:1.12;letter-spacing:-.03em;color:var(--petrol)}
+.sec-p{margin:8px 0 0;max-width:34em;font-size:clamp(14px,1.1vw,16px);line-height:1.65;color:var(--mute)}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.16em;white-space:nowrap;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.pill.lime{background:var(--lime);border-color:var(--lime);color:var(--petrol)}
+.pill.dark{background:var(--petrol);border-color:var(--petrol);color:#fff}
+/* decor de l'accueil */
+.deco{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.blob{position:absolute;border-radius:50%;filter:blur(80px);background:var(--lime)}
+.b1{width:560px;height:560px;left:-240px;top:-220px;opacity:.32}.b2{width:620px;height:620px;right:-280px;top:620px;opacity:.22}.b3{width:520px;height:520px;left:-240px;top:1700px;opacity:.18}
+/* barre du haut, comme l'accueil */
+.top{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px max(20px,2.2vw);transition:background .3s,box-shadow .3s}
+.top.sc{background:rgba(255,255,255,.9);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(0,54,62,.08)}
+.top img{height:20px;display:block}
+.top nav{display:flex;gap:18px;font-size:11px;font-weight:800;letter-spacing:.16em}
+.top nav a{opacity:.8}.top nav a.on{opacity:1;color:var(--petrol);box-shadow:inset 0 -2px 0 var(--lime)}
+/* intro, meme logique que les sections de l'accueil */
+.hd{position:relative;z-index:1;text-align:center;max-width:1100px;margin:0 auto;padding:140px max(20px,2.2vw) 30px;display:flex;flex-direction:column;align-items:center}
+.hd .sec-tags{justify-content:center}
+.hd h1{margin:20px 0 26px;font-size:clamp(46px,6.6vw,116px);font-weight:800;letter-spacing:-.05em;line-height:.9;text-transform:uppercase}
+.hd h1 .hl{display:inline-block;padding:0 .14em;background:var(--lime);border-radius:.14em;transform:rotate(-2deg)}
+.hd .sec-s,.hd .sec-p{margin-left:auto;margin-right:auto}
+.flt{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:28px}
+.flt button{border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,opacity .25s;font-family:inherit;opacity:.55}
+.flt button.on{opacity:1;box-shadow:0 10px 20px -10px rgba(0,38,44,.45);transform:translateY(-2px)}
+.flt .all{padding:7px 16px}
+/* la planche */
+.page{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(20px,3vw,50px);max-width:1480px;margin:0 auto;padding:30px max(20px,2.2vw) 100px}
+.board{position:relative}
+.pl{position:absolute;left:0;top:0;width:var(--w);background:#fff;border-radius:10px;padding:9px 9px 12px;box-shadow:0 18px 34px -16px rgba(0,38,44,.38),0 1px 2px rgba(0,38,44,.12);transform:translate(var(--x),var(--y)) rotate(var(--r));transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .3s,opacity .35s;cursor:pointer;user-select:none;-webkit-user-select:none}
+.pl:hover{transform:translate(var(--x),calc(var(--y) - 6px)) rotate(0) scale(1.04);box-shadow:0 34px 54px -22px rgba(0,38,44,.5);z-index:20}
+.pl .tp{position:absolute;top:-10px;left:50%;width:84px;height:18px;background:rgba(198,238,139,.92);transform:translateX(-50%) rotate(var(--tr));border-radius:2px;z-index:2}
+.pl .tp.dk{background:rgba(0,54,62,.88)}
+.pl .ph{position:relative;aspect-ratio:1;overflow:hidden;border-radius:6px;background:#eef0ee}
+.pl .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;transform:none;pointer-events:none}
+.pl .nm{display:flex;flex-direction:column;align-items:flex-start;gap:5px;margin-top:11px}
+.pl b{font-size:18px;font-weight:800;letter-spacing:-.03em;text-transform:uppercase;line-height:1}
+.pl .pt{flex:none;height:11px;aspect-ratio:var(--pr);background:var(--petrol);opacity:.6;-webkit-mask:var(--pm) left center/contain no-repeat;mask:var(--pm) left center/contain no-repeat}
+.pl .net{display:grid;grid-template-columns:1fr 1fr;gap:5px 10px;margin-top:10px;padding-top:9px;border-top:1.5px dashed rgba(0,54,62,.16)}
+.pl .net span{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--petrol)}
+.pl .net svg{flex:none;width:13px;height:13px;color:var(--mute)}
+.pl .add{position:absolute;right:16px;top:16px;width:34px;height:34px;border-radius:50%;border:0;background:#fff;color:var(--petrol);font-size:19px;font-weight:600;display:grid;place-items:center;cursor:pointer;opacity:0;transform:scale(.7);transition:.25s;box-shadow:0 6px 14px rgba(0,0,0,.2)}
+.pl:hover .add,.pl.in .add{opacity:1;transform:none}
+.pl.in .add{background:var(--lime)}
+.pl.in{box-shadow:0 0 0 3px var(--lime),0 18px 34px -16px rgba(0,38,44,.38)}
+.pl.off{opacity:0;pointer-events:none;transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(.85)}
+.ghost{position:fixed;z-index:200;width:110px;pointer-events:none;transform:translate(-50%,-50%) rotate(-6deg);background:#fff;border-radius:8px;padding:5px 5px 8px;box-shadow:0 20px 40px -10px rgba(0,0,0,.45)}
+.ghost img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px}
+/* enveloppe */
+.side{position:sticky;top:90px;align-self:start}
+.env{position:relative;width:100%;aspect-ratio:938/1320;background:url(enveloppe.png) center/contain no-repeat;filter:drop-shadow(0 26px 30px rgba(0,38,44,.25));transition:transform .3s}
+.env.over{transform:scale(1.04) rotate(-1deg)}
+.env .in{position:absolute;left:12%;right:12%;top:41%;bottom:8%;transform:rotate(-2.5deg);display:flex;flex-direction:column}
+.env h3{display:flex;align-items:flex-end;gap:10px;margin:0;font-size:clamp(24px,2.2vw,32px);font-weight:800;letter-spacing:-.045em;line-height:.9;text-transform:uppercase}
+.env h3 em{font-style:normal;display:inline-grid;place-items:center;min-width:32px;height:24px;padding:0 8px;border-radius:999px;background:var(--lime);font-size:12px;letter-spacing:0;margin-bottom:2px}
+.env .drop{margin-top:12px;min-height:56px;border:1.5px dashed rgba(0,54,62,.4);border-radius:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;padding:7px;font-size:10px;font-weight:800;letter-spacing:.1em}
+.env .mini{position:relative;width:38px;background:#fff;padding:3px 3px 6px;border-radius:4px;box-shadow:0 4px 8px -4px rgba(0,0,0,.4);transform:rotate(var(--r));animation:pop .4s cubic-bezier(.2,.7,.2,1)}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+.env .mini img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 20%;display:block;border-radius:2px}
+.env .mini button{position:absolute;right:-6px;top:-6px;width:16px;height:16px;border-radius:50%;border:0;background:var(--petrol);color:#fff;font-size:10px;line-height:1;cursor:pointer}
+.env .go{margin-top:auto;justify-content:center;width:100%;padding:14px 16px}
+.env .go[disabled]{opacity:.55;cursor:not-allowed}
+.side .tot{display:flex;justify-content:space-between;margin:16px 6px 0;font-size:10px;font-weight:800;letter-spacing:.18em;color:var(--mute)}.side .tot b{color:var(--petrol);font-size:15px;letter-spacing:0}
+.side .note{margin:10px 6px 0;font-size:12px;line-height:1.5;color:var(--mute)}
+.side .ok{display:none;margin:10px 6px 0;font-size:13px;line-height:1.5;color:var(--petrol);font-weight:600}.side.sent .ok{display:block}
+/* fiche */
+.fiche{position:fixed;inset:0;z-index:90;background:rgba(0,40,46,.55);backdrop-filter:blur(6px);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .35s;padding:20px}
+.fiche.open{opacity:1;pointer-events:auto}
+.fc{position:relative;display:grid;grid-template-columns:minmax(0,360px) minmax(0,400px);background:#fff;padding:14px;border-radius:18px;transform:rotate(-1.2deg) translateY(30px);transition:transform .5s cubic-bezier(.2,.7,.2,1);box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
+.fiche.open .fc{transform:rotate(-1.2deg)}
+.fc .tp{position:absolute;top:-10px;left:22%;width:110px;height:20px;background:rgba(198,238,139,.92);transform:rotate(-4deg);border-radius:2px}
+.fc .ph{aspect-ratio:3/4;overflow:hidden;border-radius:10px}.fc .ph img{width:100%;height:100%;object-fit:cover}
+.fc .tx{padding:20px 22px;display:flex;flex-direction:column}
+.fc h3{margin:14px 0 0;font-size:clamp(34px,3.6vw,54px);font-weight:800;letter-spacing:-.05em;line-height:.9;text-transform:uppercase}
+.fc .hd2{margin-top:6px;font-size:13px;font-weight:700;color:var(--mute)}
+.fc p{margin:16px 0 0;font-size:15px;line-height:1.55}
+.fc .nets{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.fc .nets span{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border-radius:999px;border:1.5px solid rgba(0,54,62,.18);font-size:13px;font-weight:800}
+.fc .nets svg{width:14px;height:14px}
+.fc .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:22px}
+.fc .x{position:absolute;right:-14px;top:-14px;width:40px;height:40px;border-radius:50%;border:0;background:var(--lime);color:var(--petrol);font-size:20px;cursor:pointer}
+/* bas de page vert, comme la food */
+.ft{position:relative;z-index:2;background:var(--petrol);color:#fff;padding:clamp(70px,10vh,110px) clamp(20px,6vw,120px) 30px}
+.ft-in{max-width:1180px;margin:0 auto}
+.ft .mm{padding:0 0 10px}
+.ft .mm-hd{margin-bottom:18px}
+.ft .mm-hd h3{margin:12px 0 0;font-size:clamp(26px,2.8vw,40px);font-weight:800;letter-spacing:-.03em;color:#fff}
+.ft .mm-r{display:grid;grid-template-columns:70px 1fr auto 44px;align-items:center;gap:18px;padding:22px 4px;border-top:1px solid rgba(255,255,255,.16);color:#fff;text-decoration:none;transition:padding .35s cubic-bezier(.2,.7,.2,1)}
+.ft .mm-r.here{color:var(--lime)}
+.ft .mm-r .n{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--lime)}
+.ft .mm-r .d{font-size:14px;line-height:1.45;max-width:300px;color:rgba(255,255,255,.75);text-align:right}
+.ft .mm-r .ar{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);display:grid;place-items:center;font-size:18px;transition:background .25s,color .25s,border-color .25s,transform .35s}
+.ft a.mm-r:hover{padding-left:18px}
+.ft a.mm-r:hover .ar{background:var(--lime);color:var(--petrol);border-color:var(--lime);transform:rotate(-45deg)}
+.ft .mm-r.here .ar{background:var(--lime);color:var(--petrol);border-color:var(--lime);font-size:10px;font-weight:800;letter-spacing:.08em}
+.ft .mm-lk{display:flex;align-items:center;gap:clamp(12px,1.6vw,22px);min-width:0}
+.ft .mm-lk i{display:block;flex:none;background:currentColor;-webkit-mask:var(--u) center/contain no-repeat;mask:var(--u) center/contain no-repeat}
+.ft .mm-lk .hv{height:clamp(34px,4.4vw,62px);aspect-ratio:var(--a)}
+.ft .mm-lk .sn{height:clamp(30px,3.9vw,56px);aspect-ratio:var(--a)}
+.ft .mm-lk .sep{width:2px;align-self:stretch;margin:4px 0;background:currentColor;opacity:.35}
+.ft .mm-lk .subs{display:flex;flex-direction:column;align-items:flex-start;gap:clamp(4px,.6vw,8px)}
+.ft .mm-lk .sb{height:clamp(17px,2vw,28px);aspect-ratio:var(--a);-webkit-mask-position:left center!important;mask-position:left center!important}
+.ft .rsx{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;padding:20px 0;border-top:1px solid rgba(255,255,255,.16)}
+.ft .rsx-k{font-size:10px;font-weight:800;letter-spacing:.24em;color:var(--petrol);background:var(--lime);border-radius:999px;padding:7px 12px;line-height:1}
+.ft .rsx nav{display:flex;flex-wrap:wrap;gap:8px 26px}
+.ft .rsx a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.ft .rsx a span{color:var(--lime)}
+.ft .rsx a:hover{color:var(--lime);opacity:1}
+.ft-mid{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;border-top:1px solid rgba(255,255,255,.16);border-bottom:1px solid rgba(255,255,255,.16)}
+.ft-mid nav{display:flex;flex-wrap:wrap;gap:8px 26px}
+.ft-mid nav a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.ft-mid nav a:hover{color:var(--lime);opacity:1}
+.ft-soc{display:flex;gap:10px}
+.ft-soc a{display:flex;width:40px;height:40px;align-items:center;justify-content:center;border-radius:50%;border:1px solid rgba(255,255,255,.3);color:#fff}
+.ft-soc a:hover{background:var(--lime);color:var(--petrol);border-color:var(--lime)}
+.ft-soc svg{width:18px;height:18px}
+.ft-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;padding-top:22px;font-size:12px;color:#9FB7BB}
+.ft-bot div{display:flex;flex-wrap:wrap;gap:20px}
+.ft-bot a{color:#9FB7BB;text-decoration:none}.ft-bot a:hover{color:#fff}
+@media (max-width:820px){.ft .mm-r{grid-template-columns:34px 1fr 40px;gap:10px}.ft .mm-r .d{display:none}.ft .mm-lk .hv{height:28px}.ft .mm-lk .sn{height:24px}.ft .mm-lk .sb{height:13px}}
+
+@media (max-width:1000px){.top nav{display:none}.page{grid-template-columns:1fr;padding-bottom:190px}.board{height:auto!important;display:grid;grid-template-columns:repeat(2,1fr);gap:22px 14px}.pl{position:relative;width:auto!important;transform:rotate(var(--r))!important}.pl.off{display:none}.side{position:fixed;left:12px;right:12px;bottom:12px;top:auto;z-index:70}.env{aspect-ratio:auto;background:#d9c09a;border-radius:18px;padding:12px 14px}.env .in{position:static;transform:none}.env h3{font-size:20px}.env .drop{min-height:44px;max-height:90px;overflow:auto}.env .go{margin-top:10px;padding:12px}.side .tot,.side .note,.side .ok{display:none}.fc{grid-template-columns:1fr;max-height:90vh;overflow:auto}.fc .ph{aspect-ratio:4/3}}
+.ft-bot button.ckm{background:none;border:0;padding:0;font:inherit;color:#9FB7BB;cursor:pointer}
+</style><style id="ctr">/* textes bien centres dans les bulles */.sec-tags{align-items:center}.tg{text-indent:.18em}.tg.out{text-indent:.3em}.tg.pole{text-indent:0}.pill{text-indent:.17em}.lg-tabs a{text-indent:.14em}.fmt span{text-indent:.12em}.cnt{text-indent:.08em}</style><link rel="canonical" href="https://hiving.me/roster/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hiving">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://hiving.me/roster/">
+<meta property="og:title" content="Le roster · Hiving">
+<meta property="og:description" content="Les talents Hiving en exclusivité, en lifestyle, en sport et en food. Composez votre sélection, elle part avec votre brief.">
+<meta property="og:image" content="https://hiving.me/media/hiving-rooftop.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+</head><body>
+<div class="deco" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<header class="top" id="top"><a href="/" aria-label="hiving, accueil"><img src="logo-hiving-bleu.png" alt="hiving"></a>
+ <nav aria-label="Menu principal"><a href="#" class="on">LE ROSTER</a><a href="../campagnes/index.html">NOS CAMPAGNES</a><a href="https://hivingstudio.fr/" target="_blank" rel="noopener">NOS STUDIOS</a><a href="https://www.hivingfood.fr" target="_blank" rel="noopener">HIVING FOOD</a></nav>
+ <a class="pill lime" href="/#brief">CONTACT</a></header>
+
+<section class="hd">
+ <div class="sec-tags"><span class="tg lime">LE ROSTER</span><span class="tg out" id="cnt">28 TALENTS</span></div>
+ <h1>Faites votre<br><span class="hl">casting.</span></h1>
+ <p class="sec-s">Nos talents en exclusivité, en lifestyle, en sport et en food.</p>
+ <p class="sec-p">Ajoutez ceux qui vous plaisent à votre sélection, elle part avec votre brief. Un clic sur un polaroid ouvre la fiche du talent.</p>
+ <div class="flt" id="flt">
+  <button class="tg navy all on" data-p="all">TOUS</button>
+  <button class="tg pole lime" data-p="lifestyle"><i style="--m:url(../pole-lifestyle.png);--r:1055/215" role="img" aria-label="hiving lifestyle"></i></button>
+  <button class="tg pole navy" data-p="sport"><i style="--m:url(../pole-sport.png);--r:798/199" role="img" aria-label="hiving sport"></i></button>
+  <button class="tg pole out" data-p="food"><i style="--m:url(../pole-food.png);--r:732/195" role="img" aria-label="hiving food"></i></button>
+ </div>
+</section>
+
+<div class="page">
+ <div class="board" id="board"></div>
+ <aside class="side" id="side">
+  <div class="env" id="env"><div class="in"><h3>Votre<br>sélection <em id="n">0</em></h3><div class="drop" id="drop"></div><button class="pill lime go" id="go" disabled>ENVOYER LE BRIEF →</button></div></div>
+  <div class="tot"><span>AUDIENCE CUMULÉE</span><b id="tot">0</b></div>
+  <p class="note">Glissez un polaroid dans l’enveloppe ou cliquez sur le +. Votre sélection n’engage à rien.</p>
+  <p class="ok">Votre mail est prêt, il ne reste qu’à l’envoyer. On revient vers vous sous 48h.</p>
+ </aside>
+</div>
+<footer class="ft" id="foot">
+ <div class="ft-in">
+  <div class="mm">
+   <div class="mm-hd"><span class="tg out wh">LE GROUPE</span><h3>Une même maison, trois métiers.</h3></div>
+   <div class="mm-r here"><span class="n">01</span><span class="mm-lk"><i class="hv" style="--u:url(../grp/hiving-white.webp);--a:1200/387" role="img" aria-label="hiving"></i><span class="sep"></span><span class="subs"><i class="sb" style="--u:url(../grp/hiving-lifestyle-sub-white.webp);--a:1055/215" role="img" aria-label="lifestyle"></i><i class="sb" style="--u:url(../grp/hiving-sport-sub-white.webp);--a:798/199" role="img" aria-label="sport"></i></span></span><span class="d">Lifestyle et sport, l'agence de talents du groupe.</span><span class="ar">ICI</span></div>
+   <a class="mm-r" href="https://www.hivingfood.fr" target="_blank" rel="noopener" aria-label="hiving food, nouvel onglet"><span class="n">02</span><span class="mm-lk"><i class="hv" style="--u:url(../grp/hiving-white.webp);--a:1200/387" role="img" aria-label="hiving"></i><span class="sep"></span><i class="sb" style="--u:url(../grp/hiving-food-sub-white.webp);--a:732/195" role="img" aria-label="food"></i></span><span class="d">Chefs, pâtissiers et food creators.</span><span class="ar" aria-hidden="true">→</span></a>
+   <a class="mm-r" href="https://sense.contact" target="_blank" rel="noopener" aria-label="SËNSE, studio créatif, nouvel onglet"><span class="n">03</span><span class="mm-lk"><i class="sn" style="--u:url(../grp/sense-white.webp);--a:1000/302" role="img" aria-label="SËNSE"></i></span><span class="d">Le studio créatif, stratégie, prod et amplification.</span><span class="ar" aria-hidden="true">→</span></a>
+  </div>
+  <div class="rsx"><span class="rsx-k">RESSOURCES</span><nav><a href="../carnet/index.html">Le carnet <span aria-hidden="true">→</span></a><a href="../expertises/index.html">Nos expertises <span aria-hidden="true">→</span></a><a href="../expertises/glossaire.html">Le glossaire <span aria-hidden="true">→</span></a><a href="#">Le roster <span aria-hidden="true">→</span></a><a href="../campagnes/index.html">Nos campagnes <span aria-hidden="true">→</span></a><a href="https://hivingstudio.fr/" target="_blank" rel="noopener">Nos studios <span aria-hidden="true">→</span></a><a href="https://www.hivingfood.fr" target="_blank" rel="noopener">Hiving Food <span aria-hidden="true">→</span></a></nav></div>
+  <div class="ft-mid">
+   <nav><a href="/#poles">Nos pôles</a><a href="/#talents">Nos talents</a><a href="/#projets">Nos projets</a><a href="/#methode">Notre méthode</a><a href="/#studios">Nos studios</a><a href="/#brief">Votre brief</a><a href="/#faq">FAQ</a></nav>
+   <div class="ft-soc"><a href="https://www.instagram.com/hivingfr/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a><a href="https://fr.linkedin.com/company/hivingfr" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3 9h3v12H3zM9 9h2.9v1.7c.4-.8 1.5-1.9 3.4-1.9 3.2 0 3.7 2.1 3.7 4.8V21h-3v-6.6c0-1.6 0-3.6-2.2-3.6s-2.5 1.7-2.5 3.5V21H9z"/></svg></a></div>
+  </div>
+  <div class="ft-bot"><span>© 2026 Hiving. Tous droits réservés.</span><div><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Politique de confidentialité</a></div></div>
+ </div>
+</footer>
+<div class="fiche" id="fiche" aria-hidden="true"><div class="fc" role="dialog" aria-modal="true" aria-labelledby="fN"><span class="tp"></span><button class="x" id="fx" aria-label="Fermer">×</button><div class="ph"><img id="fI" alt=""></div><div class="tx"><div class="sec-tags"><span class="tg navy" id="fR"></span></div><h3 id="fN"></h3><div class="hd2" id="fH"></div><p id="fP"></p><div class="nets" id="fS"></div><div class="acts"><button class="pill lime" id="fA"></button><a class="pill" id="fL" href="#">VOIR SA PAGE →</a></div></div></div></div>
+<script>
+var T=[
+ {k:'aimie',n:'Aimie',h:'@aimie_perino',p:'lifestyle',r:'LIFESTYLE · BEAUTÉ',pt:"Un couple, une énergie. Le quotidien d’Aimie entre sport, beauté, food et lifestyle.",a:2130000,s:[['2,13 M', 'AUDIENCE'], ['25-34', 'CŒUR D’AUDIENCE']]},
+ {k:'amandine',n:'Amandine',h:'@amandrieu',p:'lifestyle',r:'LIFESTYLE · VOYAGE',pt:"Passionnée de caméra depuis toujours, Amandine embarque sa communauté dans ses voyages.",a:216000,s:[['216 K', 'AUDIENCE'], ['18-34', 'CŒUR D’AUDIENCE']]},
+ {k:'ethan',n:'Ethan',h:'@ethan_hazard__',p:'lifestyle',r:'LIFESTYLE · DIVERTISSEMENT',pt:"Révélé par Secret Story, il a construit sur les réseaux un univers qui lui ressemble vraiment.",a:298000,s:[['298 K', 'AUDIENCE'], ['18-34', 'CŒUR D’AUDIENCE']]},
+ {k:'lola',n:'Lola',h:'@lola_lachere',p:'lifestyle',r:'LIFESTYLE · MODE · BEAUTÉ',pt:"Miss Nord-Pas-de-Calais 2025, candidate Miss France et créatrice lifestyle, mode et beauté.",a:47500,s:[['47,5 K', 'AUDIENCE'], ['18-34', 'CŒUR D’AUDIENCE']]},
+ {k:'matteo',n:'Matteo',h:'@larzizematteo',p:'lifestyle',r:'LIFESTYLE · DIVERTISSEMENT',pt:"20 ans, du divertissement, de l’énergie et beaucoup de concepts sur TikTok, YouTube, Instagram et en live.",a:4880000,s:[['4,88 M', 'AUDIENCE'], ['18-34', 'CŒUR D’AUDIENCE']]},
+ {k:'miel',n:'Miel',h:'@miel_abt',p:'lifestyle',r:'LIFESTYLE · SANTÉ MENTALE',pt:"Elle a transformé son parcours en communauté, des jeunes en quête d’espoir qui se reconnaissent dans son histoire.",a:3050000,s:[['3,05 M', 'AUDIENCE'], ['18-24', 'CŒUR D’AUDIENCE']]},
+ {k:'perle',n:'Perle',h:'@perle_btr',p:'lifestyle',r:'LIFESTYLE · BEAUTÉ · MODE',pt:"Un univers large entre lifestyle, beauté, makeup, mode et sport, avec la spontanéité comme fil conducteur.",a:2080000,s:[['2,08 M', 'AUDIENCE'], ['18-34', 'CŒUR D’AUDIENCE']]},
+ {k:'romane',n:'Romane',h:'@byromxne',p:'lifestyle',r:'LIFESTYLE · DIVERTISSEMENT',pt:"Écrire, monter, raconter, pour des vidéos où l’on se reconnaît.",a:75200,s:[['75,2 K', 'AUDIENCE'], ['18-34', 'CŒUR D’AUDIENCE']]},
+ {k:'shana',n:'Shana',h:'@shanabachh',p:'lifestyle',r:'LIFESTYLE · MODE · BEAUTÉ',pt:"Créatrice mode, beauté et lifestyle, avec du contenu spontané, esthétique et une vraie personnalité.",a:236000,s:[['236 K', 'AUDIENCE'], ['18-34', 'CŒUR D’AUDIENCE']]},
+ {k:'vincent',n:'Vincent',h:'@vincentlvv',p:'lifestyle',r:'LIFESTYLE · MODE · HUMOUR',pt:"Vincent mélange mode et humour, pour se montrer, faire rire et porter les marques en restant lui-même.",a:1470000,s:[['1,47 M', 'AUDIENCE'], ['18-34', 'CŒUR D’AUDIENCE']]},
+ {k:'xela',n:'Xela',h:'@xela.bess',p:'lifestyle',r:'LIFESTYLE · BEAUTÉ · MODE',pt:"Du contenu lifestyle qui mélange beauté, mode, psychologie, humour et développement personnel.",a:255000,s:[['255 K', 'AUDIENCE'], ['18-34', 'CŒUR D’AUDIENCE']]},
+ {k:'gael',n:'Gaël Monfils',h:'@iamgaelmonfils',p:'sport',r:'SPORT · TENNIS',pt:"Icône du tennis mondial depuis 2004, et créateur d’un univers où le sport rencontre le divertissement.",a:1790000,s:[['1,79 M', 'AUDIENCE'], ['25-44', 'CŒUR D’AUDIENCE']]},
+ {k:'pablo',n:'Pablo',h:'@brimeuxpablo',p:'sport',r:'SPORT · TRAIL',pt:"Tout a commencé avec une idée simple, apprendre le français à Aimie, sa copine américaine. Aujourd’hui, il raconte aussi ses courses de trail.",a:2100000,s:[['2,1 M', 'AUDIENCE'], ['18-34', 'CŒUR D’AUDIENCE']]},
+{k:'qistoh',n:'Qistoh',h:'@qistoh',p:'food',r:'CHEF CUISINIER',pt:'Dix ans en cuisine aux côtés de Thierry Marx et Guy Martin, aujourd’hui au service d’une cuisine accessible à tous.',a:2420000,s:[['2,42 M', 'AUDIENCE'], ['25-44', 'CŒUR D’AUDIENCE']]},
+ {k:'drice',n:'Dricecook',h:'@dricecook',p:'food',r:'CHEF CUISINIER',pt:'Le savoir-faire d’un cuisinier diplômé, mis en vidéo depuis 2023.',a:2210000,s:[['2,21 M', 'AUDIENCE'], ['18-34', 'CŒUR D’AUDIENCE']]},
+ {k:'bash',n:'Cook With Bash',h:'@cookwithbash',p:'food',r:'CHEF CUISINIER',pt:'Ingénieur devenu créateur, une cuisine accessible et pédagogique, entre origines algériennes et cuisines du monde.',a:1360000,s:[['1,36 M', 'AUDIENCE'], ['25-44', 'CŒUR D’AUDIENCE']]},
+ {k:'kilian',n:'Kilian',h:'@kilianfranceschi',p:'food',r:'CHEF PRIVÉ',pt:'Chef privé passé par Top Chef, il rend la cuisine gastronomique accessible sans trop se prendre au sérieux.',a:567000,s:[['567 K', 'AUDIENCE'], ['25-34', 'CŒUR D’AUDIENCE']]},
+ {k:'julios',n:'Julios',h:'@julios.irl',p:'food',r:'CHEF CUISINIER',pt:'Cuisinier depuis ses 14 ans, il crée des formats concept où tout part du produit brut.',a:693000,s:[['257 K', 'ABONNÉS IG'], ['25-34', 'CŒUR D’AUDIENCE']]},
+ {k:'chefologue',n:'Le Chefologue',h:'@lechefologue',p:'food',r:'CHEF ET PÂTISSIER',pt:'Seize ans de cuisine, des étoilés de la Côte d’Azur aux jets privés, aujourd’hui il apprend aux gens à mieux cuisiner.',a:214000,s:[['214 K', 'AUDIENCE'], ['25-44', 'CŒUR D’AUDIENCE']]},
+ {k:'dorian',n:'Dorian',h:'@lecoindupatissier',p:'food',r:'CHEF PÂTISSIER',pt:'Pâtissier de formation et entrepreneur, des box mensuelles aux gâteaux XXL, en passant par Louis Vuitton et Dior.',a:1350000,s:[['1,35 M', 'AUDIENCE'], ['25-44', 'CŒUR D’AUDIENCE']]},
+ {k:'salur',n:'Vincent Salur',h:'@vincentsalur',p:'food',r:'CHEF PÂTISSIER',pt:'Une pâtisserie d’exception rendue accessible, avec ses créations en trompe-l’œil comme signature.',a:1050000,s:[['1,05 M', 'AUDIENCE'], ['25-44', 'CŒUR D’AUDIENCE']]},
+ {k:'timos',n:'Timos',h:'@timospatisserie',p:'food',r:'CHEF PÂTISSIER',pt:'Pâtissier autodidacte, vainqueur du Meilleur Pâtissier, toujours avec un concept d’avance.',a:309000,s:[['309 K', 'AUDIENCE'], ['25-34', 'CŒUR D’AUDIENCE']]},
+ {k:'chester',n:'Chester Foodies',h:'@chester_foodies',p:'food',r:'TERROIR',pt:'Des recettes traditionnelles et de très beaux produits, achetés au plus près de ceux qui les fabriquent.',a:1600000,s:[['1,6 M', 'AUDIENCE'], ['25-54', 'CŒUR D’AUDIENCE']]},
+ {k:'andji',n:'Andji',h:'@andji_cook',p:'food',r:'CUISINE MAISON',pt:'Des recettes maison, gourmandes et accessibles, partagées avec simplicité.',a:1150000,s:[['1,15 M', 'AUDIENCE'], ['25-34', 'CŒUR D’AUDIENCE']]},
+ {k:'flo',n:'By Flo',h:'@by.floooo',p:'food',r:'CUISINE MAISON',pt:'Une cuisine maison, généreuse et gourmande, souvent inspirée de ses origines asiatiques.',a:639000,s:[['639 K', 'AUDIENCE'], ['25-44', 'CŒUR D’AUDIENCE']]},
+ {k:'abellini',n:'Abellini',h:'@abellini__',p:'food',r:'CUISINE DU QUOTIDIEN',pt:'La cuisine comme point de départ pour parler du quotidien, des relations et des petits moments de vie.',a:317000,s:[['145 K', 'ABONNÉS IG'], ['25-34', 'CŒUR D’AUDIENCE']]},
+ {k:'swiss',n:'Swiss Fit Cook',h:'@swiss.fitcook',p:'food',r:'CUISINE HEALTHY',pt:'Moins 25 kilos sans arrêter de manger ce qu’il aime, des recettes gourmandes, plus légères et riches en protéines.',a:793000,s:[['793 K', 'AUDIENCE'], ['25-44', 'CŒUR D’AUDIENCE']]},
+ {k:'aleratable',n:'Alex et Laura',h:'@aleratable',p:'food',r:'CUISINE ET VOYAGE',pt:'Un duo de cuisiniers, deux visions, jamais d’accord sur ce qu’on mange.',a:152000,s:[['152 K', 'AUDIENCE'], ['25-44', 'CŒUR D’AUDIENCE']]}
+];
+var NET={"qistoh": [["Instagram", "780 K"], ["TikTok", "742 K"], ["Facebook", "588 K"], ["YouTube", "309 K"]], "andji": [["TikTok", "728 K"], ["Instagram", "426 K"]], "dorian": [["TikTok", "792 K"], ["Instagram", "561 K"]], "drice": [["TikTok", "1,8 M"], ["Instagram", "426 K"]], "julios": [["TikTok", "436 K"], ["Instagram", "257 K"]], "swiss": [["Instagram", "486 K"], ["TikTok", "307 K"]], "flo": [["TikTok", "376 K"], ["Instagram", "262 K"]], "kilian": [["Instagram", "418 K"], ["TikTok", "149 K"]], "bash": [["TikTok", "629 K"], ["Instagram", "608 K"], ["YouTube", "119 K"]], "timos": [["Instagram", "190 K"], ["TikTok", "118 K"]], "aleratable": [["Instagram", "115 K"], ["TikTok", "37,6 K"]], "salur": [["Instagram", "538 K"], ["TikTok", "508 K"]], "abellini": [["TikTok", "172 K"], ["Instagram", "145 K"]], "chefologue": [["Instagram", "116 K"], ["TikTok", "97,8 K"]], "chester": [["Instagram", "580 K"], ["TikTok", "459 K"], ["Facebook", "443 K"], ["YouTube", "102 K"]], "gael": [["Instagram", "1,4 M"], ["TikTok", "280 K"], ["YouTube", "91 K"]], "aimie": [["TikTok", "1,4 M"], ["Instagram", "612 K"], ["Snapchat", "166 K"]], "pablo": [["TikTok", "1,4 M"], ["Instagram", "585 K"], ["Snapchat", "114 K"]], "matteo": [["TikTok", "3,3 M"], ["YouTube", "766 K"], ["Instagram", "472 K"], ["Snapchat", "346 K"]], "miel": [["TikTok", "2,1 M"], ["Instagram", "771 K"], ["Snapchat", "185 K"]], "amandine": [["Instagram", "118 K"], ["TikTok", "68,5 K"], ["Snapchat", "29,5 K"]], "xela": [["TikTok", "212 K"], ["Instagram", "43,4 K"]], "vincent": [["TikTok", "1,2 M"], ["Instagram", "205 K"], ["Snapchat", "60 K"]], "shana": [["TikTok", "202 K"], ["Instagram", "33,9 K"]], "lola": [["Instagram", "30,9 K"], ["TikTok", "16,6 K"]], "ethan": [["TikTok", "138 K"], ["Instagram", "133 K"], ["Snapchat", "26 K"]], "perle": [["TikTok", "1,9 M"], ["Instagram", "176 K"]], "romane": [["TikTok", "49,6 K"], ["Instagram", "25,6 K"]]};
+var POLE={lifestyle:['../pole-lifestyle.png','1055/215'],sport:['../pole-sport.png','798/199'],food:['../pole-food.png','732/195']};
+var IC={Instagram:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>',
+TikTok:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.2 1.7 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.1V15a6 6 0 1 1-6-6v3.3a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg>',
+YouTube:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.4-1.2.4-3.8.4-3.8s0-2.6-.4-3.8zM10 15V9l5.2 3z"/></svg>',
+Snapchat:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3c3.3 0 5 2.4 5 5.3v2.2l1.8-.6.6 1.4-2.3 1.2c.5 1.5 1.7 2.6 3.4 3.1l-.4 1.2-2.2.4-.5 1.5-2.4-.3c-.9.6-1.9 1.4-3 1.4s-2.1-.8-3-1.4l-2.4.3-.5-1.5-2.2-.4-.4-1.2c1.7-.5 2.9-1.6 3.4-3.1L4.6 11.3l.6-1.4 1.8.6V8.3C7 5.4 8.7 3 12 3z"/></svg>',
+Facebook:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v6h4v-6H16l.6-4h-3.1V8.9c0-.6.4-.9 1-.9z"/></svg>'};
+function fmt(a){return a>=1e6?(a/1e6).toFixed(a>=1e7?0:1).replace('.',',').replace(',0','')+' M':Math.round(a/1e3)+' K'}
+var byK={};T.forEach(function(t){byK[t.k]=t});
+function rnd(i,n){var x=Math.sin(i*99.13+n*7.7)*43758.5453;return x-Math.floor(x)}
+function nets(k){return (NET[k]||[]).slice(0,4)}
+var ord=T.slice().map(function(t,i){return [rnd(i,11),t]}).sort(function(a,b){return a[0]-b[0]}).map(function(x){return x[1]});
+var EX={pablo:['lifestyle'],aimie:['sport']};
+var board=document.getElementById('board');
+board.innerHTML=ord.map(function(t,i){var p=POLE[t.p];return '<div class="pl" data-k="'+t.k+'" data-p="'+t.p+(EX[t.k]?' '+EX[t.k].join(' '):'')+'" style="--r:'+((rnd(i,1)*12-6).toFixed(1))+'deg;--tr:'+((rnd(i,2)*14-7).toFixed(1))+'deg">'+'<span class="tp'+(i%2?' dk':'')+'"></span>'+'<div class="ph"><img src="m/'+t.k+'.webp" alt="'+t.n+'" loading="lazy" draggable="false"></div><div class="nm"><b>'+t.n+'</b><i class="pt" style="--pm:url('+p[0]+');--pr:'+p[1]+'" role="img" aria-label="'+t.p+'"></i>'+(EX[t.k]||[]).map(function(x){return '<i class="pt" style="--pm:url('+POLE[x][0]+');--pr:'+POLE[x][1]+'" role="img" aria-label="'+x+'"></i>'}).join('')+'</div><div class="net">'+nets(t.k).map(function(n){return '<span title="'+n[0]+'">'+(IC[n[0]]||'')+n[1]+'</span>'}).join('')+'</div><button class="add" type="button" aria-label="Ajouter '+t.n+'">+</button></div>'}).join('');
+var pls=[].slice.call(board.querySelectorAll('.pl'));
+/* placement en tableau, un peu dans tous les sens, sans chevauchement */
+function layout(){if(innerWidth<=1000)return;var W=board.clientWidth,w=Math.max(190,Math.min(220,W/5-30)),cols=Math.max(3,Math.floor(W/(w+38))),cw=W/cols,vis=pls.filter(function(p){return !p.classList.contains('off')}),h=0;
+ pls.forEach(function(p){p.style.setProperty('--w',w+'px')});
+ var rowH=pls[0].offsetHeight+46;
+ vis.forEach(function(p,i){var j=pls.indexOf(p),c=i%cols,r=Math.floor(i/cols);var x=c*cw+(cw-w)/2+(rnd(j,3)-.5)*(cw-w-14),y=r*rowH+(c%2?rowH*.16:0)+(rnd(j,5)-.5)*26;p.style.setProperty('--x',x.toFixed(0)+'px');p.style.setProperty('--y',y.toFixed(0)+'px');h=Math.max(h,y+rowH)});
+ board.style.height=(h+30)+'px'}
+/* selection */
+var sel=[];try{sel=JSON.parse(localStorage.getItem('hv-casting')||'[]').filter(function(k){return byK[k]})}catch(e){}
+function save(){try{localStorage.setItem('hv-casting',JSON.stringify(sel))}catch(e){}}
+function toggle(k){var i=sel.indexOf(k);if(i>-1)sel.splice(i,1);else sel.push(k);render()}
+function render(){save();pls.forEach(function(p){var on=sel.indexOf(p.dataset.k)>-1;p.classList.toggle('in',on);p.querySelector('.add').textContent=on?'✓':'+'});
+ document.getElementById('n').textContent=sel.length;
+ document.getElementById('drop').innerHTML=sel.length?sel.map(function(k,i){return '<div class="mini" style="--r:'+((rnd(i,5)*10-5).toFixed(1))+'deg"><img src="m/'+k+'.webp" alt="'+byK[k].n+'"><button data-rm="'+k+'" aria-label="Retirer">×</button></div>'}).join(''):'+ AJOUTER UN TALENT';
+ document.getElementById('tot').textContent=sel.length?fmt(sel.reduce(function(s,k){return s+byK[k].a},0)):'0';
+ document.getElementById('go').disabled=!sel.length;document.getElementById('side').classList.remove('sent');if(F.dataset.k)setFA(F.dataset.k)}
+document.getElementById('drop').addEventListener('click',function(e){var b=e.target.closest('[data-rm]');if(b)toggle(b.dataset.rm)});
+document.getElementById('go').addEventListener('click',function(){if(!sel.length)return;var body='Bonjour,\n\nVoici les talents qui nous intéressent pour notre projet.\n\n'+sel.map(function(k){return '· '+byK[k].n+' ('+byK[k].h+')'}).join('\n')+'\n\nNotre marque, \nNotre projet, \n';location.href='mailto:contact@hiving.me?subject='+encodeURIComponent('Casting Hiving, '+sel.length+' talent'+(sel.length>1?'s':''))+'&body='+encodeURIComponent(body);setTimeout(function(){document.getElementById('side').classList.add('sent')},400)});
+/* glisser vers l'enveloppe */
+var env=document.getElementById('env'),drag=null,ghost=null;
+board.addEventListener('pointerdown',function(e){var p=e.target.closest('.pl');if(!p||e.target.closest('.add'))return;drag={p:p,x:e.clientX,y:e.clientY,m:false}});
+addEventListener('pointermove',function(e){if(!drag)return;if(!drag.m&&Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)>8&&e.pointerType==='mouse'){drag.m=true;ghost=document.createElement('div');ghost.className='ghost';ghost.innerHTML='<img src="m/'+drag.p.dataset.k+'.webp" alt="">';document.body.appendChild(ghost)}
+ if(drag.m){ghost.style.left=e.clientX+'px';ghost.style.top=e.clientY+'px';var r=env.getBoundingClientRect();env.classList.toggle('over',e.clientX>r.left&&e.clientX<r.right&&e.clientY>r.top&&e.clientY<r.bottom)}});
+addEventListener('pointerup',function(){if(!drag)return;var k=drag.p.dataset.k;if(drag.m){if(env.classList.contains('over')&&sel.indexOf(k)<0){sel.push(k);render()}ghost.remove();ghost=null;env.classList.remove('over')}else openF(k);drag=null});
+board.addEventListener('click',function(e){var a=e.target.closest('.add');if(a)toggle(a.closest('.pl').dataset.k)});
+board.addEventListener('dragstart',function(e){e.preventDefault()});
+/* filtres */
+document.getElementById('flt').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(this.children,function(x){x.classList.toggle('on',x===b)});var p=b.dataset.p,n=0;pls.forEach(function(el){var ok=p==='all'||el.dataset.p.split(' ').indexOf(p)>-1;el.classList.toggle('off',!ok);if(ok)n++});document.getElementById('cnt').textContent=n+' TALENTS';layout()});
+/* fiche */
+var F=document.getElementById('fiche');
+function setFA(k){var on=sel.indexOf(k)>-1,b=document.getElementById('fA');b.textContent=on?'✓ DANS MA SÉLECTION':'+ AJOUTER À MA SÉLECTION';b.className='pill '+(on?'dark':'lime')}
+function openF(k){var t=byK[k];F.dataset.k=k;document.getElementById('fI').src='m/'+k+'.webp';document.getElementById('fR').textContent=t.r;document.getElementById('fN').textContent=t.n;document.getElementById('fH').textContent=t.h;document.getElementById('fP').textContent=t.pt;document.getElementById('fL').href='../talents/'+k+'.html';
+ document.getElementById('fS').innerHTML=nets(k).map(function(n){return '<span>'+(IC[n[0]]||'')+n[1]+'</span>'}).join('');setFA(k);F.classList.add('open');F.setAttribute('aria-hidden','false')}
+function closeF(){F.classList.remove('open');F.setAttribute('aria-hidden','true');delete F.dataset.k}
+document.getElementById('fx').onclick=closeF;F.addEventListener('click',function(e){if(e.target===F)closeF()});
+document.getElementById('fA').onclick=function(){toggle(F.dataset.k)};
+addEventListener('keydown',function(e){if(e.key==='Escape')closeF()});
+addEventListener('scroll',function(){document.getElementById('top').classList.toggle('sc',scrollY>10)},{passive:true});
+addEventListener('resize',layout);
+document.getElementById('cnt').textContent=T.length+' TALENTS';
+render();layout();if(document.fonts)document.fonts.ready.then(layout);addEventListener('load',layout);
+</script><script id="acc">/* titres en capitales avec accents ou cedille, un peu plus d air entre les lignes pour que rien ne se touche */(function(){function run(){document.querySelectorAll("h1,h2,h3").forEach(function(e){var c=getComputedStyle(e);if(c.textTransform!=="uppercase")return;if(!/[àâäéèêëîïôöùûüçœ]/i.test(e.textContent))return;var fs=parseFloat(c.fontSize),lh=parseFloat(c.lineHeight);if(lh/fs<1.02)e.style.lineHeight="1.02"})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run()})();</script><!-- ===== flèches du site : uniquement le petit chevron, sans tige (commun à toutes les pages) ===== -->
+<style id="chv-css">svg.chv{position:static!important;display:inline-block!important;width:1em!important;height:1em!important;margin:0!important;vertical-align:-.15em;fill:none!important;stroke:currentColor!important;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;animation:none!important;flex:none;overflow:visible}svg.chv path{fill:none!important;stroke:currentColor!important;stroke-width:2.6!important;stroke-dasharray:none!important}</style>
+<script id="chv">
+(function(){
+var P={'\u2192':'M9 5l7 7-7 7','\u2190':'M15 5l-7 7 7 7','\u2197':'M9 5l7 7-7 7','\u2193':'M5 9l7 7 7-7','\u2191':'M5 15l7-7 7 7'},RE=/[\u2190-\u2193\u2197]/,SP=/([\u2190-\u2193\u2197])/,NS='http://www.w3.org/2000/svg';
+function svg(c){var s=document.createElementNS(NS,'svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('class','chv');s.setAttribute('aria-hidden','true');var p=document.createElementNS(NS,'path');p.setAttribute('d',P[c]);s.appendChild(p);return s}
+function one(n){var par=n.parentNode;if(!par||/^(SCRIPT|STYLE|TEXTAREA|OPTION|TITLE)$/.test(par.nodeName)||!RE.test(n.nodeValue))return;
+ var f=document.createDocumentFragment();n.nodeValue.split(SP).forEach(function(t){if(P[t])f.appendChild(svg(t));else if(t)f.appendChild(document.createTextNode(t))});par.replaceChild(f,n)}
+function fix(root){if(root.nodeType===3){one(root);return}if(root.nodeType!==1)return;var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),n,L=[];while(n=w.nextNode())if(RE.test(n.nodeValue))L.push(n);L.forEach(one)}
+function go(){fix(document.body);new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='characterData')one(m.target);else m.addedNodes.forEach(fix)})}).observe(document.body,{childList:true,subtree:true,characterData:true})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
+</script>
+</body></html>

@@ -1,0 +1,183 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Romane · Talent lifestyle · Hiving</title>
+<meta name="description" content="Romane (@byromxne), talent lifestyle en exclusivité chez Hiving. Écrire, monter, raconter, pour des vidéos où l’on se reconnaît.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--petrol:#00363E;--lime:#C6EE8B;--mute:#5A6383}
+*{box-sizing:border-box}html,body{margin:0;background:#fff;color:var(--petrol);font-family:Poppins,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}button{font-family:inherit}
+.tg{display:inline-block;padding:6px 12px;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.18em;line-height:1.2;white-space:nowrap}
+.tg.lime{background:var(--lime);color:var(--petrol)}
+.tg.navy{background:var(--petrol);color:#fff}
+.tg.out{border:1.5px solid rgba(11,18,53,.25);color:var(--mute);font-weight:700;letter-spacing:.3em;padding:5px 12px;background:#fff}
+.tg.out.wh{border-color:rgba(255,255,255,.55);color:#fff;background:rgba(0,38,44,.35)}
+.tg.navy.wh{background:#fff;color:var(--petrol)}
+.tg.pole{display:inline-flex;align-items:center;padding:7px 14px}
+.tg.pole i{display:block;height:15px;aspect-ratio:var(--r);background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.tg.pole.out{color:var(--petrol);padding:6px 13px}
+.sec-tags{display:flex;flex-wrap:wrap;gap:8px}
+.sec-s{margin:0;max-width:20em;font-size:clamp(18px,1.6vw,26px);font-weight:800;line-height:1.12;letter-spacing:-.03em;color:var(--petrol)}
+.sec-p{margin:8px 0 0;max-width:34em;font-size:clamp(14px,1.1vw,16px);line-height:1.65;color:var(--mute)}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.16em;white-space:nowrap;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.pill.lime{background:var(--lime);border-color:var(--lime);color:var(--petrol)}
+.pill.dark{background:var(--petrol);border-color:var(--petrol);color:#fff}
+/* decor de l'accueil */
+.deco{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.blob{position:absolute;border-radius:50%;filter:blur(80px);background:var(--lime)}
+.b1{width:560px;height:560px;left:-240px;top:-220px;opacity:.32}.b2{width:620px;height:620px;right:-280px;top:620px;opacity:.22}.b3{width:520px;height:520px;left:-240px;top:1700px;opacity:.18}
+/* barre du haut, comme l'accueil */
+.top{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px max(20px,2.2vw);transition:background .3s,box-shadow .3s}
+.top.sc{background:rgba(255,255,255,.9);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(0,54,62,.08)}
+.top img{height:20px;display:block}
+.top nav{display:flex;gap:18px;font-size:11px;font-weight:800;letter-spacing:.16em}
+.top nav a{opacity:.8}.top nav a.on{opacity:1;color:var(--petrol);box-shadow:inset 0 -2px 0 var(--lime)}
+/* intro, meme logique que les sections de l'accueil */
+.hd{position:relative;z-index:1;text-align:center;max-width:1100px;margin:0 auto;padding:140px max(20px,2.2vw) 30px;display:flex;flex-direction:column;align-items:center}
+.hd .sec-tags{justify-content:center}
+.hd h1{margin:20px 0 26px;font-size:clamp(46px,6.6vw,116px);font-weight:800;letter-spacing:-.05em;line-height:.9;text-transform:uppercase}
+.hd h1 .hl{display:inline-block;padding:0 .14em;background:var(--lime);border-radius:.14em;transform:rotate(-2deg)}
+.hd .sec-s,.hd .sec-p{margin-left:auto;margin-right:auto}
+.flt{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:28px}
+.flt button{border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,opacity .25s;font-family:inherit;opacity:.55}
+.flt button.on{opacity:1;box-shadow:0 10px 20px -10px rgba(0,38,44,.45);transform:translateY(-2px)}
+.flt .all{padding:7px 16px}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .9s cubic-bezier(.2,.7,.2,1)}.rv.vu{opacity:1;transform:none}
+.hl{display:inline-block;padding:0 .14em;background:var(--lime);border-radius:.14em;transform:rotate(-2deg)}
+/* polaroid, comme le roster */
+.pl{position:relative;display:block;background:#fff;border-radius:10px;padding:9px 9px 12px;box-shadow:0 18px 34px -16px rgba(0,38,44,.38),0 1px 2px rgba(0,38,44,.12);transform:rotate(var(--r,0deg));transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+a.pl:hover{transform:translateY(-6px) rotate(0) scale(1.03);box-shadow:0 34px 54px -22px rgba(0,38,44,.5);z-index:3}
+.pl .tp{position:absolute;top:-10px;left:50%;width:84px;height:18px;background:rgba(198,238,139,.92);transform:translateX(-50%) rotate(var(--tr,-3deg));border-radius:2px;z-index:2}
+.pl .tp.dk{background:rgba(0,54,62,.88)}
+.pl .ph{position:relative;aspect-ratio:1;overflow:hidden;border-radius:6px;background:#eef0ee}
+.pl .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;transform:none;display:block}
+.pl .nm{display:flex;flex-direction:column;align-items:flex-start;gap:5px;margin-top:11px}
+.pl b{font-size:18px;font-weight:800;letter-spacing:-.03em;text-transform:uppercase;line-height:1}
+.pl .pt{flex:none;height:11px;aspect-ratio:var(--pr);background:var(--petrol);opacity:.6;-webkit-mask:var(--pm) left center/contain no-repeat;mask:var(--pm) left center/contain no-repeat}
+.pl .net{display:grid;grid-template-columns:1fr 1fr;gap:5px 10px;margin-top:10px;padding-top:9px;border-top:1.5px dashed rgba(0,54,62,.16)}
+.pl .net span{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--petrol)}
+.pl .net svg{flex:none;width:13px;height:13px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px clamp(20px,3vw,44px);padding-top:14px}
+/* bandeau vert, envie de bosser */
+.cta{position:relative;z-index:1;background:var(--petrol);color:#fff;border-radius:34px;margin:40px max(20px,2.2vw) 0;padding:clamp(50px,8vw,100px) clamp(24px,6vw,90px);display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end;overflow:hidden}
+.cta h2{margin:18px 0 0;font-size:clamp(40px,5.4vw,88px);font-weight:800;letter-spacing:-.05em;line-height:.92;text-transform:uppercase}
+.cta h2 .hl{color:var(--petrol)}
+.cta .sec-s{color:#fff}.cta .sec-p{color:rgba(255,255,255,.72)}
+.cta .act{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.cta .pill.ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+.sec{position:relative;z-index:1;max-width:1300px;margin:0 auto;padding:70px max(20px,2.2vw) 20px}
+.sec-h{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:30px}
+.sec-h h2{margin:16px 0 0;font-size:clamp(34px,4.2vw,64px);font-weight:800;letter-spacing:-.05em;line-height:.92;text-transform:uppercase}
+.ft{margin-top:90px}
+
+.tl{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:140px max(20px,2.2vw) 20px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,6vw,100px);align-items:center}
+.tl .big{max-width:440px;width:100%;justify-self:center}
+.tl .big .ph{aspect-ratio:4/5}
+.tl .big .ph img{transform:none;object-position:50% 12%}
+.tl .big b{font-size:24px}
+.tl .big .tp{width:110px;height:22px;top:-12px}
+.crumb{display:flex;gap:8px;align-items:center;font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--mute);margin-bottom:22px}
+.crumb a:hover{color:var(--petrol)}
+.tl h1{margin:20px 0 6px;font-size:clamp(52px,7.4vw,124px);font-weight:800;letter-spacing:-.055em;line-height:.88;text-transform:uppercase;overflow-wrap:anywhere}
+.tl .hd-h{display:inline-block;margin:6px 0 26px;font-size:15px;font-weight:700;color:var(--mute)}
+.tl .sec-p{max-width:30em}
+.nets{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.nets>span{display:inline-flex;align-items:center;gap:10px;padding:10px 16px 10px 12px;border-radius:16px;background:#fff;box-shadow:0 14px 28px -18px rgba(0,38,44,.5),0 0 0 1.5px rgba(0,54,62,.08)}
+.nets svg{width:20px;height:20px;color:var(--petrol)}
+.nets b{display:block;font-size:20px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.nets small{display:block;font-size:9px;font-weight:800;letter-spacing:.18em;color:var(--mute);margin-top:3px}
+.nets>.tot{background:var(--lime);box-shadow:none}
+.pn{display:flex;gap:10px}
+@media (max-width:860px){.tl{grid-template-columns:1fr;padding-top:110px}.tl .big{max-width:330px}}
+/* bas de page vert, comme la food */
+.ft{position:relative;z-index:2;background:var(--petrol);color:#fff;padding:clamp(70px,10vh,110px) clamp(20px,6vw,120px) 30px}
+.ft-in{max-width:1180px;margin:0 auto}
+.ft .mm{padding:0 0 10px}
+.ft .mm-hd{margin-bottom:18px}
+.ft .mm-hd h3{margin:12px 0 0;font-size:clamp(26px,2.8vw,40px);font-weight:800;letter-spacing:-.03em;color:#fff}
+.ft .mm-r{display:grid;grid-template-columns:70px 1fr auto 44px;align-items:center;gap:18px;padding:22px 4px;border-top:1px solid rgba(255,255,255,.16);color:#fff;text-decoration:none;transition:padding .35s cubic-bezier(.2,.7,.2,1)}
+.ft .mm-r.here{color:var(--lime)}
+.ft .mm-r .n{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--lime)}
+.ft .mm-r .d{font-size:14px;line-height:1.45;max-width:300px;color:rgba(255,255,255,.75);text-align:right}
+.ft .mm-r .ar{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);display:grid;place-items:center;font-size:18px;transition:background .25s,color .25s,border-color .25s,transform .35s}
+.ft a.mm-r:hover{padding-left:18px}
+.ft a.mm-r:hover .ar{background:var(--lime);color:var(--petrol);border-color:var(--lime);transform:rotate(-45deg)}
+.ft .mm-r.here .ar{background:var(--lime);color:var(--petrol);border-color:var(--lime);font-size:10px;font-weight:800;letter-spacing:.08em}
+.ft .mm-lk{display:flex;align-items:center;gap:clamp(12px,1.6vw,22px);min-width:0}
+.ft .mm-lk i{display:block;flex:none;background:currentColor;-webkit-mask:var(--u) center/contain no-repeat;mask:var(--u) center/contain no-repeat}
+.ft .mm-lk .hv{height:clamp(34px,4.4vw,62px);aspect-ratio:var(--a)}
+.ft .mm-lk .sn{height:clamp(30px,3.9vw,56px);aspect-ratio:var(--a)}
+.ft .mm-lk .sep{width:2px;align-self:stretch;margin:4px 0;background:currentColor;opacity:.35}
+.ft .mm-lk .subs{display:flex;flex-direction:column;align-items:flex-start;gap:clamp(4px,.6vw,8px)}
+.ft .mm-lk .sb{height:clamp(17px,2vw,28px);aspect-ratio:var(--a);-webkit-mask-position:left center!important;mask-position:left center!important}
+.ft .rsx{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;padding:20px 0;border-top:1px solid rgba(255,255,255,.16)}
+.ft .rsx-k{font-size:10px;font-weight:800;letter-spacing:.24em;color:var(--petrol);background:var(--lime);border-radius:999px;padding:7px 12px;line-height:1}
+.ft .rsx nav{display:flex;flex-wrap:wrap;gap:8px 26px}
+.ft .rsx a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.ft .rsx a span{color:var(--lime)}
+.ft .rsx a:hover{color:var(--lime);opacity:1}
+.ft-mid{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;border-top:1px solid rgba(255,255,255,.16);border-bottom:1px solid rgba(255,255,255,.16)}
+.ft-mid nav{display:flex;flex-wrap:wrap;gap:8px 26px}
+.ft-mid nav a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.ft-mid nav a:hover{color:var(--lime);opacity:1}
+.ft-soc{display:flex;gap:10px}
+.ft-soc a{display:flex;width:40px;height:40px;align-items:center;justify-content:center;border-radius:50%;border:1px solid rgba(255,255,255,.3);color:#fff}
+.ft-soc a:hover{background:var(--lime);color:var(--petrol);border-color:var(--lime)}
+.ft-soc svg{width:18px;height:18px}
+.ft-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;padding-top:22px;font-size:12px;color:#9FB7BB}
+.ft-bot div{display:flex;flex-wrap:wrap;gap:20px}
+.ft-bot a{color:#9FB7BB;text-decoration:none}.ft-bot a:hover{color:#fff}
+@media (max-width:820px){.ft .mm-r{grid-template-columns:34px 1fr 40px;gap:10px}.ft .mm-r .d{display:none}.ft .mm-lk .hv{height:28px}.ft .mm-lk .sn{height:24px}.ft .mm-lk .sb{height:13px}}
+
+@media (max-width:860px){.top nav{display:none}.cta{grid-template-columns:1fr;border-radius:24px}.grid{grid-template-columns:repeat(2,1fr);gap:30px 16px}.pl b{font-size:15px}.pl .net span{font-size:11px}}
+</style><style id="ctr">/* textes bien centres dans les bulles */.sec-tags{align-items:center}.tg{text-indent:.18em}.tg.out{text-indent:.3em}.tg.pole{text-indent:0}.pill{text-indent:.17em}.lg-tabs a{text-indent:.14em}.fmt span{text-indent:.12em}.cnt{text-indent:.08em}</style><link rel="canonical" href="https://hiving.me/talents/romane.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hiving">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://hiving.me/talents/romane.html">
+<meta property="og:title" content="Romane · Talent lifestyle · Hiving">
+<meta property="og:description" content="Romane (@byromxne), talent lifestyle en exclusivité chez Hiving. Écrire, monter, raconter, pour des vidéos où l’on se reconnaît.">
+<meta property="og:image" content="https://hiving.me/media/hiving-rooftop.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+</head><body>
+<div class="deco" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<header class="top" id="top"><a href="/" aria-label="hiving, accueil"><img src="../logo-hiving-bleu.png" alt="hiving"></a>
+ <nav aria-label="Menu principal"><a href="../roster/index.html" class="on">LE ROSTER</a><a href="../campagnes/index.html">NOS CAMPAGNES</a><a href="https://hivingstudio.fr/" target="_blank" rel="noopener">NOS STUDIOS</a><a href="https://www.hivingfood.fr" target="_blank" rel="noopener">HIVING FOOD</a></nav>
+ <a class="pill lime" href="/#brief">CONTACT</a></header>
+<section class="tl"><div class="big rv"><div class="pl" style="--r:3deg;--tr:-4deg"><span class="tp dk"></span><div class="ph"><img src="../roster/m/romane.webp" alt="Romane" loading="lazy"></div><div class="nm"><b>Romane</b><i class="pt" style="--pm:url(../pole-lifestyle.png);--pr:1055/215" role="img" aria-label="lifestyle"></i></div><div class="net"><span title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.2 1.7 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.1V15a6 6 0 1 1-6-6v3.3a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg>49,6 K</span><span title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>25,6 K</span></div></div></div><div class="rv"><nav class="crumb" aria-label="Fil d’Ariane"><a href="../roster/index.html">LE ROSTER</a><span>/</span><span>ROMANE</span></nav><div class="sec-tags"><span class="tg pole out" style="--m:url(../pole-lifestyle.png);--r:1055/215"><i role="img" aria-label="hiving lifestyle"></i></span><span class="tg navy">LIFESTYLE · DIVERTISSEMENT</span><span class="tg out">EN EXCLUSIVITÉ</span></div><h1>Romane</h1><span class="hd-h">@byromxne</span><p class="sec-s">Écrire, monter, raconter, pour des vidéos où l’on se reconnaît.</p><p class="sec-p">En exclusivité chez Hiving, qui l’accompagne au quotidien, du premier brief jusqu’à la diffusion.</p><div class="nets"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.2 1.7 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.1V15a6 6 0 1 1-6-6v3.3a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg><span><b>49,6 K</b><small>TIKTOK</small></span></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg><span><b>25,6 K</b><small>INSTAGRAM</small></span></span></div></div></section><section class="cta rv"><div><div class="sec-tags"><span class="tg lime">ET MAINTENANT</span><span class="tg out wh">ON EN PARLE</span></div><h2>Envie de bosser<br>avec <span class="hl">Romane ?</span></h2></div><div><p class="sec-s">Racontez-nous votre projet, on s’occupe du reste.</p><p class="sec-p">On revient vers vous sous 48h avec une première idée et un devis clair.</p><div class="act"><a class="pill lime" href="/?talent=romane#brief">LANCER UN BRIEF AVEC ROMANE →</a><a class="pill ghost" href="../roster/index.html">VOIR TOUT LE ROSTER</a></div></div></section><section class="sec"><div class="sec-h rv"><div><div class="sec-tags"><span class="tg lime">À DÉCOUVRIR</span><span class="tg navy">LE ROSTER</span></div><h2>D’autres talents<br>du pôle lifestyle.</h2></div><div class="pn"><a class="pill" href="perle.html">← PERLE</a><a class="pill" href="shana.html">SHANA →</a></div></div><div class="grid rv"><a href="../talents/shana.html" class="pl" style="--r:3deg;--tr:-4deg"><span class="tp dk"></span><div class="ph"><img src="../roster/m/shana.webp" alt="Shana" loading="lazy"></div><div class="nm"><b>Shana</b><i class="pt" style="--pm:url(../pole-lifestyle.png);--pr:1055/215" role="img" aria-label="lifestyle"></i></div><div class="net"><span title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.2 1.7 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.1V15a6 6 0 1 1-6-6v3.3a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg>202 K</span><span title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>33,9 K</span></div></a><a href="../talents/vincent.html" class="pl" style="--r:-2deg;--tr:3deg"><span class="tp"></span><div class="ph"><img src="../roster/m/vincent.webp" alt="Vincent" loading="lazy"></div><div class="nm"><b>Vincent</b><i class="pt" style="--pm:url(../pole-lifestyle.png);--pr:1055/215" role="img" aria-label="lifestyle"></i></div><div class="net"><span title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.2 1.7 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.1V15a6 6 0 1 1-6-6v3.3a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg>1,2 M</span><span title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>205 K</span><span title="Snapchat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3c3.3 0 5 2.4 5 5.3v2.2l1.8-.6.6 1.4-2.3 1.2c.5 1.5 1.7 2.6 3.4 3.1l-.4 1.2-2.2.4-.5 1.5-2.4-.3c-.9.6-1.9 1.4-3 1.4s-2.1-.8-3-1.4l-2.4.3-.5-1.5-2.2-.4-.4-1.2c1.7-.5 2.9-1.6 3.4-3.1L4.6 11.3l.6-1.4 1.8.6V8.3C7 5.4 8.7 3 12 3z"/></svg>60 K</span></div></a><a href="../talents/xela.html" class="pl" style="--r:5deg;--tr:-6deg"><span class="tp dk"></span><div class="ph"><img src="../roster/m/xela.webp" alt="Xela" loading="lazy"></div><div class="nm"><b>Xela</b><i class="pt" style="--pm:url(../pole-lifestyle.png);--pr:1055/215" role="img" aria-label="lifestyle"></i></div><div class="net"><span title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.2 1.7 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.1V15a6 6 0 1 1-6-6v3.3a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg>212 K</span><span title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>43,4 K</span></div></a><a href="../talents/aimie.html" class="pl" style="--r:-5deg;--tr:4deg"><span class="tp"></span><div class="ph"><img src="../roster/m/aimie.webp" alt="Aimie" loading="lazy"></div><div class="nm"><b>Aimie</b><i class="pt" style="--pm:url(../pole-lifestyle.png);--pr:1055/215" role="img" aria-label="lifestyle"></i><i class="pt" style="--pm:url(../pole-sport.png);--pr:798/199" role="img" aria-label="sport"></i></div><div class="net"><span title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.2 1.7 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.1V15a6 6 0 1 1-6-6v3.3a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg>1,4 M</span><span title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>612 K</span><span title="Snapchat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3c3.3 0 5 2.4 5 5.3v2.2l1.8-.6.6 1.4-2.3 1.2c.5 1.5 1.7 2.6 3.4 3.1l-.4 1.2-2.2.4-.5 1.5-2.4-.3c-.9.6-1.9 1.4-3 1.4s-2.1-.8-3-1.4l-2.4.3-.5-1.5-2.2-.4-.4-1.2c1.7-.5 2.9-1.6 3.4-3.1L4.6 11.3l.6-1.4 1.8.6V8.3C7 5.4 8.7 3 12 3z"/></svg>166 K</span></div></a></div></section>
+<footer class="ft" id="foot">
+ <div class="ft-in">
+  <div class="mm">
+   <div class="mm-hd"><span class="tg out wh">LE GROUPE</span><h3>Une même maison, trois métiers.</h3></div>
+   <div class="mm-r here"><span class="n">01</span><span class="mm-lk"><i class="hv" style="--u:url(../grp/hiving-white.webp);--a:1200/387" role="img" aria-label="hiving"></i><span class="sep"></span><span class="subs"><i class="sb" style="--u:url(../grp/hiving-lifestyle-sub-white.webp);--a:1055/215" role="img" aria-label="lifestyle"></i><i class="sb" style="--u:url(../grp/hiving-sport-sub-white.webp);--a:798/199" role="img" aria-label="sport"></i></span></span><span class="d">Lifestyle et sport, l'agence de talents du groupe.</span><span class="ar">ICI</span></div>
+   <a class="mm-r" href="https://www.hivingfood.fr" target="_blank" rel="noopener" aria-label="hiving food, nouvel onglet"><span class="n">02</span><span class="mm-lk"><i class="hv" style="--u:url(../grp/hiving-white.webp);--a:1200/387" role="img" aria-label="hiving"></i><span class="sep"></span><i class="sb" style="--u:url(../grp/hiving-food-sub-white.webp);--a:732/195" role="img" aria-label="food"></i></span><span class="d">Chefs, pâtissiers et food creators.</span><span class="ar" aria-hidden="true">→</span></a>
+   <a class="mm-r" href="https://sense.contact" target="_blank" rel="noopener" aria-label="SËNSE, studio créatif, nouvel onglet"><span class="n">03</span><span class="mm-lk"><i class="sn" style="--u:url(../grp/sense-white.webp);--a:1000/302" role="img" aria-label="SËNSE"></i></span><span class="d">Le studio créatif, stratégie, prod et amplification.</span><span class="ar" aria-hidden="true">→</span></a>
+  </div>
+  <div class="rsx"><span class="rsx-k">RESSOURCES</span><nav><a href="../carnet/index.html">Le carnet <span aria-hidden="true">→</span></a><a href="../expertises/index.html">Nos expertises <span aria-hidden="true">→</span></a><a href="../expertises/glossaire.html">Le glossaire <span aria-hidden="true">→</span></a><a href="../roster/index.html">Le roster <span aria-hidden="true">→</span></a><a href="/#projets">Nos campagnes <span aria-hidden="true">→</span></a><a href="/#studios">Nos studios <span aria-hidden="true">→</span></a><a href="https://www.hivingfood.fr" target="_blank" rel="noopener">Hiving Food <span aria-hidden="true">→</span></a></nav></div>
+  <div class="ft-mid">
+   <nav><a href="/#poles">Nos pôles</a><a href="/#talents">Nos talents</a><a href="/#projets">Nos projets</a><a href="/#methode">Notre méthode</a><a href="/#studios">Nos studios</a><a href="/#brief">Votre brief</a><a href="/#faq">FAQ</a></nav>
+   <div class="ft-soc"><a href="https://www.instagram.com/hivingfr/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a><a href="https://fr.linkedin.com/company/hivingfr" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3 9h3v12H3zM9 9h2.9v1.7c.4-.8 1.5-1.9 3.4-1.9 3.2 0 3.7 2.1 3.7 4.8V21h-3v-6.6c0-1.6 0-3.6-2.2-3.6s-2.5 1.7-2.5 3.5V21H9z"/></svg></a></div>
+  </div>
+  <div class="ft-bot"><span>© 2026 Hiving. Tous droits réservés.</span><div><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Politique de confidentialité</a></div></div>
+ </div>
+</footer>
+<script>addEventListener("scroll",function(){document.getElementById("top").classList.toggle("sc",scrollY>10)},{passive:true});var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("vu");io.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});</script>
+<script id="acc">/* titres en capitales avec accents ou cedille, un peu plus d air entre les lignes pour que rien ne se touche */(function(){function run(){document.querySelectorAll("h1,h2,h3").forEach(function(e){var c=getComputedStyle(e);if(c.textTransform!=="uppercase")return;if(!/[àâäéèêëîïôöùûüçœ]/i.test(e.textContent))return;var fs=parseFloat(c.fontSize),lh=parseFloat(c.lineHeight);if(lh/fs<1.02)e.style.lineHeight="1.02"})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run()})();</script><!-- ===== flèches du site : uniquement le petit chevron, sans tige (commun à toutes les pages) ===== -->
+<style id="chv-css">svg.chv{position:static!important;display:inline-block!important;width:1em!important;height:1em!important;margin:0!important;vertical-align:-.15em;fill:none!important;stroke:currentColor!important;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;animation:none!important;flex:none;overflow:visible}svg.chv path{fill:none!important;stroke:currentColor!important;stroke-width:2.6!important;stroke-dasharray:none!important}</style>
+<script id="chv">
+(function(){
+var P={'\u2192':'M9 5l7 7-7 7','\u2190':'M15 5l-7 7 7 7','\u2197':'M9 5l7 7-7 7','\u2193':'M5 9l7 7 7-7','\u2191':'M5 15l7-7 7 7'},RE=/[\u2190-\u2193\u2197]/,SP=/([\u2190-\u2193\u2197])/,NS='http://www.w3.org/2000/svg';
+function svg(c){var s=document.createElementNS(NS,'svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('class','chv');s.setAttribute('aria-hidden','true');var p=document.createElementNS(NS,'path');p.setAttribute('d',P[c]);s.appendChild(p);return s}
+function one(n){var par=n.parentNode;if(!par||/^(SCRIPT|STYLE|TEXTAREA|OPTION|TITLE)$/.test(par.nodeName)||!RE.test(n.nodeValue))return;
+ var f=document.createDocumentFragment();n.nodeValue.split(SP).forEach(function(t){if(P[t])f.appendChild(svg(t));else if(t)f.appendChild(document.createTextNode(t))});par.replaceChild(f,n)}
+function fix(root){if(root.nodeType===3){one(root);return}if(root.nodeType!==1)return;var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),n,L=[];while(n=w.nextNode())if(RE.test(n.nodeValue))L.push(n);L.forEach(one)}
+function go(){fix(document.body);new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='characterData')one(m.target);else m.addedNodes.forEach(fix)})}).observe(document.body,{childList:true,subtree:true,characterData:true})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
+</script>
+</body></html>

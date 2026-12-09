@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hiving, le carnet</title>
+<meta name="description" content="Stratégie, tarifs, formats, cas pratiques. Ce qu'on apprend en faisant de l'influence lifestyle et sport, pour les marques et les créateurs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--petrol:#00363E;--petrol2:#0B4650;--lime:#C6EE8B;--paper:#F6F3EC;--paper2:#EFEAE0;--kraft:#C9A578;--mute:#5A6383;--line:rgba(0,54,62,.14)}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--petrol);font-family:Poppins,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+img{display:block}
+.mono{font-family:Poppins,sans-serif;font-weight:600}
+.top{position:fixed;left:0;right:0;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px max(20px,3vw);background:rgba(246,243,236,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+.top.sc{border-color:var(--line)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo img{height:22px;width:auto}
+.logo img+img{height:18px;padding-left:12px;border-left:1.5px solid var(--petrol)}
+.top nav{display:flex;gap:22px;font-size:11px;font-weight:800;letter-spacing:.16em}
+.top nav a{text-decoration:none;opacity:.75}
+.top nav a.on{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:2px solid currentColor;background:transparent;font-size:11px;font-weight:800;letter-spacing:.18em;white-space:nowrap;text-decoration:none;color:var(--petrol)}
+.pill.lime{background:var(--lime);border-color:var(--lime)}
+.pill.dark{background:var(--petrol);border-color:var(--petrol);color:#fff}
+.tg{display:inline-block;padding:7px 15px;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.18em;line-height:1.2;white-space:nowrap}
+.tg.lime{background:var(--lime)}
+.tg.navy{background:var(--petrol);color:#fff}
+.tg.out{border:1.5px solid rgba(0,54,62,.3);color:var(--mute);letter-spacing:.3em;padding:6px 15px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--petrol);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(20px,3vw)}
+.view[hidden]{display:none}
+
+/* accueil du carnet */
+.hero{padding:clamp(120px,16vh,170px) 0 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:end}
+.hero h1{margin:18px 0 0;font-size:clamp(44px,6.4vw,100px);font-weight:800;letter-spacing:-.055em;line-height:.9}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--lime) 0)}
+.hero p{margin:16px 0 0;max-width:560px;font-size:16px;line-height:1.6;color:var(--mute)}
+.stamp{transform:rotate(-6deg);border:2px solid var(--petrol);border-radius:10px;padding:12px 16px;text-align:center;font-size:11px;letter-spacing:.14em;line-height:1.6;background:var(--paper)}
+.stamp{position:relative}.st-emo{position:absolute;right:-26px;top:-30px;width:56px;height:56px;border-radius:50%;background:var(--lime);display:grid;place-items:center;transform:rotate(10deg)}.st-emo img{width:28px;height:28px}
+.feat .ing img,.card .im img,.art-ing img{mix-blend-mode:normal!important}
+.card .im{background:var(--lime)!important;border-radius:4px}
+.card:hover .im{background:#B9E672!important}
+.feat .ing,.art-ing{background:var(--lime)!important}
+.card .im img{inset:30% 0!important;width:100%!important;height:40%!important}
+.feat .ing img{inset:27%!important;width:46%!important;height:46%!important}
+.art-ing img{inset:28%!important;width:44%!important;height:44%!important}
+.stamp b{display:block;font-family:Poppins;font-size:15px;letter-spacing:-.01em;font-style:italic;font-weight:600}
+.une{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:22px;margin-top:20px}
+.feat{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 42%;align-items:center;gap:10px;background:var(--petrol);color:#fff;border-radius:26px;padding:clamp(26px,3.4vw,46px);text-decoration:none;overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.feat:hover{transform:translateY(-4px)}
+.feat .k{display:flex;gap:6px;flex-wrap:wrap}
+.feat .k .tg.out{border-color:rgba(255,255,255,.35);color:#cfdadb}
+.feat h2{margin:16px 0 0;font-size:clamp(30px,3.6vw,52px);font-weight:800;letter-spacing:-.04em;line-height:.98}
+.feat p{margin:14px 0 0;font-size:15px;line-height:1.6;color:rgba(255,255,255,.78);max-width:460px}
+.feat .meta{margin-top:22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:11px;letter-spacing:.12em;color:#cfdadb}
+.feat .ing{position:relative;aspect-ratio:1;border-radius:50%;background:var(--paper)}
+.feat .ing img{position:absolute;inset:6%;width:88%;height:88%;object-fit:contain;mix-blend-mode:multiply}
+.nl{background:var(--lime);border-radius:26px;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.nl h3{margin:12px 0 0;font-size:clamp(26px,2.6vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.nl p{margin:10px 0 0;font-size:14px;line-height:1.55}
+.nl small{font-size:11px;letter-spacing:.1em}
+.nl form{display:flex;flex-direction:column;gap:10px}
+.nl input[type=email]{width:100%;border:2px solid var(--petrol);background:var(--paper);border-radius:999px;padding:12px 16px;font:500 14px Poppins,sans-serif;color:var(--petrol);outline:none}
+.nl .pill{justify-content:center;cursor:pointer}
+.nl .ok{display:none;font-weight:700;font-size:15px}
+.nl.sent form{display:none}.nl.sent .ok{display:block}
+.nl .err{min-height:18px;font-size:12px;font-weight:600;color:#8a2a1e}
+.hp{position:absolute!important;left:-9999px!important}
+.sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:64px 0 22px;padding-bottom:14px;border-bottom:1.5px dashed rgba(0,54,62,.3)}
+.sec-h h2{margin:0;font-size:clamp(26px,2.6vw,38px);font-weight:800;letter-spacing:-.03em}
+.sec-h span{font-size:11px;letter-spacing:.14em;color:var(--mute)}
+.filt{display:flex;gap:8px;flex-wrap:wrap;margin:-6px 0 22px}
+.chip{border:1.5px solid rgba(0,54,62,.3);background:transparent;border-radius:999px;padding:8px 14px;font-size:11px;font-weight:800;letter-spacing:.12em}
+.chip.on{background:var(--petrol);border-color:var(--petrol);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 20px}
+.card{position:relative;display:flex;flex-direction:column;background:#fff;padding:16px 16px 18px;text-decoration:none;box-shadow:0 12px 28px rgba(0,54,62,.08);transform:rotate(var(--r,0deg));transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .3s;
+ -webkit-mask:radial-gradient(circle 5px at 50% 0,transparent 98%,#000) 0 0/12px 100%;mask:radial-gradient(circle 5px at 50% 0,transparent 98%,#000) 0 0/12px 100%}
+.card:nth-child(3n+1){--r:-.8deg}.card:nth-child(3n+2){--r:.7deg}.card:nth-child(3n){--r:-.4deg}
+.card:hover{transform:rotate(0) translateY(-6px);box-shadow:0 20px 40px rgba(0,54,62,.14)}
+.card[hidden]{display:none}
+.card .hd{display:flex;justify-content:space-between;padding:4px 0 10px;border-bottom:1.5px dashed rgba(0,54,62,.3);font-size:10px;font-weight:700;letter-spacing:.12em;color:var(--mute)}
+.card .im{position:relative;height:150px;margin-top:12px;background:var(--paper)}
+.card .im img{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);object-fit:contain;mix-blend-mode:multiply;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:hover .im img{transform:scale(1.06) rotate(-3deg)}
+.card .im .tg{position:absolute;left:8px;bottom:8px}
+.card h3{margin:14px 0 0;font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.card p{margin:8px 0 0;font-size:13px;line-height:1.55;color:var(--mute);flex:1}
+.card .ft{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:11px;letter-spacing:.1em}
+.card .ft b{font-family:Poppins;font-size:11px;font-weight:800;letter-spacing:.16em}
+.guides{margin-top:64px;background:var(--paper2);border-radius:26px;padding:clamp(24px,3.4vw,44px);display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:26px}
+.guides h2{margin:12px 0 0;font-size:clamp(26px,2.6vw,38px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.guides p{margin:10px 0 0;font-size:13px;color:var(--mute)}
+.guides ul{list-style:none;margin:0;padding:0;columns:2;column-gap:28px}
+.guides li{break-inside:avoid;border-bottom:1px solid var(--line)}
+.guides li a{display:flex;justify-content:space-between;gap:10px;padding:11px 2px;font-size:14px;font-weight:600;text-decoration:none}
+.guides li a:hover{padding-left:8px;transition:padding .25s}
+.guides li a span{opacity:.5}
+
+/* article */
+.art{padding:clamp(110px,14vh,150px) 0 40px}
+.back{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:.16em;text-decoration:none;opacity:.8}
+.art-hd{max-width:860px;margin:26px auto 0;text-align:center}
+.art-hd .ed{font-size:11px;letter-spacing:.14em;color:var(--mute)}
+.art-hd h1{margin:18px 0 0;font-size:clamp(38px,5.6vw,78px);font-weight:800;letter-spacing:-.045em;line-height:.98}
+.art-hd .meta{margin-top:18px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;font-size:12px;letter-spacing:.1em;color:var(--mute)}
+.art-ing{width:min(240px,50vw);aspect-ratio:1;margin:26px auto 0;border-radius:50%;background:var(--paper2);position:relative}
+.art-ing img{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain;mix-blend-mode:multiply}
+.body{max-width:720px;margin:34px auto 0}
+.chapo{font-size:clamp(19px,1.8vw,23px);line-height:1.5;font-weight:600;letter-spacing:-.01em;padding-left:20px;border-left:4px solid var(--lime)}
+.body h2{margin:44px 0 0;font-size:clamp(24px,2.4vw,32px);font-weight:800;letter-spacing:-.03em}
+.body p{margin:14px 0 0;font-size:17px;line-height:1.75;color:#173f45}
+.note{position:relative;margin:44px auto 0;max-width:560px;background:var(--kraft);color:#2d2416;padding:34px 28px 24px;clip-path:polygon(8% 0,92% 0,100% 10%,100% 100%,0 100%,0 10%);transform:rotate(-1.2deg);box-shadow:0 18px 30px rgba(0,0,0,.15)}
+.note::before{content:"";position:absolute;left:50%;top:12px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--petrol);box-shadow:inset 0 0 0 3px #e9dcc4}
+.note small{display:block;font-size:10px;font-weight:800;letter-spacing:.2em;opacity:.7}
+.note p{margin:10px 0 0;font-size:15px;line-height:1.6;color:#2d2416}
+.note b{display:block;margin-top:10px;font-style:italic}
+.bul{list-style:none;margin:18px 0 0;padding:0;counter-reset:b;border-top:1.5px dashed rgba(0,54,62,.28)}
+.bul li{counter-increment:b;position:relative;padding:16px 0 16px 58px;border-bottom:1.5px dashed rgba(0,54,62,.28);font-size:16px;line-height:1.6;color:#173f45}
+.bul li::before{content:counter(b,decimal-leading-zero);position:absolute;left:0;top:50%;transform:translateY(-50%);font-family:Poppins,sans-serif;font-weight:600;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--petrol);background:var(--lime);border-radius:6px;padding:4px 8px}
+.bul li b{display:block;font-weight:800;color:var(--petrol);font-size:17px;margin-bottom:2px}
+.body a{font-weight:600;text-decoration:none;background:linear-gradient(transparent 70%,var(--lime) 0)}
+.note a{background:none;text-decoration:underline}
+.retient{margin-top:44px;background:var(--lime);border-radius:20px;padding:26px 28px}
+.retient h2{margin:0!important;font-size:22px!important}
+.retient p{color:var(--petrol)!important}
+.sign{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:40px;padding-top:20px;border-top:1.5px dashed rgba(0,54,62,.3)}
+.sign small{display:block;font-size:10px;font-weight:800;letter-spacing:.2em;color:var(--mute)}
+.sign b{font-size:16px}
+.share{display:flex;gap:8px;align-items:center;font-size:11px;font-weight:800;letter-spacing:.16em}
+.share a{width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(0,54,62,.3);display:grid;place-items:center;text-decoration:none}
+.share a:hover{background:var(--lime);border-color:var(--lime)}
+.share svg{width:17px;height:17px}
+.soon{margin-top:34px;padding:22px;border:2px dashed rgba(0,54,62,.25);border-radius:18px;font-size:14px;color:var(--mute);text-align:center}
+.cta{margin:70px 0 0;background:var(--petrol);color:#fff;border-radius:26px;padding:clamp(30px,4vw,52px);display:flex;justify-content:space-between;align-items:flex-end;gap:22px;flex-wrap:wrap}
+.cta h2{margin:12px 0 0;font-size:clamp(32px,4.4vw,62px);font-weight:800;letter-spacing:-.045em;line-height:.92;text-transform:uppercase}
+.cta p{margin:12px 0 0;color:#cfdadb;font-size:15px}
+.cta .tg.out{border-color:rgba(255,255,255,.35);color:#cfdadb}
+.foot{margin-top:70px;padding:26px 0 40px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--mute)}
+.foot a{text-decoration:none}
+
+@media (max-width:900px){
+ .top nav{display:none}
+ .hero{grid-template-columns:1fr}.stamp{justify-self:start}
+ .une{grid-template-columns:1fr}
+ .feat{grid-template-columns:1fr}.feat .ing{width:58%;justify-self:end;margin-top:-10px}
+ .grid{grid-template-columns:1fr 1fr}
+ .guides{grid-template-columns:1fr}.guides ul{columns:1}
+}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<style id="ctr">/* textes bien centres dans les bulles */.sec-tags{align-items:center}.tg{text-indent:.18em}.tg.out{text-indent:.3em}.tg.pole{text-indent:0}.pill{text-indent:.17em}.lg-tabs a{text-indent:.14em}.fmt span{text-indent:.12em}.cnt{text-indent:.08em}</style><link rel="canonical" href="https://hiving.me/carnet/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hiving">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://hiving.me/carnet/">
+<meta property="og:title" content="Hiving, le carnet">
+<meta property="og:description" content="Stratégie, tarifs, formats, cas pratiques. Ce qu'on apprend en faisant de l'influence lifestyle et sport, pour les marques et les créateurs.">
+<meta property="og:image" content="https://hiving.me/media/hiving-rooftop.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+</head>
+<body data-hashpages>
+<header class="top" id="top">
+ <a class="logo" href="/" aria-label="hiving, accueil"><img src="logo-hiving-bleu.png" alt="hiving"></a>
+ <nav><a href="../roster/index.html">LE ROSTER</a><a href="../expertises/index.html">NOS EXPERTISES</a><a href="#" class="on" data-home>LE CARNET</a></nav>
+ <a class="pill lime" href="/#brief">CONTACT</a>
+</header>
+
+<main id="home" class="view">
+ <div class="wrap">
+  <section class="hero">
+   <div>
+    <div class="tags"><span class="tg lime">BLOG</span><span class="tg navy">LE CARNET</span><span class="tg out">LIFESTYLE ET SPORT</span></div>
+    <h1>Tout ce qu’on apprend<br>en faisant de <em>l’influence.</em></h1>
+    <p>Stratégie, tarifs, formats, cas pratiques. On documente ce qu’on observe sur le terrain, pour les marques et les créateurs.</p>
+   </div>
+   <div class="stamp mono"><span class="st-emo"><img src="ico/carnet.svg" alt=""></span>★ LE CARNET HIVING ★<b>« Si on l’a appris, on le partage. »</b>UN NOUVEL ARTICLE TOUTES LES 2 SEMAINES</div>
+  </section>
+
+  <div class="une">
+   <a class="feat" id="feat" href="#"></a>
+   <div class="nl" id="nl">
+    <div><span class="tg navy">LA LETTRE HIVING</span><h3>Un mail par mois. Zéro spam.</h3><p>Tendances, tarifs, cas d’études et coups de cœur de la rédac’, à lire entre deux stories.</p></div>
+    <form novalidate>
+     <label class="hp" aria-hidden="true">Ne pas remplir<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+     <input type="email" name="email" placeholder="Votre adresse e-mail" aria-label="Votre adresse e-mail" autocomplete="email">
+     <span class="err" role="status" aria-live="polite"></span>
+     <button class="pill dark" type="submit">S’ABONNER →</button>
+    </form>
+    <p class="ok">C’est noté, rendez-vous dans votre boîte le mois prochain.</p>
+    <small class="mono">1 MAIL / MOIS · DESINSCRIPTION EN 1 CLIC</small>
+   </div>
+  </div>
+
+  <div class="sec-h"><h2>Les autres rubriques</h2><span class="mono" id="cnt"></span></div>
+  <div class="filt" id="filt"></div>
+  <div class="grid" id="grid"></div>
+
+  <section class="guides">
+   <div><span class="tg out">GUIDES PRATIQUES</span><h2>Les essentiels</h2><p>Les sujets qu’on nous demande le plus.</p></div>
+   <ul id="gl"></ul>
+  </section>
+
+  <section class="cta"><div><span class="tg out">A VOUS DE JOUER</span><h2>Parlons de<br>votre projet</h2><p>Un produit, une campagne, une idée ? Envoyez-nous le brief, on vous répond sous 48h.</p></div><a class="pill lime" href="/#brief">LANCER UN BRIEF</a></section>
+  <footer class="foot"><span>© 2026 Hiving. Tous droits réservés.</span><span><a href="/mentions-legales.html">Mentions légales</a> · <a href="/confidentialite.html">Politique de confidentialité</a></span></footer>
+ </div>
+</main>
+
+<main id="art" class="view" hidden>
+ <div class="wrap art">
+  <a class="back" href="#" data-home data-back>← LE CARNET</a>
+  <header class="art-hd">
+   <div class="ed mono" id="aEd"></div>
+   <div class="tags" style="justify-content:center;margin-top:16px" id="aTags"></div>
+   <h1 id="aT"></h1>
+   <div class="meta mono" id="aMeta"></div>
+   <div class="art-ing"><img id="aImg" alt=""></div>
+  </header>
+  <article class="body" id="aBody"></article>
+  <div class="body">
+   <div class="sign"><div><small>SIGNE</small><b>La rédac’ Hiving</b></div>
+    <div class="share">PARTAGER
+     <a id="shLi" href="#" aria-label="Partager sur LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3 9h3v12H3zM9 9h2.9v1.7c.4-.8 1.5-1.9 3.4-1.9 3.2 0 3.7 2.1 3.7 4.8V21h-3v-6.6c0-1.6 0-3.6-2.2-3.6s-2.5 1.7-2.5 3.5V21H9z"/></svg></a>
+     <a id="shMail" href="#" aria-label="Partager par e-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+    </div>
+   </div>
+  </div>
+  <div class="sec-h"><h2>À lire ensuite</h2><span class="mono">LE CARNET</span></div>
+  <div class="grid" id="next"></div>
+  <section class="cta"><div><span class="tg out">A VOUS DE JOUER</span><h2>Parlons de<br>votre projet</h2><p>Un produit, une campagne, une idée ? Envoyez-nous le brief, on vous répond sous 48h.</p></div><a class="pill lime" href="/#brief">LANCER UN BRIEF</a></section>
+  <footer class="foot"><span>© 2026 Hiving. Tous droits réservés.</span><span><a href="/mentions-legales.html">Mentions légales</a> · <a href="/confidentialite.html">Politique de confidentialité</a></span></footer>
+ </div>
+</main>
+
+<script>
+/* les articles du carnet Hiving, lifestyle et sport */
+var ING={'STRATEGIE':'img/strategie.webp','TARIFS':'img/tarifs.webp','TENDANCES':'img/tendances.webp','GUIDE':'img/guide.webp','STUDIOS':'img/studios.webp','SPORT':'img/sport.webp'};
+var A=[
+ {slug:'guide-influence-lifestyle-2026',n:'01',cat:'STRATEGIE',t:'Le guide de l’influence lifestyle en 2026',d:'12 NOVEMBRE 2026',min:12,une:true,x:'Mode, beauté, voyage, art de vivre. Comment une marque lifestyle choisit ses créateurs, ses formats et ses indicateurs pour exister sur les réseaux, avec la méthode qu’on applique chez Hiving.'},
+ {slug:'tarifs-campagne-influence-2026',n:'02',cat:'TARIFS',t:'Combien coûte une campagne d’influence en 2026',d:'05 NOVEMBRE 2026',min:9,x:'Pas de grille toute faite chez nous, chaque campagne se chiffre sur demande. Voici ce qui fait varier le prix, poste par poste, pour arriver au rendez-vous en sachant quoi demander.'},
+ {slug:'tendances-influence-mode-beaute-2026',n:'03',cat:'TENDANCES',t:'Les tendances de l’influence mode et beauté en 2026',d:'29 OCTOBRE 2026',min:8,x:'Formats plus longs, créateurs experts, coulisses, retour du terrain. Ce qui marche vraiment cette année en mode et en beauté sur Instagram et TikTok.'},
+ {slug:'brief-campagne-influence-modele',n:'04',cat:'GUIDE',t:'Brief de campagne influence, le modèle Hiving',d:'22 OCTOBRE 2026',min:10,x:'Le modèle de brief qu’on utilise avec les marques. Les sections à remplir, les questions à se poser et les erreurs qui font perdre des semaines.'},
+ {slug:'choisir-agence-influence',n:'05',cat:'GUIDE',t:'Comment choisir son agence d’influence',d:'15 OCTOBRE 2026',min:8,x:'Roster exclusif ou catalogue, production intégrée ou sous-traitée, reporting clair ou flou. Les critères qui font vraiment la différence avant de signer.'},
+ {slug:'influence-sport-athletes-medias',n:'06',cat:'SPORT',t:'Influence sport, pourquoi les athlètes sont devenus des médias',d:'08 OCTOBRE 2026',min:7,x:'Tennis, trail, running. Les sportifs racontent désormais eux-mêmes leur préparation, leurs courses et leurs doutes. Ce que ça change pour les marques qui veulent s’associer à la performance.'},
+ {slug:'spark-ads-tiktok-mode-emploi',n:'07',cat:'TENDANCES',t:'Spark Ads TikTok, le mode d’emploi',d:'01 OCTOBRE 2026',min:7,x:'Sponsoriser la vidéo d’un créateur depuis son propre compte, sans perdre ce qui la rend crédible. Comment marchent les Spark Ads et comment s’en servir.'},
+ {slug:'ugc-ou-influence',n:'08',cat:'GUIDE',t:'UGC ou campagne d’influence, que choisir',d:'24 SEPTEMBRE 2026',min:7,x:'Les deux passent par des créateurs, mais ils ne servent pas la même chose. Audience, diffusion, droits d’usage, ce qu’il faut savoir pour faire le bon choix.'},
+ {slug:'louer-studio-tournage-paris',n:'09',cat:'STUDIOS',t:'Louer un studio de tournage à Paris, le guide',d:'17 SEPTEMBRE 2026',min:6,x:'Surface, lumière, équipement, prix à la journée. Tout ce qu’il faut savoir pour louer un plateau en région parisienne, avec l’exemple de nos deux studios à Clichy.'},
+ {slug:'loi-influence-2023-marques',n:'10',cat:'GUIDE',t:'Loi influence de 2023, ce que les marques doivent savoir',d:'10 SEPTEMBRE 2026',min:8,x:'Mention publicité, contrat écrit, images retouchées, secteurs encadrés. Les règles de la loi du 9 juin 2023 expliquées simplement pour les annonceurs.'}
+];
+/* Types : h = intertitre, p = paragraphe, ul = liste [titre, texte], note = note de la redac, ret = ce qu'on retient */
+var BODY={
+'guide-influence-lifestyle-2026':[
+ ['p','Le lifestyle est l’univers le plus disputé de l’influence. Tout le monde y publie, peu y émergent. Une marque de mode, de beauté ou de voyage qui veut exister en 2026 doit donc faire des choix précis, sur les créateurs, sur les formats et sur la façon de mesurer. Ce guide reprend la méthode qu’on applique chez Hiving, du brief au bilan.'],
+ ['h','Partir d’un objectif clair'],
+ ['p','Lancer une collection, faire connaître une nouvelle marque, installer un produit dans une routine, recruter une cible plus jeune. Chaque objectif appelle des créateurs, des formats et des indicateurs différents. Une campagne qui veut tout faire à la fois ne fait souvent rien de bien.'],
+ ['h','Choisir le goût avant l’audience'],
+ ['p','En lifestyle, une communauté suit un créateur pour son regard, pas pour ses placements. Le bon talent n’est donc pas forcément le plus suivi, c’est celui dont l’univers ressemble déjà à la marque. On regarde ce qu’il publie quand personne ne le paie, la qualité de ses commentaires et la façon dont sa communauté lui répond.'],
+ ['ul',[['L’affinité.','Le créateur porte-t-il déjà ce style, ce type de produit, cette façon de vivre ?'],['L’audience réelle.','Âge, pays, villes, centres d’intérêt. On vérifie que la communauté correspond à la cible.'],['La régularité.','Un créateur qui publie souvent et tient son niveau vaut mieux qu’un pic viral isolé.']]],
+ ['h','Des formats pensés pour chaque réseau'],
+ ['p','Un essayage en Reel, une routine en story, un vlog de voyage sur YouTube, une série sur TikTok. Le même message ne se raconte pas pareil partout. On adapte l’idée au réseau et au créateur, plutôt que de plaquer un format publicitaire.'],
+ ['h','Produire comme une vraie campagne'],
+ ['p','La qualité d’image compte de plus en plus en mode et en beauté. Chez Hiving, on tourne dans nos studios à Clichy ou en extérieur, avec notre direction artistique et notre équipe de montage. La marque valide chaque contenu avant la publication.'],
+ ['h','Mesurer ce qui compte'],
+ ['p','Les vues ne suffisent pas. On fixe au départ des indicateurs reliés à l’objectif, comme l’engagement, les clics, les codes promo ou les ventes quand la marque peut les suivre, et on rend un bilan clair en fin de campagne.'],
+ ['ret','Une campagne lifestyle réussie part d’un objectif net, d’un créateur qui a déjà le bon goût et d’une production soignée. Le reste, c’est de la régularité et de la mesure.']],
+'tarifs-campagne-influence-2026':[
+ ['p','C’est souvent la première question d’une marque, et la plus difficile à poser sans contexte. Le prix d’une campagne d’influence dépend de plusieurs postes qu’on peut tous ajuster. Les connaître permet de construire un budget réaliste et de comparer les devis à armes égales.'],
+ ['h','Les postes qui font le prix'],
+ ['ul',[['Les créateurs.','Leur notoriété, leur engagement et le nombre de contenus demandés.'],['Les formats.','Un Reel, une série TikTok, une story, une vidéo YouTube ou un live ne demandent pas le même travail.'],['La production.','Tournage chez le créateur, en extérieur ou en studio, direction artistique, montage.'],['Les droits d’usage.','Réutiliser les vidéos sur les comptes de la marque ou en publicité se négocie en durée et en territoire.'],['La diffusion payante.','Spark Ads, publicités partenaires sur Instagram, budget de sponsorisation.'],['L’exclusivité.','Demander à un créateur de ne pas travailler avec un concurrent pendant une période a une valeur.']]],
+ ['h','Pourquoi on travaille sur devis'],
+ ['p','Deux campagnes avec le même créateur peuvent coûter du simple au triple selon la production et les droits. Plutôt qu’une grille qui ne veut pas dire grand chose, on part de votre objectif et de votre budget, et on vous propose la meilleure combinaison. Le devis part sous 48h après le brief.'],
+ ['h','Comment optimiser son budget'],
+ ['ul',[['Moins de créateurs, mieux choisis.','Deux talents parfaitement alignés font souvent mieux que dix profils approximatifs.'],['Prévoir les droits dès le départ.','Les négocier après coup coûte presque toujours plus cher.'],['Penser à la diffusion.','Un petit budget de sponsorisation sur la meilleure vidéo peut doubler la portée.']]],
+ ['note','Chez Hiving, la production se fait en interne, dans nos studios. Pas d’intermédiaire, donc moins de marge empilée sur la facture.'],
+ ['ret','Le prix d’une campagne se construit poste par poste. Arrivez avec un objectif et une enveloppe, on vous dit ce qu’on peut faire de mieux avec.']],
+'tendances-influence-mode-beaute-2026':[
+ ['p','Les réseaux changent vite, mais certaines tendances s’installent vraiment. Voici ce qu’on observe cette année avec nos créateurs lifestyle, en mode comme en beauté.'],
+ ['h','Le retour des formats plus longs'],
+ ['p','Après des années de vidéos ultra courtes, les communautés regardent de nouveau des contenus plus longs quand ils racontent quelque chose. Un vlog de préparation, une routine complète, un voyage en plusieurs épisodes. Les marques qui acceptent de laisser de la place au récit y gagnent en attachement.'],
+ ['h','Les coulisses plutôt que la vitrine'],
+ ['p','Un essayage raté, un shooting vu de l’intérieur, un défilé raconté depuis les loges. Le public veut voir comment les choses se font. C’est aussi ce qui rend un placement crédible.'],
+ ['h','Des créateurs plus experts'],
+ ['p','En beauté surtout, les communautés attendent des explications. Pourquoi ce soin, comment l’appliquer, pour quel type de peau. Les créateurs qui savent expliquer prennent le pas sur ceux qui se contentent de montrer.'],
+ ['h','Le terrain et l’événement'],
+ ['p','Lancement en boutique, soirée créateurs, rencontre avec une communauté. Les marques mélangent de plus en plus contenu en ligne et moments réels, que les créateurs racontent ensuite. C’est le principe de nos soirées et événements avec les talents Hiving.'],
+ ['h','La transparence comme règle'],
+ ['p','Mention publicité claire, images retouchées signalées, avis sincères. Ce que la loi impose depuis 2023 est devenu une attente du public. Une communauté pardonne un placement assumé, beaucoup moins un placement caché.'],
+ ['ret','En 2026, l’influence lifestyle qui marche raconte, montre l’envers du décor et explique. Les créateurs qui ont un vrai savoir faire sortent du lot.']],
+'brief-campagne-influence-modele':[
+ ['p','Un bon brief fait gagner des semaines. Il évite les allers-retours, permet de caster juste et donne au créateur l’envie de s’impliquer. Voici le modèle qu’on utilise avec les marques.'],
+ ['h','Les sections à remplir'],
+ ['ul',[['La marque et le produit.','Ce que vous vendez, ce qui le rend différent, ce qu’il ne faut surtout pas dire.'],['L’objectif.','Notoriété, lancement, ventes, recrutement d’une nouvelle cible. Un objectif principal, pas cinq.'],['La cible.','Âge, pays, habitudes, ce qu’elle regarde sur les réseaux.'],['Le message.','Une idée centrale, formulée simplement.'],['Les formats et réseaux.','Instagram, TikTok, YouTube, stories, Reels, live.'],['Le calendrier.','Date de lancement, fenêtres à éviter, temps de validation côté marque.'],['Le budget.','Une enveloppe indicative, même large, change tout pour construire la proposition.'],['Les droits et la diffusion.','Réutilisation des contenus, sponsorisation, durée.'],['Les indicateurs.','Comment vous jugerez que la campagne a réussi.']]],
+ ['h','Les erreurs qui coûtent du temps'],
+ ['ul',[['Écrire le script à la place du créateur.','Le cadre vient de la marque, la façon de le dire vient du talent.'],['Oublier les validations internes.','Un juridique qui découvre la campagne la veille peut tout décaler.'],['Ne pas donner de budget.','Sans enveloppe, on propose à l’aveugle.']]],
+ ['note','Pas encore de brief ? Le formulaire en trois étapes de notre page d’accueil pose les bonnes questions. On complète le reste lors d’un appel de trente minutes.'],
+ ['ret','Un brief clair tient en une page. Objectif, cible, message, calendrier et budget, le reste se construit ensemble.']],
+'choisir-agence-influence':[
+ ['p','Toutes les agences d’influence ne font pas le même métier. Certaines mettent en relation, d’autres produisent, d’autres encore gèrent leurs propres talents. Avant de signer, voici les questions qui font vraiment la différence.'],
+ ['h','Roster exclusif ou catalogue partagé'],
+ ['p','Une agence qui travaille avec des créateurs en exclusivité les connaît vraiment. Elle sait comment ils travaillent, ce qu’ils acceptent et ce qu’ils refuseront. Un catalogue partagé entre plusieurs agences donne plus de choix, mais moins de maîtrise.'],
+ ['h','Production intégrée ou sous-traitée'],
+ ['p','Qui tourne, qui monte, qui fait la direction artistique ? Une agence qui produit en interne garde la main sur la qualité et les délais. Chez Hiving, tout se passe sous le même toit, dans nos studios à Clichy.'],
+ ['h','Un seul interlocuteur'],
+ ['p','Le casting, la création, la production et la diffusion gagnent à être suivis par la même équipe. C’est ce qui évite que le message se perde d’une étape à l’autre.'],
+ ['h','Un reporting que vous comprenez'],
+ ['p','Demandez à voir un exemple de bilan. Il doit relier les résultats à l’objectif de départ, pas seulement aligner des chiffres de vues.'],
+ ['h','Les questions à poser en rendez-vous'],
+ ['ul',[['Avec quels créateurs travaillez-vous en exclusivité ?',''],['Qui produit les contenus ?',''],['Comment gérez-vous les droits d’usage ?',''],['Quels indicateurs suivez-vous ?',''],['Pouvez-vous me montrer une campagne proche de la mienne ?','']]],
+ ['ret','La bonne agence connaît ses talents, produit elle-même et mesure ce qui compte pour vous. Le reste se voit dès le premier rendez-vous.']],
+'influence-sport-athletes-medias':[
+ ['p','Il y a quelques années, un athlète parlait surtout à travers les médias. Aujourd’hui, il raconte lui-même sa préparation, ses courses, ses blessures et ses doutes. Sa communauté le suit au quotidien, bien au-delà des résultats.'],
+ ['h','La performance comme récit'],
+ ['p','Une saison se raconte comme une série. L’entraînement, la course, la récupération, le prochain objectif. C’est ce qu’on construit avec Pablo autour du trail, avec un fil rouge qui mène jusqu’à la Diagonale des Fous, et ce que Gaël Monfils partage autour du tennis.'],
+ ['h','Ce que ça change pour une marque'],
+ ['ul',[['Une crédibilité immédiate.','Un équipement porté en course parle plus qu’une fiche produit.'],['Un engagement dans la durée.','On suit une préparation sur plusieurs mois, pas un post isolé.'],['Des moments forts.','Une arrivée, un record, une victoire. Des contenus qui partent tout seuls.']]],
+ ['h','Au delà du sport'],
+ ['p','Les athlètes parlent aussi de soin, de nutrition, de style. C’est ce qui permet à une marque de beauté ou de mode de s’associer à la performance, comme La Roche-Posay l’a fait avec Gaël Monfils.'],
+ ['h','L’événement en prolongement'],
+ ['p','Une course, un tournoi, une rencontre avec la communauté. Gaël & Friends à Roland-Garros a réuni 15 000 personnes. Ce type de moment se prépare avec les marques partenaires et se raconte ensuite sur les réseaux.'],
+ ['ret','En sport, l’athlète est devenu un média. Les marques qui s’installent dans son récit sur la durée en tirent bien plus qu’un simple placement.']],
+'spark-ads-tiktok-mode-emploi':[
+ ['p','Une vidéo de créateur qui marche bien en organique a déjà fait la moitié du travail. Elle a prouvé qu’elle accroche et que la communauté la regarde jusqu’au bout. Les Spark Ads servent à lui donner plus de portée, sans la transformer en publicité classique.'],
+ ['h','Ce que sont les Spark Ads'],
+ ['p','C’est un format publicitaire de TikTok qui permet de sponsoriser une publication déjà en ligne, celle de la marque ou celle d’un créateur avec son accord. La vidéo garde le nom du créateur, sa légende, son son et ses commentaires.'],
+ ['h','Pourquoi c’est si utile'],
+ ['ul',[['La confiance reste intacte.','Le public voit le contenu d’un créateur qu’il connaît, pas un spot de marque.'],['On sponsorise ce qui marche déjà.','Plutôt que de parier sur une création publicitaire, on pousse la vidéo qui a les meilleurs résultats.'],['On vise plus juste.','La diffusion payante permet de cibler une zone, un âge ou des centres d’intérêt.']]],
+ ['h','Comment ça se passe'],
+ ['ul',[['L’accord du créateur.','Il génère depuis son application un code d’autorisation pour la vidéo, avec une durée qu’il choisit.'],['La mise en place.','La marque ou l’agence entre ce code dans son gestionnaire de publicités et construit la campagne autour.'],['Le suivi.','On regarde la vidéo vivre jour après jour et on ajuste le budget sur celles qui performent le mieux.']]],
+ ['note','Les mêmes vidéos peuvent être déclinées sur Instagram avec les publicités partenaires. On adapte le plan de diffusion à chaque plateforme.'],
+ ['ret','Les Spark Ads font d’une bonne vidéo de créateur une vraie campagne. On garde l’authenticité, on ajoute la portée.']],
+'ugc-ou-influence':[
+ ['p','UGC et influence passent tous les deux par des créateurs. Pourtant, ils ne répondent pas au même besoin. Le bon choix dépend de ce que vous voulez obtenir.'],
+ ['h','L’influence, une audience'],
+ ['p','Dans une campagne d’influence, la marque s’appuie sur la communauté du créateur. Le contenu est publié sur son compte, devant des gens qui lui font confiance. On paie l’accès à cette audience autant que le contenu.'],
+ ['h','L’UGC, un contenu'],
+ ['p','En UGC, le créateur produit des vidéos que la marque publie elle-même, sur ses comptes ou en publicité. Le contenu n’est pas forcément diffusé chez le créateur. On paie la création et les droits d’usage.'],
+ ['h','Comment choisir'],
+ ['ul',[['Vous voulez être découvert.','L’influence, pour toucher une communauté nouvelle.'],['Vous voulez alimenter vos publicités.','L’UGC, pour tester plusieurs accroches et formats.'],['Vous voulez les deux.','On peut combiner, avec une vidéo publiée chez le créateur et réutilisée ensuite en publicité.']]],
+ ['h','Les droits, à cadrer dès le départ'],
+ ['p','Supports, durée, territoire, possibilité de modifier la vidéo, exclusivité. Tout se précise dans le contrat avant le tournage. C’est ce qui évite les mauvaises surprises au moment de relancer une publicité.'],
+ ['ret','L’influence apporte une audience, l’UGC apporte du contenu. On choisit selon l’objectif, et on peut très bien faire les deux.']],
+'louer-studio-tournage-paris':[
+ ['p','Un bon plateau change tout au rendu d’une vidéo. Lumière maîtrisée, son propre, décor prêt. Voici ce qu’il faut regarder avant de louer un studio en région parisienne.'],
+ ['h','Les critères qui comptent'],
+ ['ul',[['La surface.','Assez de recul pour la caméra, la lumière et l’équipe.'],['La lumière.','Des sources maîtrisées et, si possible, un plafond pensé pour accrocher l’éclairage.'],['Le décor.','Un plateau neutre, ou au contraire un vrai décor qui raconte déjà quelque chose.'],['L’accès.','Facile à rejoindre, avec de quoi décharger le matériel.']]],
+ ['h','Nos deux plateaux à Clichy'],
+ ['p','Nous louons nos deux studios à la journée, avec ou sans nos talents. La Cuisine Pro fait 80 m², tout inox sous un plafond noir, à 850 € HT la journée. La Cuisine Famille fait 65 m², avec un plan de travail en bois, un parquet en chevrons et des softboxes, à 1 000 € HT la journée.'],
+ ['h','Avec ou sans équipe'],
+ ['p','Vous pouvez venir avec votre propre équipe, ou nous confier la réalisation, le tournage et le montage. Dans ce cas, tout se fait sur place, du cadre à la livraison.'],
+ ['note','La réservation se fait sur hivingstudio.fr. Pour un projet plus large, envoyez-nous directement votre brief.'],
+ ['ret','Un studio se choisit pour sa lumière, sa surface et son décor. À Clichy, on vous propose deux ambiances très différentes, à quelques minutes de Paris.']],
+'loi-influence-2023-marques':[
+ ['p','La loi du 9 juin 2023 encadre l’influence commerciale en France. Elle concerne les créateurs, mais aussi les marques qui travaillent avec eux. Voici l’essentiel, expliqué simplement. Ce résumé est informatif et ne remplace pas un conseil juridique.'],
+ ['h','Afficher clairement la collaboration'],
+ ['p','Toute publication faite en échange d’une contrepartie doit le dire de façon claire, avec une mention comme « publicité » ou « collaboration commerciale ». Elle doit rester visible pendant toute la durée du contenu.'],
+ ['h','Signaler les images retouchées'],
+ ['p','Quand l’apparence d’une personne est modifiée par un filtre ou une retouche, la mention « Images retouchées » s’impose. Pour une image produite par intelligence artificielle, c’est « Images virtuelles ».'],
+ ['h','Un contrat écrit'],
+ ['p','Au delà d’un certain montant, le contrat entre la marque et le créateur doit être écrit. Il précise la mission, la rémunération et les avantages en nature. La marque et le créateur sont solidairement responsables en cas de dommage causé à un tiers.'],
+ ['h','Les secteurs encadrés'],
+ ['p','Certaines promotions sont interdites ou très encadrées, comme les actes de chirurgie esthétique, certains produits financiers ou les produits contrefaits. En beauté, les allégations sur les produits doivent aussi être prouvées.'],
+ ['note','Quand vous passez par Hiving, on vérifie les mentions et les contrats avant chaque publication.'],
+ ['ret','Transparence, contrat écrit, images signalées. Trois réflexes qui protègent la marque autant que le créateur.']]
+};
+A.forEach(function(a){if(BODY[a.slug])a.body=BODY[a.slug]});
+var GUIDES=[['L’influence lifestyle, le guide','guide-influence-lifestyle-2026'],['Combien coûte une campagne','tarifs-campagne-influence-2026'],['Choisir son agence d’influence','choisir-agence-influence'],['Le modèle de brief Hiving','brief-campagne-influence-modele'],['UGC ou influence','ugc-ou-influence'],['Spark Ads, le mode d’emploi','spark-ads-tiktok-mode-emploi'],['Louer un studio à Paris','louer-studio-tournage-paris'],['La loi influence de 2023','loi-influence-2023-marques']];
+var ICO={'guide-influence-lifestyle-2026':'ico/livre.svg','tarifs-campagne-influence-2026':'ico/ticket.svg','tendances-influence-mode-beaute-2026':'ico/flamme.svg','brief-campagne-influence-modele':'ico/carnet.svg','choisir-agence-influence':'ico/loupe.svg','influence-sport-athletes-medias':'ico/fusee.svg','spark-ads-tiktok-mode-emploi':'ico/telephone.svg','ugc-ou-influence':'ico/clap.svg','louer-studio-tournage-paris':'ico/cloche.svg','loi-influence-2023-marques':'ico/ia.svg'};
+function ico(a){return ICO[a.slug]||ING[a.cat]}
+
+var bySlug={};A.forEach(function(a){bySlug[a.slug]=a});
+function card(a){return '<a class="card" href="#'+a.slug+'" data-cat="'+a.cat+'"><div class="hd mono"><span>N°'+a.n+'</span><span>'+a.min+' MIN</span></div><div class="im"><img src="'+ico(a)+'" alt="" loading="lazy"><span class="tg navy">'+a.cat+'</span></div><h3>'+a.t+'</h3><p>'+a.x+'</p><div class="ft mono"><span>'+a.d+'</span><b>LIRE →</b></div></a>'}
+var f=A.filter(function(a){return a.une})[0];
+var feat=document.getElementById('feat');feat.href='#'+f.slug;
+feat.innerHTML='<div><div class="k"><span class="tg lime">A LA UNE</span><span class="tg out">'+f.cat+'</span></div><h2>'+f.t+'</h2><p>'+f.x+'</p><div class="meta mono"><span>'+f.d+' · '+f.min+' MIN</span><span class="pill lime">LIRE L’ARTICLE →</span></div></div><div class="ing"><img src="'+ico(f)+'" alt=""></div>';
+var rest=A.filter(function(a){return !a.une});
+document.getElementById('grid').innerHTML=rest.map(card).join('');
+document.getElementById('cnt').textContent=rest.length+' ARTICLES';
+var cats=['TOUT'].concat(rest.map(function(a){return a.cat}).filter(function(c,i,s){return s.indexOf(c)===i}));
+var filt=document.getElementById('filt');filt.innerHTML=cats.map(function(c,i){return '<button class="chip'+(i?'':' on')+'" data-c="'+c+'">'+c+'</button>'}).join('');
+filt.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;[].forEach.call(filt.children,function(x){x.classList.toggle('on',x===b)});
+ [].forEach.call(document.querySelectorAll('#grid .card'),function(c){c.hidden=!(b.dataset.c==='TOUT'||c.dataset.cat===b.dataset.c)})});
+document.getElementById('gl').innerHTML=GUIDES.map(function(g){return '<li><a href="#'+g[1]+'">'+g[0]+'<span>→</span></a></li>'}).join('');
+
+/* newsletter : fonction Vercel /api/newsletter du dépôt (voir docs/formulaires.md) */
+var nl=document.getElementById('nl'),nf=nl.querySelector('form');
+nf.addEventListener('submit',function(e){e.preventDefault();var em=nf.email.value.trim(),err=nf.querySelector('.err');
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){err.textContent='Adresse e-mail invalide.';return}err.textContent='';
+ fetch('/api/newsletter',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em,source:'carnet',website:nf.website.value})}).then(function(r){if(!r.ok)throw 0;nl.classList.add('sent')}).catch(function(){err.textContent='L’inscription n’a pas marché, réessayez ou écrivez-nous à contact@hiving.me.'})});
+
+/* navigation accueil / article */
+function render(){var s=location.hash.slice(1),a=bySlug[s];
+ document.getElementById('home').hidden=!!a;document.getElementById('art').hidden=!a;
+ if(!a){document.title='Hiving, le carnet';return}
+ document.title=a.t+' · Hiving';
+ document.getElementById('aEd').textContent='★ EDITION · '+a.d+(a.ed?' · '+a.ed:'')+' ★';
+ document.getElementById('aTags').innerHTML='<span class="tg navy">'+a.cat+'</span>';
+ document.getElementById('aT').textContent=a.t;
+ document.getElementById('aMeta').textContent=a.d+' · '+a.min+' MIN · PAR LA REDAC’ HIVING';
+ document.getElementById('aImg').src=ico(a);
+ var h='<p class="chapo">'+a.x+'</p>';
+ if(a.body)a.body.forEach(function(b){if(b[0]==='h')h+='<h2>'+b[1]+'</h2>';else if(b[0]==='p')h+='<p>'+b[1]+'</p>';else if(b[0]==='ul')h+='<ul class="bul">'+b[1].map(function(x){return '<li><b>'+x[0]+'</b>'+x[1]+'</li>'}).join('')+'</ul>';else if(b[0]==='note')h+='<aside class="note"><small>NOTE DE LA REDAC’</small><p>'+b[1]+'</p><b>la rédac’.</b></aside>';else if(b[0]==='ret')h+='<div class="retient"><h2>Ce qu’on retient</h2><p>'+b[1]+'</p></div>'});
+ else h+='<div class="soon">Le texte complet de cet article sera repris tel quel du site actuel une fois le modèle validé.</div>';
+ document.getElementById('aBody').innerHTML=h;
+ var u=encodeURIComponent(location.href);document.getElementById('shLi').href='https://www.linkedin.com/sharing/share-offsite/?url='+u;document.getElementById('shMail').href='mailto:?subject='+encodeURIComponent(a.t)+'&body='+u;
+ document.getElementById('next').innerHTML=A.filter(function(x){return x!==a}).slice(0,3).map(card).join('');
+ scrollTo(0,0)}
+addEventListener('hashchange',render);
+document.addEventListener('click',function(e){var h=e.target.closest('[data-home]');if(h){e.preventDefault();history.pushState('',document.title,location.pathname);render();scrollTo(0,0)}});
+addEventListener('scroll',function(){document.getElementById('top').classList.toggle('sc',scrollY>10)},{passive:true});
+render();
+</script>
+<!-- ===== bouton « retourner où vous en étiez » (commun à toutes les pages) ===== -->
+<style>
+#hv-ret{all:unset;position:fixed;right:20px;bottom:20px;z-index:150;box-sizing:border-box;display:flex;align-items:center;gap:12px;max-width:calc(100vw - 32px);padding:8px 10px 8px 8px;border-radius:999px;background:#00363E;color:#fff;font-family:Poppins,Helvetica,Arial,sans-serif;text-align:left;cursor:pointer;box-shadow:0 12px 30px rgba(0,30,35,.22);transform:translateY(14px);opacity:0;pointer-events:none;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .45s}
+#hv-ret.in{transform:none;opacity:1;pointer-events:auto}
+#hv-ret *{box-sizing:border-box;margin:0;padding:0;font-family:inherit}
+#hv-ret .hvr-ar{width:auto;flex:none;padding-left:8px;background:none;color:#C6EE8B;font-size:18px;font-weight:700;line-height:1;letter-spacing:0;transition:transform .3s}
+#hv-ret:hover .hvr-ar{transform:translateX(-3px)}
+#hv-ret .hvr-t{display:flex;flex-direction:column;gap:2px;min-width:0}
+#hv-ret .hvr-t b{display:block;font-size:10.5px;font-weight:800;letter-spacing:.12em;line-height:1.2;white-space:nowrap;color:#fff}
+#hv-ret .hvr-t i{display:block;font-style:normal;font-size:12px;font-weight:600;letter-spacing:0;line-height:1.2;color:rgba(255,255,255,.7);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:240px}
+#hv-ret .hvr-x{width:26px;height:26px;flex:none;border-radius:8px;display:grid;place-items:center;font-size:16px;line-height:1;color:rgba(255,255,255,.55)}
+#hv-ret .hvr-x:hover{color:#fff;background:rgba(255,255,255,.12)}
+#hv-ret:focus-visible{outline:2px solid #C6EE8B;outline-offset:3px}
+@media (max-width:700px){#hv-ret{right:16px;bottom:16px}}
+@media (prefers-reduced-motion:reduce){#hv-ret{transition:none}}
+</style>
+<script>
+(function(){
+var K='hv-from',RK='hv-restore';
+function g(k){try{return sessionStorage.getItem(k)}catch(e){return null}}
+function s(k,v){try{v==null?sessionStorage.removeItem(k):sessionStorage.setItem(k,v)}catch(e){}}
+function here(){return location.pathname+location.hash}
+var hashPages=document.body.hasAttribute('data-hashpages');
+function title(){var t=document.title.split('·')[0].trim();if(/Hiving Burger/.test(t))t='L’accueil';var h=document.querySelector('#art:not([hidden]) h1');return hashPages&&h?h.textContent.trim():t}
+/* le bouton */
+var b=document.createElement('button');b.type='button';b.id='hv-ret';b.setAttribute('aria-label','Retourner où vous en étiez');
+b.innerHTML='<span class="hvr-ar" aria-hidden="true">←</span><span class="hvr-t"><b>RETOURNER OÙ VOUS EN ÉTIEZ</b><i></i></span><span class="hvr-x" role="button" aria-label="Masquer">×</span>';
+document.body.appendChild(b);
+/* on retient d'ou l'on part, et a quelle hauteur */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||e.defaultPrevented&&!a.hasAttribute('data-ret'))return;
+ var h=a.getAttribute('href')||'';if(a.target==='_blank'||/^(mailto:|tel:|https?:|javascript:)/i.test(h))return;
+ if(h.charAt(0)==='#'&&!hashPages)return;if(a.hasAttribute('data-back')&&b._f&&b.classList.contains('in')){e.preventDefault();e.stopImmediatePropagation();b.click();return}if(a.closest('#hv-ret')||a.hasAttribute('data-noret'))return;
+ s(K,JSON.stringify({u:here(),y:Math.round(scrollY),t:title()}))},true);
+function upd(){var f=g(K);if(f){try{f=JSON.parse(f)}catch(e){f=null}}
+ if(!f||f.u===here()){b.classList.remove('in');return}
+ b.querySelector('.hvr-t i').textContent=f.t||'Page précédente';b.classList.add('in');b._f=f}
+b.addEventListener('click',function(e){if(e.target.closest('.hvr-x')){s(K,null);b.classList.remove('in');return}
+ var f=b._f;if(!f)return;s(K,null);s(RK,String(f.y));b.classList.remove('in');
+ var p=f.u.split('#');if(p[0]===location.pathname&&hashPages){if(location.hash!=='#'+(p[1]||''))location.hash=p[1]||'';else rest()}else location.href=f.u});
+/* retour pile a la bonne hauteur, meme si la page se met en place un peu apres */
+function rest(){var y=g(RK);if(y==null)return;s(RK,null);y=+y;[30,250,700,1400].forEach(function(t){setTimeout(function(){scrollTo(0,y)},t)})}
+addEventListener('hashchange',function(){setTimeout(function(){rest();upd()},20)});
+addEventListener('pageshow',function(){rest();upd()});
+rest();upd();
+})();
+</script>
+
+<script id="acc">/* titres en capitales avec accents ou cedille, un peu plus d air entre les lignes pour que rien ne se touche */(function(){function run(){document.querySelectorAll("h1,h2,h3").forEach(function(e){var c=getComputedStyle(e);if(c.textTransform!=="uppercase")return;if(!/[àâäéèêëîïôöùûüçœ]/i.test(e.textContent))return;var fs=parseFloat(c.fontSize),lh=parseFloat(c.lineHeight);if(lh/fs<1.02)e.style.lineHeight="1.02"})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run()})();</script><!-- ===== flèches du site : uniquement le petit chevron, sans tige (commun à toutes les pages) ===== -->
+<style id="chv-css">svg.chv{position:static!important;display:inline-block!important;width:1em!important;height:1em!important;margin:0!important;vertical-align:-.15em;fill:none!important;stroke:currentColor!important;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;animation:none!important;flex:none;overflow:visible}svg.chv path{fill:none!important;stroke:currentColor!important;stroke-width:2.6!important;stroke-dasharray:none!important}</style>
+<script id="chv">
+(function(){
+var P={'\u2192':'M9 5l7 7-7 7','\u2190':'M15 5l-7 7 7 7','\u2197':'M9 5l7 7-7 7','\u2193':'M5 9l7 7 7-7','\u2191':'M5 15l7-7 7 7'},RE=/[\u2190-\u2193\u2197]/,SP=/([\u2190-\u2193\u2197])/,NS='http://www.w3.org/2000/svg';
+function svg(c){var s=document.createElementNS(NS,'svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('class','chv');s.setAttribute('aria-hidden','true');var p=document.createElementNS(NS,'path');p.setAttribute('d',P[c]);s.appendChild(p);return s}
+function one(n){var par=n.parentNode;if(!par||/^(SCRIPT|STYLE|TEXTAREA|OPTION|TITLE)$/.test(par.nodeName)||!RE.test(n.nodeValue))return;
+ var f=document.createDocumentFragment();n.nodeValue.split(SP).forEach(function(t){if(P[t])f.appendChild(svg(t));else if(t)f.appendChild(document.createTextNode(t))});par.replaceChild(f,n)}
+function fix(root){if(root.nodeType===3){one(root);return}if(root.nodeType!==1)return;var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),n,L=[];while(n=w.nextNode())if(RE.test(n.nodeValue))L.push(n);L.forEach(one)}
+function go(){fix(document.body);new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='characterData')one(m.target);else m.addedNodes.forEach(fix)})}).observe(document.body,{childList:true,subtree:true,characterData:true})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
+</script>
+</body>
+</html>

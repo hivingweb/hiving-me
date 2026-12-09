@@ -1,527 +1,984 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hiving, l’agence de talents lifestyle, sport et food</title>
+<meta name="description" content="Hiving accompagne 28 créateurs en exclusivité en lifestyle, sport et food. Une équipe qui imagine les campagnes avec eux, de l’idée à la diffusion, et deux studios de tournage à Clichy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;0,600;0,700;0,800;1,300&display=swap">
+<style>
+/* Accueil du site hiving, meme logique que la maquette Food : typo, pastilles, bulles, textes */
+:root{--deep:#00262C;--petrol:#00363E;--petrol2:#0B4650;--lime:#C6EE8B;--paper:#F6F3EC;--mute:#5A6383;--mute2:#9FB7BB;--font:"Poppins",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--petrol);font-family:var(--font);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
 
-<title>Hiving · Agence d'influence et maison de créateurs à Paris</title>
-<meta name="description" content="Hiving, agence d'influence et maison de créateurs à Paris (Clichy) : 28 talents en exclusivité, 145m² de studios, production intégrée. Rabanne, adidas…">
-<meta name="keywords" content="agence d'influence, agence d'influence Paris, agence influence marketing, agence d'influenceurs, marketing d'influence, agence de créateurs, maison de talents, production de contenu, UGC, brand content, agence influence lifestyle, agence influence sport, studio Clichy, Hiving, Hiving Food, Gaël Monfils">
-<meta name="author" content="Hiving">
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#0E3B3C">
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="canonical" href="https://hiving.me/">
+/* barre du haut, reprise de la Food */
+.top{position:fixed;left:0;right:0;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px max(20px,2.2vw);color:var(--petrol)}
+.logo{display:flex;align-items:center}
+.logo img{display:block;height:20px;width:auto}
+.top nav{display:flex;gap:18px;font-size:11px;font-weight:800;letter-spacing:.16em}
+.top nav a{opacity:.8;transition:opacity .3s}
+.top nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.pill{display:inline-block;padding:8px 16px;border-radius:999px;border:2px solid currentColor;background:transparent;color:inherit;font-size:11px;font-weight:800;letter-spacing:.18em;white-space:nowrap}
+.pill.lime{background:var(--lime);border-color:var(--lime);color:var(--petrol)}
+.pill:focus-visible,.home-kit:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
 
-<!-- Open Graph -->
+/* pastilles */
+.tg{display:inline-block;padding:6px 12px;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.18em;line-height:1.2;white-space:nowrap}
+.tg.lime{background:var(--lime);color:var(--petrol)}
+.tg.navy{background:var(--petrol);color:#fff}
+.tg.out{border:1.5px solid rgba(11,18,53,.25);color:var(--mute);font-weight:700;letter-spacing:.3em;padding:5px 12px;background:#fff}
+
+/* accueil */
+.home{position:relative;height:100vh;height:100svh;min-height:640px;overflow:hidden;background:#fff}
+.home-txt{position:absolute;z-index:2;left:max(24px,5vw);top:50%;transform:translateY(-50%);width:min(520px,38vw)}
+.h1-logo{margin:0}
+.h1-logo img{display:block;height:clamp(54px,6.4vw,108px);width:auto}
+.home-t{margin:18px 0 0;font-size:clamp(28px,2.9vw,46px);font-weight:800;letter-spacing:-.05em;line-height:.92;text-transform:uppercase}
+.home-t span{display:inline-block;margin-top:.08em;padding:0 .12em;background:var(--lime);border-radius:.12em;transform:rotate(-1.5deg)}
+.home-s{margin:18px 0 0;max-width:16em;font-size:clamp(18px,1.6vw,24px);font-weight:800;line-height:1.15;letter-spacing:-.03em}
+.home-p{margin:10px 0 0;max-width:30em;font-size:clamp(13px,.95vw,15px);line-height:1.6;color:var(--mute)}
+.home-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.home-cta .pill{padding:11px 20px}
+.home-kit{display:inline-flex;align-items:center;gap:11px;margin-top:14px;padding:7px 16px 7px 7px;border-radius:999px;background:var(--petrol);box-shadow:0 14px 32px rgba(0,54,62,.28);color:#fff;transition:transform .25s,box-shadow .25s}
+.home-kit:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(0,54,62,.18)}
+.hk-i{display:flex;width:34px;height:34px;border-radius:50%;background:var(--lime);color:var(--petrol);align-items:center;justify-content:center;flex:none}
+.hk-i svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hk-t{display:flex;flex-direction:column;line-height:1.25;text-align:left}
+.hk-t b{font-size:13px;font-weight:800}
+.hk-t i{font-style:normal;font-size:11px;color:#B9D3CF}
+.hk-a{font-size:18px;font-weight:800;margin-left:4px;color:var(--lime)}
+.tg.pole{display:inline-flex;align-items:center;padding:7px 14px}
+.tg.pole i{display:block;height:15px;aspect-ratio:var(--r);background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.tg.pole.out{color:var(--petrol);padding:6px 13px}
+.home-tags{position:absolute;left:max(24px,2.2vw);bottom:28px;z-index:3;display:flex;gap:8px}
+.home-hint{position:absolute;left:0;right:0;bottom:26px;display:flex;flex-direction:column;align-items:center;gap:10px;font-size:10px;font-weight:700;letter-spacing:.24em;color:var(--mute);pointer-events:none}
+.home-hint svg{display:block;width:18px;height:18px;color:var(--petrol);animation:hintb 1.8s ease-in-out infinite}
+.home-hint svg path{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@keyframes hintb{0%,100%{transform:translateY(0);opacity:.6}50%{transform:translateY(6px);opacity:1}}
+@keyframes hint{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* collage de photos */
+.wall{position:absolute;z-index:1;right:8.8vw;top:50%;width:min(48vw,calc((100vh - 250px) * 1.134));aspect-ratio:1026/808;transform:translateY(-54%)}
+.wall svg{display:block;width:100%;height:100%;overflow:visible}
+.wall g{animation:drop 1s var(--d,0s) cubic-bezier(.2,.75,.2,1) both}
+@keyframes drop{from{opacity:0;transform:translateY(40px)}}
+.home-txt>*{animation:up .9s cubic-bezier(.2,.75,.2,1) both}
+.home-txt>*:nth-child(2){animation-delay:.08s}.home-txt>*:nth-child(3){animation-delay:.14s}.home-txt>*:nth-child(4){animation-delay:.2s}.home-txt>*:nth-child(5){animation-delay:.26s}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+
+
+/* objets en apesanteur, places d'apres la composition ChatGPT */
+.flo{position:absolute;inset:0;pointer-events:none}
+.ob{position:absolute;z-index:3;left:var(--x);top:var(--y);width:var(--w);will-change:transform}
+.ob.back{z-index:0}
+.ob.fl img{filter:drop-shadow(0 14px 14px rgba(0,30,35,.14))}
+.ob.fl{opacity:0}
+.ob img{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 18px rgba(0,30,35,.16))}
+.ob.far img{filter:blur(1.6px) drop-shadow(0 10px 10px rgba(0,30,35,.12))}
+@keyframes bob{from{transform:translateY(-6px) rotate(calc(var(--r,0deg) - 2deg))}to{transform:translateY(8px) rotate(calc(var(--r,0deg) + 2deg))}}
+.ob-lunettes{--x:30.6%;--y:8.5%;--w:min(17.4vw,27vh);--t:7s}
+.ob-balle{--x:76.7%;--y:5%;--w:min(5.4vw,8.5vh);--t:6s;--dl:-2s}
+.ob-rouge{--x:33.6%;--y:28.5%;--w:min(9.6vw,15vh);--t:8s;--dl:-1s}
+.ob-parfum{--x:29%;--y:53%;--w:min(11vw,17vh);--t:7.5s;--dl:-3s}
+.ob-chaussure{--x:42.5%;--y:59.5%;--w:min(24vw,37vh);--t:8.5s;--dl:-4s}
+.ob-citron{--x:69.5%;--y:74%;--w:min(14.2vw,22vh);--t:6.5s;--dl:-2.5s}
+@media (max-width:820px){
+ .ob-rouge,.ob-parfum{display:none}
+ .home{padding-bottom:150px}
+ .ob-lunettes{--x:-2%;--y:51%;--w:23vw}
+ .ob-balle{--x:87%;--y:48.5%;--w:7.5vw}
+ .ob-chaussure{--x:22%;--y:72.5%;--w:33vw}
+ .ob-citron{--x:74%;--y:83%;--w:18vw}
+}
+@media (max-height:760px){.home-hint{display:none}}
+@media (max-width:1000px){.top nav{display:none}}
+@media (max-width:820px){
+ .home{height:auto;min-height:0;padding:84px 20px 90px}
+ .home-txt{position:relative;left:auto;top:auto;transform:none;width:auto;text-align:center}
+ .h1-logo img{height:15vw;margin:0 auto}
+ .home-s,.home-p{margin-left:auto;margin-right:auto}
+ .home-s{font-size:20px}.home-p{font-size:13px}.home-t{font-size:clamp(38px,11vw,56px)}
+ .home-cta{justify-content:center}
+ .wall{position:relative;right:auto;top:auto;transform:none;width:auto;margin:34px -6px 0}
+ .home-tags{left:0;right:0;bottom:24px;justify-content:center}
+ .home-hint{display:none}
+}
+
+/* ordinateur : tout est posé dans une scène aux proportions de la composition, pour garder les mêmes placements quel que soit l'écran */
+@media (min-width:821px){
+ .stage{position:absolute;left:50%;top:50%;width:min(96vw,calc((100vh - 210px) * 2.051));aspect-ratio:1585/992;transform:translate(-50%,-50%);container-type:inline-size}
+ .home-txt{left:4.2%;top:27.5%;transform:none;width:30.5%}
+ .home-cta{flex-wrap:nowrap}
+ .h1-logo img{height:6.4cqw}
+ .home-s{margin-top:1.3cqw;max-width:none;font-size:max(15px,1.72cqw)}
+ .home-t{margin-top:0;font-size:max(30px,3.95cqw);white-space:nowrap}
+ .home-p{margin-top:.7cqw;font-size:max(12px,1cqw)}
+ .home-cta{margin-top:1.5cqw;gap:.65cqw}
+ .home-cta .pill{font-size:max(9.5px,.72cqw);padding:.8cqw 1.4cqw}
+ .home-kit{margin-top:1cqw;gap:.75cqw;padding:.45cqw 1.1cqw .45cqw .45cqw}
+ .hk-i{width:2.3cqw;height:2.3cqw}.hk-i svg{width:1.2cqw;height:1.2cqw}
+ .hk-t b{font-size:max(11px,.88cqw)}.hk-t i{font-size:max(9.5px,.72cqw)}
+ .hk-a{font-size:1.2cqw}
+ .wall{left:39.1%;right:auto;top:14.6%;width:52.3%;transform:none}
+ .ob-lunettes{--x:37.8%;--y:14.3%;--w:16.4%}
+ .ob-balle{--x:88.6%;--y:40%;--w:5.7%}
+ .ob-rouge{--x:72.6%;--y:4%;--w:7.6%}
+ .ob-parfum{--x:33.5%;--y:46.4%;--w:11.7%}
+ .ob-chaussure{--x:45.5%;--y:60%;--w:26%}
+ .ob-citron{--x:71.2%;--y:76.6%;--w:10.7%}
+}
+@media (max-width:820px){.stage{display:contents}}
+
+.wall .col{display:block;width:100%;height:auto;animation:drop 1s .05s cubic-bezier(.2,.75,.2,1) both}
+@media (min-width:821px){.home .wall{left:35.75%;top:13.6%;width:59%;aspect-ratio:2017/1514}}
+@media (max-width:820px){.home .wall{aspect-ratio:2017/1514;margin:20px -10px 0}}
+
+/* habillage des marges, d'apres la maquette ChatGPT */
+.deco{display:none}
+@media (min-width:821px){
+ .deco{display:block;position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+ .blob{position:absolute;border-radius:50%;filter:blur(40px)}
+ .blob-a{left:-14vw;top:-30vh;width:48vw;height:66vh;background:radial-gradient(closest-side,rgba(198,238,139,.55),rgba(198,238,139,.18) 60%,rgba(198,238,139,0));transform:rotate(-18deg)}
+ .blob-b{right:-12vw;bottom:-26vh;width:46vw;height:70vh;background:radial-gradient(closest-side,rgba(198,238,139,.5),rgba(198,238,139,.16) 60%,rgba(198,238,139,0));transform:rotate(-24deg)}
+ .curves{position:absolute;inset:0;width:100%;height:100%}
+ .curves path{fill:none;stroke:#C6EE8B;stroke-width:1.6;vector-effect:non-scaling-stroke;stroke-linecap:round}
+ .dots{position:absolute;background-image:radial-gradient(circle,rgba(0,54,62,.28) 1.2px,transparent 1.6px);background-size:26px 25px}
+ .dots-a{right:13.5%;top:14%;width:104px;height:100px}
+ .dots-b{left:3.6%;top:73%;width:104px;height:100px}
+ .mt{position:absolute;display:flex;gap:14px;font-size:10px;font-weight:700;letter-spacing:.24em;line-height:2;color:var(--petrol);white-space:nowrap}
+ .mt i{display:block;flex:none;width:22px;height:22px;background:var(--petrol);-webkit-mask:url(symbole.png) center/contain no-repeat;mask:url(symbole.png) center/contain no-repeat}
+ .mt-l{left:4.5%;top:9.4%;align-items:center}
+ .mt-l i{margin-top:0}
+ .mt-r{right:3%;top:29%;align-items:center;gap:14px}
+
+ .plus{position:absolute;right:7.8%;bottom:11.5%;width:24px;height:24px}
+ .plus path{stroke:#C6EE8B;stroke-width:1.6;fill:none}
+ .stage,.home-tags,.home-hint{z-index:1}
+}
+@media (max-width:1100px){.mt-r,.dots-a{display:none}}
+.poles .intro{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(24px,5vw,90px);align-items:end;padding:clamp(10px,3vh,40px) 0 clamp(16px,3vh,34px)}
+.poles .intro h2{font-size:clamp(40px,5.4vw,92px)}
+.poles .intro h2 em{font-style:italic;font-weight:300;letter-spacing:-.035em}
+.poles .lead{margin:0;font-size:clamp(16px,1.25vw,20px);line-height:1.55;font-weight:600;letter-spacing:-.01em}
+.poles .pts{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.poles .pts li{display:flex;flex-direction:column;gap:10px;padding-top:14px;border-top:1.5px solid rgba(0,54,62,.15)}
+.poles .pts b{font-size:10px;font-weight:700;letter-spacing:.24em;color:var(--mute)}
+.poles .pts span{font-size:13px;line-height:1.5;color:var(--mute)}
+.poles .pts strong{display:block;margin-bottom:4px;font-size:14px;font-weight:800;color:var(--petrol)}
+.poles .intro-r.rv{transition-delay:.12s}
+@media (max-width:900px){.poles .intro{grid-template-columns:1fr}.poles .pts{grid-template-columns:1fr}}
+/* intro des poles, option A3 */
+.poles .hd{text-align:center;max-width:1100px;margin:30px auto 40px}
+.poles .hd .eyebrow{justify-content:center}
+.poles .hd h2{margin-top:16px;font-size:clamp(44px,6.4vw,112px);letter-spacing:-.05em;line-height:.9}
+.poles .hd h2 em{font-style:italic;font-weight:300;letter-spacing:-.035em}
+.poles .hd .st{display:inline-block;padding:0 .18em;background:var(--lime);border-radius:.2em;transform:rotate(-2deg)}
+.poles .lg{display:inline-block;height:1em;aspect-ratio:var(--r);background:var(--petrol);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.poles .bub{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:36px}
+.poles .bub a{display:inline-flex;align-items:center;gap:14px;padding:8px 26px 8px 8px;border-radius:999px;background:#fff;border:1.5px solid rgba(0,54,62,.16);box-shadow:0 14px 30px -18px rgba(0,38,44,.35);font-size:clamp(20px,1.8vw,28px);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.poles .bub img{width:58px;height:58px;border-radius:50%;object-fit:cover}
+.poles .bub a:nth-child(1){transform:rotate(-3deg)}.poles .bub a:nth-child(2){transform:translateY(10px) rotate(2deg)}.poles .bub a:nth-child(3){transform:rotate(-1.5deg)}
+.poles .bub a:hover{transform:translateY(-4px) rotate(0)}
+/* section talents, option T2 */
+.tal{position:relative;z-index:2;background:#fff;padding:90px 0 100px;overflow:hidden}
+.tal .t-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;padding:0 max(20px,2.2vw);margin-bottom:44px}
+.tal .eyebrow{display:flex;align-items:center;gap:12px;font-size:10px;font-weight:700;letter-spacing:.24em}
+.tal .eyebrow i{width:20px;height:20px;background:var(--petrol);-webkit-mask:url(symbole.png) center/contain no-repeat;mask:url(symbole.png) center/contain no-repeat}
+.tal h2{margin:14px 0 0;font-size:clamp(42px,5.4vw,92px);font-weight:800;letter-spacing:-.05em;line-height:.9;text-transform:uppercase}
+.tal h2 em{font-style:italic;font-weight:300;letter-spacing:-.035em}
+.tal .t-r{max-width:30em}
+.tal .t-r .pill{margin-top:20px}
+.tal .row{overflow:hidden;padding:6px 0}
+.tal .row+.row{margin-top:12px}
+.tal .tr{display:flex;gap:16px;width:max-content;animation:tmq 70s linear infinite}
+.tal .row.rev .tr{animation-direction:reverse}
+.tal .row:hover .tr{animation-play-state:paused}
+@keyframes tmq{to{transform:translateX(-50%)}}
+.tal .card{width:clamp(150px,13vw,210px)}
+.tal .card .im{position:relative;aspect-ratio:3/4;border-radius:18px;overflow:hidden;background:#eef0ee}
+.tal .card:nth-child(odd) .im{transform:rotate(-1.5deg)}.tal .card:nth-child(even) .im{transform:rotate(1.5deg)}
+.tal .card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.tal .card:hover img{transform:scale(1.06)}
+.tal .card .im::after{content:"";background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300363E' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:15px;position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background-color:var(--lime);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;opacity:0;transform:scale(.6);transition:.3s}
+.tal .card:hover .im::after{opacity:1;transform:none}
+.tal .card b{display:block;margin-top:10px;font-size:14px;font-weight:800;text-transform:uppercase}
+.tal .card small{display:block;margin-top:2px;font-size:12px;color:var(--mute)}
+.tal .lg{display:inline-block;height:.95em;aspect-ratio:var(--r);background:currentColor;-webkit-mask:var(--m) left center/contain no-repeat;mask:var(--m) left center/contain no-repeat;vertical-align:-.12em}
+.tal .rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.tal .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.tal .tr{animation:none}}
+.tal{background:var(--petrol)!important;color:#fff}
+.tal .eyebrow i{background:var(--lime)}
+.tal .t-r p,.tal .card small{color:rgba(255,255,255,.7)}
+.tal .card .im{background:#0B4650}
+.top{transition:color .35s}.top .logo img{transition:filter .35s}
+.top.dark{color:#fff}.top.dark .logo img{filter:brightness(0) invert(1)}
+/* section projets, option Q1 droite */
+.pjs{position:relative;z-index:2;background:#fff;padding:90px 0 0;overflow:hidden}
+.pjs .p-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;padding:0 max(20px,2.2vw);margin-bottom:40px}
+.pjs .eyebrow{display:flex;align-items:center;gap:12px;font-size:10px;font-weight:700;letter-spacing:.24em}
+.pjs .eyebrow i{width:20px;height:20px;background:var(--petrol);-webkit-mask:url(symbole.png) center/contain no-repeat;mask:url(symbole.png) center/contain no-repeat}
+.pjs h2{margin:14px 0 0;font-size:clamp(42px,5.4vw,92px);font-weight:800;letter-spacing:-.05em;line-height:.9;text-transform:uppercase}
+.pjs .wrap{position:relative}
+.pjs .rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:10px max(20px,2.2vw) 50px;scroll-padding-left:max(20px,2.2vw);scrollbar-width:none}
+.pjs .rail::-webkit-scrollbar{display:none}
+.pjs .pj{position:relative;flex:0 0 clamp(250px,23vw,350px);aspect-ratio:3/4;scroll-snap-align:start;border-radius:22px;overflow:hidden;color:#fff;isolation:isolate;background:#0B4650;box-shadow:0 30px 60px -32px rgba(0,38,44,.5)}
+.pjs .pj:nth-child(even){margin-top:40px}
+.pjs .pj .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.pjs .pj:hover .ph{transform:scale(1.05)}
+.pjs .pj::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,38,44,.9) 0%,rgba(0,38,44,.45) 35%,rgba(0,38,44,0) 60%)}
+.pjs .lo{position:absolute;right:18px;top:18px;height:28px;max-width:45%;object-fit:contain}
+.pjs .lo-t{position:absolute;right:18px;top:18px;font-size:11px;font-weight:800;letter-spacing:.14em;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);padding:8px 14px;border-radius:999px}
+.pjs .pin{position:absolute;left:20px;right:20px;bottom:20px}
+.pjs .tag{display:inline-block;padding:5px 11px;border-radius:999px;background:var(--lime);color:var(--petrol);font-size:10px;font-weight:800;letter-spacing:.16em}
+.pjs .br{display:block;margin-top:10px;font-size:clamp(24px,2.2vw,36px);font-weight:800;letter-spacing:-.04em;line-height:.95;text-transform:uppercase}
+.pjs .who{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:13px;font-weight:600}
+.pjs .who img{width:32px;height:32px;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.pjs .kpi{display:block;margin-top:8px;font-size:13px;color:rgba(255,255,255,.75)}
+.pjs .nav{position:absolute;top:calc(50% - 30px);z-index:5;width:56px;height:56px;border-radius:50%;border:0;background:#fff;color:var(--petrol);font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 14px 30px -12px rgba(0,38,44,.45);transition:background .25s,transform .25s,opacity .25s;font-family:inherit}
+.pjs .nav:hover{background:var(--lime);transform:scale(1.08)}
+.pjs .nav[disabled]{opacity:0;pointer-events:none}
+.pjs .prev{left:max(12px,1.4vw)}.pjs .next{right:max(12px,1.4vw)}
+.pjs .trust{margin-top:30px}
+.pjs .lab{display:block;text-align:center;font-size:10px;font-weight:700;letter-spacing:.24em;color:var(--mute);margin-bottom:22px}
+.pjs .mq{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.pjs .mq .tr{display:flex;gap:64px;align-items:center;width:max-content;animation:pmq 50s linear infinite}
+@keyframes pmq{to{transform:translateX(-50%)}}
+.pjs .mq i{display:block;height:30px;width:110px;background:var(--petrol);opacity:.75;-webkit-mask:var(--u) center/contain no-repeat;mask:var(--u) center/contain no-repeat}
+.pjs .rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.pjs .rv.in{opacity:1;transform:none}
+@media (max-width:760px){.pjs .nav{width:44px;height:44px}.pjs .pj:nth-child(even){margin-top:0}}
+/* marques, sur le modele du site food */
+.mqs{position:relative;z-index:2;background:#fff;color:var(--petrol);padding:clamp(30px,5vh,60px) 0 clamp(80px,11vh,120px);overflow:hidden}
+.mqs .m-hd{padding:0 max(20px,2.2vw);display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap}
+.mqs .eyebrow{display:flex;align-items:center;gap:12px;font-size:10px;font-weight:700;letter-spacing:.24em}
+.mqs .eyebrow i{width:20px;height:20px;background:var(--petrol);-webkit-mask:url(symbole.png) center/contain no-repeat;mask:url(symbole.png) center/contain no-repeat}
+.mqs h2{margin:0;font-size:clamp(42px,5.4vw,92px);font-weight:800;letter-spacing:-.05em;line-height:.9;text-transform:uppercase}
+.mqs h2 span{background:linear-gradient(transparent 56%,var(--lime) 56%,var(--lime) 86%,transparent 86%)}
+.mqs .m-n{text-align:right}
+.mqs .m-n b{display:block;font-size:clamp(56px,8vw,120px);font-weight:800;letter-spacing:-.05em;line-height:.9}
+.mqs .m-n small{font-size:11px;font-weight:800;letter-spacing:.2em;color:var(--mute)}
+.mqs .rows{display:flex;flex-direction:column;gap:clamp(30px,4vw,54px);margin-top:clamp(50px,7vw,90px)}
+.mqs .row{display:flex;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mqs .trk{display:flex;flex:none;align-items:center;gap:clamp(48px,6vw,96px);padding-right:clamp(48px,6vw,96px);animation:mqGo 60s linear infinite}
+.mqs .row.r2 .trk{animation-duration:72s;animation-direction:reverse}
+.mqs .row.r3 .trk{animation-duration:66s}
+.mqs .row:hover .trk{animation-play-state:paused}
+.mqs .lgo{flex:none;display:block;height:calc(clamp(32px,3.6vw,50px)*var(--k,1));background:var(--petrol);opacity:.85;-webkit-mask:var(--u) center/contain no-repeat;mask:var(--u) center/contain no-repeat;transition:opacity .25s}
+.mqs .lgo:hover{opacity:1}
+@keyframes mqGo{to{transform:translateX(-100%)}}
+@media (max-width:720px){.mqs .m-n{text-align:left}}
+@media (prefers-reduced-motion:reduce){.mqs .trk{animation:none}}
+/* intros de sections, meme logique que la food */
+.sec-tags{display:flex;flex-wrap:wrap;gap:8px}
+.poles .hd .sec-tags{justify-content:center}
+.tg.navy.wh{background:#fff;color:var(--petrol)}
+.tg.out.wh{border-color:rgba(255,255,255,.55);color:#fff;background:rgba(0,38,44,.35)}
+.sec-s{margin:0;max-width:20em;font-size:clamp(18px,1.6vw,26px);font-weight:800;line-height:1.12;letter-spacing:-.03em;color:var(--petrol)}
+.sec-p{margin:8px 0 0;max-width:34em;font-size:clamp(14px,1.1vw,16px);line-height:1.65;color:var(--mute)}
+.poles .hd .sec-s{margin:26px auto 0}.poles .hd .sec-p{margin-left:auto;margin-right:auto}
+.tal .t-r .sec-s{color:#fff}.tal .t-r .sec-p{color:rgba(255,255,255,.7)}
+.p-r{max-width:30em}
+.poles .hd h2,.tal h2,.pjs h2{margin-top:20px}
+/* section methode, option M1 la route */
+.meth{position:relative;z-index:2;background:var(--petrol);color:#fff;padding:clamp(80px,11vh,120px) max(20px,2.2vw) clamp(60px,8vh,90px);overflow:hidden}
+.meth .m-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(30px,4vw,60px)}
+.meth h2{margin:20px 0 0;font-size:clamp(42px,5.4vw,92px);font-weight:800;letter-spacing:-.05em;line-height:.9;text-transform:uppercase}
+.meth h2 .hl{color:var(--lime)}
+.meth .m-r{max-width:30em}
+.meth .m-r .sec-s{color:#fff}.meth .m-r .sec-p{color:rgba(255,255,255,.7)}
+.meth .road{position:relative;max-width:1240px;margin:0 auto;height:clamp(1100px,100vw,1450px)}
+.meth .road svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.meth .stop{position:absolute;transform:translate(-50%,-50%);width:clamp(54px,5vw,74px);height:clamp(54px,5vw,74px);border-radius:50%;background:var(--petrol);border:2px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:clamp(16px,1.5vw,22px);transition:background .4s,color .4s,border-color .4s,transform .4s}
+.meth .vz{position:absolute;transform:translateY(-50%) scale(.92);opacity:0;transition:opacity .8s,transform .9s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.meth .vz.on{opacity:1;transform:translateY(-50%) scale(1)}
+.meth .vz .ph{position:absolute;border-radius:20px;overflow:hidden;box-shadow:0 30px 60px -25px rgba(0,0,0,.6);border:3px solid rgba(255,255,255,.08)}
+.meth .vz .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.meth .v2{left:4%;width:37%;display:flex;justify-content:center;align-items:flex-start}
+.meth .cpl{position:relative;flex:none;width:33%;background:#fff;border-radius:10px;padding:8px 8px 10px;box-shadow:0 26px 46px -20px rgba(0,0,0,.6),0 1px 2px rgba(0,38,44,.12);transform:rotate(var(--r));color:var(--petrol);text-align:left}
+.meth .cpl:nth-child(1){margin-top:22px;margin-right:-1%}
+.meth .cpl:nth-child(2){z-index:2}
+.meth .cpl:nth-child(3){margin-top:30px;margin-left:-1%}
+.meth .cpl .tp{position:absolute;top:-9px;left:50%;width:62px;height:16px;background:rgba(198,238,139,.92);transform:translateX(-50%) rotate(var(--tr));border-radius:2px;z-index:2}
+.meth .cpl .tp.dk{background:rgba(0,54,62,.88);box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+.meth .cph{position:relative;aspect-ratio:1;overflow:hidden;border-radius:6px;background:#eef0ee}
+.meth .cph img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;transform:none;display:block}
+.meth .cpl .nm{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-top:9px}
+.meth .cpl b{font-size:clamp(12px,1.05vw,16px);font-weight:800;letter-spacing:-.03em;text-transform:uppercase;line-height:1}
+.meth .cpl .pt{flex:none;height:9px;aspect-ratio:var(--pr);background:var(--petrol);opacity:.6;-webkit-mask:var(--pm) left center/contain no-repeat;mask:var(--pm) left center/contain no-repeat}
+.meth .cpl .net{display:grid;grid-template-columns:1fr 1fr;gap:4px 6px;margin-top:8px;padding-top:7px;border-top:1.5px dashed rgba(0,54,62,.16)}
+.meth .cpl .net span{display:flex;align-items:center;gap:4px;font-size:clamp(9px,.72vw,11px);font-weight:700;color:var(--petrol);white-space:nowrap}
+.meth .cpl .net svg{position:static;inset:auto;flex:none;width:11px;height:11px;color:var(--mute);overflow:visible}
+.meth .v4{left:9%;width:26%;aspect-ratio:1.35;margin-top:3%}
+.meth .dif{position:absolute;inset:0}
+.meth .ri{position:absolute;width:19%;aspect-ratio:1;border-radius:26%;background:#fff;color:var(--petrol);display:grid;place-items:center;box-shadow:0 24px 40px -18px rgba(0,0,0,.6);animation:riF var(--d,6s) ease-in-out infinite alternate}
+.meth .ri svg{position:static;width:46%;height:46%;overflow:visible}
+.meth .ri.ig{left:20%;top:20%;--r:-8deg;--d:5.2s}
+.meth .ri.tt{left:44%;top:12%;--r:6deg;--d:6.1s;background:var(--lime)}
+.meth .ri.yt{left:26%;top:50%;--r:5deg;--d:5.7s;background:var(--lime)}
+.meth .ri.sc{left:50%;top:44%;--r:-5deg;--d:6.6s}
+@keyframes riF{from{transform:rotate(var(--r)) translateY(0)}to{transform:rotate(calc(var(--r) * -1)) translateY(-10px)}}
+.meth .cnt{position:absolute;display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;background:#fff;color:var(--petrol);font-size:clamp(10px,.7vw,11px);font-weight:800;letter-spacing:.08em;white-space:nowrap;box-shadow:0 16px 30px -14px rgba(0,0,0,.55);animation:cntF var(--d) ease-in-out infinite alternate;z-index:2}
+.meth .cnt.lime{background:var(--lime)}
+.meth .cnt b{font-size:1.25em;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.meth .cnt svg{position:static;flex:none;width:12px;height:12px;overflow:visible}
+@keyframes cntF{0%{transform:translate(0,0) rotate(-3deg)}50%{transform:translate(var(--dx),calc(var(--dy) * -1)) rotate(2deg)}100%{transform:translate(calc(var(--dx) * -1),var(--dy)) rotate(-1deg)}}
+@media (prefers-reduced-motion:reduce){.meth .ri,.meth .cnt{animation:none}}
+.meth .v1{left:64%;width:25%;aspect-ratio:4/3}.meth .v1 .ph{inset:0;transform:rotate(3deg)}
+.meth .v3{left:63%;width:26%;aspect-ratio:3/2}.meth .v3 .ph{inset:0;transform:rotate(-3deg)}
+@media (max-width:760px){.meth .vz{display:none}}
+.meth .stop i{display:block;width:46%;height:46%;background:rgba(255,255,255,.55);-webkit-mask:var(--u) center/contain no-repeat;mask:var(--u) center/contain no-repeat;transition:background .4s}
+.meth .stop.on i{background:var(--lime)}
+.meth .stop.on{background:var(--petrol);color:var(--lime);border-color:var(--lime);transform:translate(-50%,-50%) scale(1.08)}
+.meth .step{position:absolute;width:min(30%,380px);opacity:.28;transform:translateY(-50%);transition:opacity .6s}
+.meth .step .tg{margin-bottom:14px}
+.meth .step.r{text-align:left}.meth .step.l{text-align:right}
+.meth .step.on{opacity:1}
+.meth .step h3{margin:0 0 12px;font-size:clamp(30px,3.4vw,56px);font-weight:800;letter-spacing:-.04em;line-height:1;text-transform:uppercase}
+.meth .step p{margin:0;font-size:clamp(14px,1.15vw,17px);line-height:1.6;color:rgba(255,255,255,.75)}
+@media (max-width:760px){.meth .road{height:1200px}.meth .step{width:34%}.meth .step h3{font-size:22px}.meth .step p{font-size:13px}}
+/* section studios, meme composant que la food */
+.stu .rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.stu .rv.in{opacity:1;transform:none}
+.stu{position:relative;z-index:2;background:#fff;padding:clamp(80px,11vh,120px) max(20px,2.2vw)}
+.stu .s-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(30px,4vw,50px)}
+.stu h2{margin:20px 0 0;font-size:clamp(42px,5.4vw,92px);font-weight:800;letter-spacing:-.05em;line-height:.9;text-transform:uppercase}
+.stu h2 span{background:linear-gradient(transparent 56%,var(--lime) 56%,var(--lime) 86%,transparent 86%)}
+.stu .s-r{max-width:30em}
+.stu .pick{position:relative}
+.stu .pick-b{position:absolute;right:20px;top:20px;z-index:2;display:inline-flex;gap:4px;padding:5px;border-radius:999px;background:#fff;box-shadow:0 10px 24px rgba(0,54,62,.12)}
+.stu .pick-b button{font:inherit;font-size:13px;font-weight:800;padding:11px 20px;border-radius:999px;border:0;background:transparent;color:var(--petrol);cursor:pointer;transition:background .3s,color .3s}
+.stu .pick-b button.on{background:var(--petrol);color:var(--lime)}
+.stu .pick-s{position:relative;aspect-ratio:16/7;overflow:hidden;border-radius:28px;background:#0B4650}
+.stu .pick-s figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .7s ease;pointer-events:none}
+.stu .pick-s figure.on{opacity:1;pointer-events:auto}
+.stu .pick-s img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 6s ease}
+.stu .pick-s figure.on img{transform:scale(1)}
+.stu .pick-s figcaption{position:absolute;left:24px;bottom:24px;max-width:420px;padding:20px 22px;border-radius:18px;background:#fff}
+.stu .pick-s figcaption b{display:block;font-size:clamp(24px,2.6vw,36px);font-weight:800;letter-spacing:-.04em;text-transform:uppercase}
+.stu .pick-s figcaption .sub{display:block;margin-top:2px;font-size:14px;font-weight:700;color:var(--mute)}
+.stu .pick-s figcaption .ds{display:block;margin-top:10px;font-size:14px;line-height:1.5;color:var(--mute)}
+.stu .kp{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-top:12px;padding-top:10px;border-top:1.5px dashed rgba(0,54,62,.22)}
+.stu .kp-t{width:100%;font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.stu .kp-p{font-size:14px;color:var(--mute);white-space:nowrap}
+.stu .pick-s figcaption .kp-p b{display:inline;font-size:clamp(22px,2vw,30px);font-weight:800;letter-spacing:-.03em;color:var(--petrol);text-transform:none}
+.stu .kp-b{margin-top:14px;display:inline-flex}
+@media (max-width:760px){.stu .pick-s{aspect-ratio:4/5;border-radius:20px}.stu .pick-s figcaption{left:12px;right:12px;bottom:12px;padding:14px}.stu .pick-b{position:static;margin-bottom:12px}}
+/* brief en 3 etapes, comme sur la food */
+.brf{position:relative;z-index:2;background:var(--petrol);color:#fff;padding:clamp(80px,11vh,120px) max(20px,2.2vw)}
+.brf .bf{text-align:left}
+.brf .rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.brf .rv.in{opacity:1;transform:none}
+.brf-in{display:flex;flex-direction:column;align-items:center;max-width:1100px;margin:0 auto}
+.brf-l{text-align:center;display:flex;flex-direction:column;align-items:center}
+.brf .sec-tags{justify-content:center}
+.brf .sec-s{margin-left:auto;margin-right:auto}.brf .sec-p{margin-left:auto;margin-right:auto}
+.brf .bf{width:100%;max-width:680px;margin-top:clamp(36px,5vw,56px);padding:30px 32px 26px}
+.brf h2{margin:20px 0 26px;font-size:clamp(44px,6.4vw,112px);font-weight:800;letter-spacing:-.05em;line-height:.9;text-transform:uppercase}
+.brf h2 .hl{color:var(--lime)}
+.brf .sec-s{color:#fff}.brf .sec-p{color:rgba(255,255,255,.7)}
+.brf-ct{margin-top:22px;font-size:14px;line-height:1.75;color:rgba(255,255,255,.75)}
+.brf-ct span{margin:0 8px;opacity:.5}
+.brf-ct b{display:inline;color:var(--lime);font-weight:800;font-weight:600;letter-spacing:.1em;margin-bottom:4px}
+.brf-ct a{color:inherit;text-decoration:none}
+.bf{background:#fff;color:var(--petrol);border-radius:22px;padding:24px 24px 22px;border:0;box-shadow:0 30px 70px rgba(0,0,0,.28)}
+.bf-k{font-size:10px;font-weight:800;letter-spacing:.2em;color:var(--mute)}
+.bf-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0 18px}
+.bf-bar i{height:4px;border-radius:4px;background:rgba(0,54,62,.15);transition:background .3s}
+.bf-bar i.on{background:var(--petrol)}
+.bf h3{margin:0 0 16px;font-size:24px;font-weight:800;letter-spacing:-.02em}
+.bf-st{display:none}.bf-st.on{display:block;animation:bfIn .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes bfIn{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
+.bf-l{display:block;font-size:10px;font-weight:800;letter-spacing:.16em;color:var(--mute);margin:0 0 8px}
+.bf-f{margin-bottom:16px}
+.bf-chips{display:flex;flex-wrap:wrap;gap:8px}
+.bf-chips label{position:relative;cursor:pointer}
+.bf-chips input{position:absolute;opacity:0;pointer-events:none}
+.bf-chips span{display:inline-block;padding:8px 13px;border:1.5px solid rgba(0,54,62,.3);border-radius:999px;font-size:12px;font-weight:600;transition:background .2s,color .2s,border-color .2s}
+.bf-chips input:checked+span{background:var(--petrol);border-color:var(--petrol);color:#fff}
+.bf-chips input:focus-visible+span{outline:2px solid var(--petrol);outline-offset:2px}
+.bf input[type=text],.bf input[type=email],.bf select,.bf textarea{width:100%;box-sizing:border-box;border:1.5px solid rgba(0,54,62,.25);background:#fff;border-radius:12px;padding:11px 13px;font:500 14px Poppins,sans-serif;color:var(--petrol);outline:none;transition:border-color .2s}
+.bf textarea{min-height:110px;resize:vertical}
+.bf input:focus,.bf select:focus,.bf textarea:focus{border-color:var(--petrol)}
+.bf .bad{border-color:#C24A3A!important}
+.bf-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.bf-msg{min-height:20px;margin:2px 0 10px;font-size:13px;font-weight:600;color:#C24A3A}
+.bf-msg.info{color:var(--mute);font-weight:500}
+.bf-act{display:flex;justify-content:space-between;gap:10px}
+.bf-act .pill{cursor:pointer;font-family:inherit}
+.bf-act .pill.dark{background:var(--petrol);border-color:var(--petrol);color:#fff}
+.bf-act .pill.ghost{background:transparent;color:var(--petrol);border-color:rgba(0,54,62,.4)}
+.bf-ok{display:none;text-align:center;padding:26px 6px 10px}
+.bf.sent .bf-ok{display:block}.bf.sent form{display:none}
+.bf-ok .st{display:inline-block;transform:rotate(-6deg);background:var(--lime);border:2px solid var(--petrol);border-radius:8px;padding:7px 14px;font-size:12px;font-weight:800;letter-spacing:.2em}
+.bf-ok h3{margin:18px 0 8px}
+.bf-ok p{margin:0;font-size:14px;line-height:1.55;color:var(--mute)}
+@media (max-width:860px){.brf-in{grid-template-columns:1fr}}
+/* bas de page vert, comme la food */
+.ft{position:relative;z-index:2;background:var(--petrol);color:#fff;padding:clamp(70px,10vh,110px) clamp(20px,6vw,120px) 30px}
+.ft-in{max-width:1180px;margin:0 auto}
+.ft .mm{padding:0 0 10px}
+.ft .mm-hd{margin-bottom:18px}
+.ft .mm-hd h3{margin:12px 0 0;font-size:clamp(26px,2.8vw,40px);font-weight:800;letter-spacing:-.03em;color:#fff}
+.ft .mm-r{display:grid;grid-template-columns:70px 1fr auto 44px;align-items:center;gap:18px;padding:22px 4px;border-top:1px solid rgba(255,255,255,.16);color:#fff;text-decoration:none;transition:padding .35s cubic-bezier(.2,.7,.2,1)}
+.ft .mm-r.here{color:var(--lime)}
+.ft .mm-r .n{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--lime)}
+.ft .mm-r .d{font-size:14px;line-height:1.45;max-width:300px;color:rgba(255,255,255,.75);text-align:right}
+.ft .mm-r .ar{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);display:grid;place-items:center;font-size:18px;transition:background .25s,color .25s,border-color .25s,transform .35s}
+.ft a.mm-r:hover{padding-left:18px}
+.ft a.mm-r:hover .ar{background:var(--lime);color:var(--petrol);border-color:var(--lime);transform:rotate(-45deg)}
+.ft .mm-r.here .ar{background:var(--lime);color:var(--petrol);border-color:var(--lime);font-size:10px;font-weight:800;letter-spacing:.08em}
+.ft .mm-lk{display:flex;align-items:center;gap:clamp(12px,1.6vw,22px);min-width:0}
+.ft .mm-lk i{display:block;flex:none;background:currentColor;-webkit-mask:var(--u) center/contain no-repeat;mask:var(--u) center/contain no-repeat}
+.ft .mm-lk .hv{height:clamp(34px,4.4vw,62px);aspect-ratio:var(--a)}
+.ft .mm-lk .sn{height:clamp(30px,3.9vw,56px);aspect-ratio:var(--a)}
+.ft .mm-lk .sep{width:2px;align-self:stretch;margin:4px 0;background:currentColor;opacity:.35}
+.ft .mm-lk .subs{display:flex;flex-direction:column;align-items:flex-start;gap:clamp(4px,.6vw,8px)}
+.ft .mm-lk .sb{height:clamp(17px,2vw,28px);aspect-ratio:var(--a);-webkit-mask-position:left center!important;mask-position:left center!important}
+.ft .rsx{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;padding:20px 0;border-top:1px solid rgba(255,255,255,.16)}
+.ft .rsx-k{font-size:10px;font-weight:800;letter-spacing:.24em;color:var(--petrol);background:var(--lime);border-radius:999px;padding:7px 12px;line-height:1}
+.ft .rsx nav{display:flex;flex-wrap:wrap;gap:8px 26px}
+.ft .rsx a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.ft .rsx a span{color:var(--lime)}
+.ft .rsx a:hover{color:var(--lime);opacity:1}
+.ft-mid{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;border-top:1px solid rgba(255,255,255,.16);border-bottom:1px solid rgba(255,255,255,.16)}
+.ft-mid nav{display:flex;flex-wrap:wrap;gap:8px 26px}
+.ft-mid nav a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.ft-mid nav a:hover{color:var(--lime);opacity:1}
+.ft-soc{display:flex;gap:10px}
+.ft-soc a{display:flex;width:40px;height:40px;align-items:center;justify-content:center;border-radius:50%;border:1px solid rgba(255,255,255,.3);color:#fff}
+.ft-soc a:hover{background:var(--lime);color:var(--petrol);border-color:var(--lime)}
+.ft-soc svg{width:18px;height:18px}
+.ft-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;padding-top:22px;font-size:12px;color:#9FB7BB}
+.ft-bot div{display:flex;flex-wrap:wrap;gap:20px}
+.ft-bot a{color:#9FB7BB;text-decoration:none}.ft-bot a:hover{color:#fff}
+@media (max-width:820px){.ft .mm-r{grid-template-columns:34px 1fr 40px;gap:10px}.ft .mm-r .d{display:none}.ft .mm-lk .hv{height:28px}.ft .mm-lk .sn{height:24px}.ft .mm-lk .sb{height:13px}}
+/* le manifeste, le gros titre sous l'accueil */
+.mf{position:relative;z-index:2;background:#fff;padding:clamp(70px,11vh,130px) max(20px,2.2vw) clamp(20px,4vh,40px);text-align:center}
+.mf h2{margin:0;font-size:clamp(46px,9.4vw,168px);font-weight:800;letter-spacing:-.055em;line-height:.86;text-transform:uppercase}
+.mf h2 span{display:block}
+.mf h2 .hl{display:inline-block;padding:0 .14em;background:var(--lime);border-radius:.14em;transform:rotate(-1.5deg)}
+.mf .rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.mf .rv.in{opacity:1;transform:none}
+.mf h2 span.rv:nth-child(2){transition-delay:.08s}.mf h2 span.rv:nth-child(3){transition-delay:.16s}.mf h2 span.rv:nth-child(4){transition-delay:.24s}
+/* faq, comme la food */
+.fq{position:relative;z-index:2;background:#fff;color:var(--petrol);padding:clamp(80px,11vh,120px) max(20px,2.2vw) clamp(80px,12vh,130px)}
+.fq-in{max-width:960px;margin:0 auto}
+.fq-hd{text-align:center;display:flex;flex-direction:column;align-items:center;margin-bottom:clamp(30px,5vw,56px)}
+.fq-hd .sec-tags{justify-content:center}
+.fq-hd h2{margin:20px 0 22px;font-size:clamp(44px,6.4vw,112px);font-weight:800;letter-spacing:-.05em;line-height:.9;text-transform:uppercase}
+.fq-hd h2 .hl{background:linear-gradient(transparent 56%,var(--lime) 56%,var(--lime) 86%,transparent 86%)}
+.fq-list{border-top:1.5px solid rgba(0,54,62,.18)}
+.fq-it{border-bottom:1.5px solid rgba(0,54,62,.18)}
+.fq-q{width:100%;display:grid;grid-template-columns:44px 1fr 36px;align-items:center;gap:10px;padding:22px 0;background:none;border:0;text-align:left;cursor:pointer;color:var(--petrol);font:700 clamp(16px,1.5vw,20px)/1.3 Poppins,sans-serif;letter-spacing:-.01em}
+.fq-q .n{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--mute)}
+.fq-q .pl{width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(0,54,62,.3);display:grid;place-items:center;font-size:20px;font-weight:400;transition:transform .35s cubic-bezier(.2,.7,.2,1),background .25s,color .25s,border-color .25s}
+.fq-it.open .fq-q .pl{transform:rotate(45deg);background:var(--lime);border-color:var(--lime)}
+.fq-q:hover .pl{border-color:var(--petrol)}
+.fq-q:focus-visible{outline:2px solid var(--petrol);outline-offset:4px}
+.fq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s cubic-bezier(.2,.7,.2,1)}
+.fq-it.open .fq-a{grid-template-rows:1fr}
+.fq-a>div{overflow:hidden}
+.fq-a p{margin:0;padding:0 46px 24px 54px;font-size:15px;line-height:1.65;color:var(--mute)}
+@media (max-width:760px){.fq-q{grid-template-columns:34px 1fr 34px}.fq-a p{padding:0 0 22px 44px}}
+/* bandeau cookies, comme la food */
+.ckb{position:fixed;left:20px;bottom:20px;z-index:200;width:min(420px,calc(100vw - 40px));background:#00363E;color:#fff;border-radius:22px;padding:20px;box-shadow:0 20px 50px rgba(0,30,35,.3);display:none;grid-template-columns:52px 1fr;gap:14px;transform:translateY(20px);opacity:0;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .45s;font-family:Poppins,sans-serif}
+.ckb.show{display:grid}.ckb.in{transform:none;opacity:1}
+.ckb .ic{width:52px;height:52px;border-radius:16px;background:#C6EE8B;display:grid;place-items:center}.ckb .ic img{width:28px;height:28px}
+.ckb b{display:block;font-size:16px}
+.ckb p{margin:6px 0 0;font-size:13px;line-height:1.55;color:rgba(255,255,255,.8)}
+.ckb p a{color:#C6EE8B}
+.ckb .bt{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}
+.ckb .bt button{font:800 10px Poppins,sans-serif;letter-spacing:.16em;padding:11px 16px;border-radius:999px;cursor:pointer;border:1.5px solid rgba(255,255,255,.45);background:none;color:#fff}
+.ckb .bt button.yes{background:#C6EE8B;border-color:#C6EE8B;color:#00363E}
+.ft-bot button.ckm{background:none;border:0;padding:0;font:inherit;color:#9FB7BB;cursor:pointer}.ft-bot button.ckm:hover{color:#fff}
+/* section des trois poles */
+.poles{position:relative;z-index:2;background:#fff;min-height:100vh;padding:90px max(20px,2.2vw) 34px;display:flex;flex-direction:column;gap:22px}
+.poles .head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.poles .eyebrow{display:flex;align-items:center;gap:12px;font-size:10px;font-weight:700;letter-spacing:.24em}
+.poles .eyebrow i{width:20px;height:20px;background:var(--petrol);-webkit-mask:url(symbole.png) center/contain no-repeat;mask:url(symbole.png) center/contain no-repeat}
+.poles h2{margin:10px 0 0;font-size:clamp(34px,4.2vw,68px);font-weight:800;letter-spacing:-.045em;line-height:.92;text-transform:uppercase}
+.poles .head p{margin:0;max-width:26em;font-size:14px;line-height:1.6;color:var(--mute)}
+.poles .cols{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.2vw,20px);min-height:560px}
+.poles .col{position:relative;border-radius:28px;overflow:hidden;background:#0B4650;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(20px,2vw,32px);isolation:isolate;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.poles .col:hover{transform:translateY(-6px)}
+.poles .col .ph{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.poles .col:hover .ph{transform:scale(1.05)}
+.poles .col::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,38,44,.92) 0%,rgba(0,38,44,.55) 38%,rgba(0,38,44,0) 65%)}
+.poles .num{position:absolute;left:clamp(20px,2vw,32px);top:clamp(20px,2vw,28px);font-size:11px;font-weight:700;letter-spacing:.24em}
+.poles .logo-p{display:block;height:clamp(30px,2.6vw,44px);aspect-ratio:var(--r);background:#fff;-webkit-mask:var(--m) left center/contain no-repeat;mask:var(--m) left center/contain no-repeat}
+.poles .col p{margin:14px 0 0;max-width:22em;font-size:14px;line-height:1.55;color:rgba(255,255,255,.82)}
+.poles .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.poles .tags span{padding:5px 11px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);font-size:10px;font-weight:700;letter-spacing:.16em}
+.poles .col .pill{align-self:flex-start;margin-top:20px}
+.poles .obj{position:absolute;z-index:1;filter:drop-shadow(0 18px 20px rgba(0,0,0,.35));animation:fl 6s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translateY(10px) rotate(4deg)}}
+.poles .o-app{right:6%;top:5%;width:34%;animation-delay:-1s}
+.poles .o-rouge{right:30%;top:26%;width:20%;animation-delay:-3s}
+.poles .o-parfum{right:4%;top:30%;width:19%;animation-delay:-2s}
+.poles .o-balle{right:7%;top:auto;bottom:46%;width:17%}
+.poles .o-citron{right:4%;top:auto;bottom:44%;width:28%;animation-delay:-2s}
+@media (max-width:900px){.poles .cols{grid-template-columns:1fr}.poles .col{min-height:460px}}
+.poles .rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.poles .rv.in{opacity:1;transform:none}
+.poles .cols .col.rv:nth-child(2){transition-delay:.12s}.cols .col.rv:nth-child(3){transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style id="ctr">/* textes bien centres dans les bulles */.sec-tags{align-items:center}.tg{text-indent:.18em}.tg.out{text-indent:.3em}.tg.pole{text-indent:0}.pill{text-indent:.17em}.lg-tabs a{text-indent:.14em}.fmt span{text-indent:.12em}.cnt{text-indent:.08em}.col .tags span{text-indent:.16em}</style><style id="hero-m">.top .burg,.mnav{display:none}
+@media (max-width:820px){
+.home{display:flex;flex-direction:column;align-items:stretch;padding:88px 20px 34px}
+.home .wall{order:1;margin:0 auto!important;width:92%!important}
+.home-txt{order:2;margin-top:26px}
+.home-t{display:block;margin:0 auto;text-align:center;font-size:clamp(34px,10vw,50px)}
+.home-p{font-size:14px;max-width:24em}
+.home-cta{flex-direction:row;flex-wrap:nowrap;justify-content:center;gap:8px;margin-top:20px}
+.home-cta .pill{display:inline-block;flex:0 0 auto;box-sizing:border-box;text-align:center;padding:11px 16px!important;font-size:10px!important;letter-spacing:.16em;white-space:nowrap}
+.home-kit{display:flex;width:max-content;max-width:100%;box-sizing:border-box;margin:14px auto 0;text-align:left}
+.home-tags{order:3;position:static!important;margin-top:22px;justify-content:center}
+.home-hint{order:4;display:flex!important;position:static!important;margin-top:22px;text-align:center}
+.top>.pill{display:none}
+.top .burg{display:inline-flex;align-items:center;gap:10px;height:42px;padding:0 8px 0 18px;border:0;border-radius:999px;background:var(--lime);color:var(--petrol);cursor:pointer;position:relative;z-index:60;font:800 11px Poppins,sans-serif;letter-spacing:.2em;box-shadow:0 8px 20px rgba(0,54,62,.12);transition:background .3s,color .3s}
+.top .burg .bw{text-indent:.2em}
+.top .burg .bl{display:flex;flex-direction:column;justify-content:center;gap:5px;width:28px;height:28px;border-radius:50%;background:var(--petrol);padding:0 7px;box-sizing:border-box;transition:background .3s}
+.top .burg .bl i{display:block;height:2px;border-radius:2px;background:var(--lime);transition:transform .35s,background .3s}
+.top .burg .bl i:nth-child(2){width:70%;margin-left:auto}
+.mnav{position:fixed;inset:0;z-index:55;background:var(--petrol);display:flex;flex-direction:column;padding:104px 20px 28px;overflow-y:auto;clip-path:circle(0 at calc(100% - 46px) 40px);visibility:hidden;transition:clip-path .55s cubic-bezier(.7,0,.2,1),visibility 0s .55s}
+body.mopen .mnav{clip-path:circle(150% at calc(100% - 46px) 40px);visibility:visible;transition:clip-path .6s cubic-bezier(.7,0,.2,1),visibility 0s}
+.mn-l{display:flex;flex-direction:column;border-top:1px solid rgba(255,255,255,.12)}
+.mn-l a{display:flex;align-items:center;gap:14px;padding:18px 2px;border-bottom:1px solid rgba(255,255,255,.12);color:#fff;opacity:0;transform:translateY(16px);transition:opacity .4s,transform .4s}
+body.mopen .mn-l a{opacity:1;transform:none}
+body.mopen .mn-l a:nth-child(1){transition-delay:.18s}body.mopen .mn-l a:nth-child(2){transition-delay:.24s}body.mopen .mn-l a:nth-child(3){transition-delay:.3s}body.mopen .mn-l a:nth-child(4){transition-delay:.36s}
+.mn-n{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:42px;height:28px;border-radius:999px;background:var(--lime);color:var(--petrol);font-size:11px;font-weight:800;letter-spacing:.14em;text-indent:.14em}
+.mn-t{flex:1;display:flex;flex-direction:column;gap:3px;min-width:0}
+.mn-t b{font-size:26px;font-weight:800;letter-spacing:-.04em;line-height:1;text-transform:uppercase}
+.mn-t i{font-style:normal;font-size:13px;color:rgba(255,255,255,.55)}
+.mn-a svg{display:block;width:20px;height:20px}
+.mn-a path{fill:none;stroke:var(--lime);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.mn-f{margin-top:auto;padding-top:30px;display:flex;flex-direction:column;align-items:center;gap:18px;opacity:0;transition:opacity .4s .42s}
+body.mopen .mn-f{opacity:1}
+.mn-tags{display:flex;gap:8px;justify-content:center}
+.mn-tags .tg.out{background:transparent!important;border-color:rgba(255,255,255,.35);color:#fff!important}
+.mn-tags .tg.navy{background:#fff;color:var(--petrol)}
+.mn-cta{display:inline-block;padding:13px 30px}
+body.mopen .top .burg{background:#fff}
+body.mopen .top .burg .bl{background:var(--petrol)}
+body.mopen .top .logo img{filter:brightness(0) invert(1)}
+body.mopen .top{z-index:60;background:transparent!important;box-shadow:none!important;backdrop-filter:none!important}
+body.mopen .top .burg .bl i:nth-child(1){transform:translateY(3.5px) rotate(45deg)}
+body.mopen .top .burg .bl i:nth-child(2){width:100%;transform:translateY(-3.5px) rotate(-45deg)}
+body.mopen{overflow:hidden}
+}
+@media (max-width:370px){.home-cta .pill{padding:10px 11px!important;font-size:9px!important;letter-spacing:.12em}.home-hint{font-size:9px;letter-spacing:.18em}}
+/* volet blanc */
+@media (max-width:820px){
+.top .burg{background:#fff;border:2px solid var(--petrol);box-shadow:none}
+.top .burg .bl{background:var(--lime)}.top .burg .bl i{background:var(--petrol)}
+body.mopen .top .burg{background:#fff}body.mopen .top .burg .bl{background:var(--lime)}
+.mnav{background:rgba(0,30,35,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);justify-content:flex-end;padding:0;clip-path:none;opacity:0;transition:opacity .35s,visibility 0s .45s}
+body.mopen .mnav{clip-path:none;opacity:1;transition:opacity .35s,visibility 0s}
+.mn-l,.mn-f{background:#fff;transform:translateY(110%);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+body.mopen .mn-l,body.mopen .mn-f{transform:none}
+.mn-l{border:0;border-radius:30px 30px 0 0;padding:26px 20px 6px;position:relative}
+.mn-l::before{content:"";position:absolute;top:10px;left:50%;width:44px;height:5px;border-radius:5px;background:rgba(0,54,62,.15);transform:translateX(-50%)}
+.mn-l a{color:var(--petrol);border-bottom:1px solid rgba(0,54,62,.1);padding:15px 2px}
+.mn-t b{font-size:21px}.mn-t i{color:var(--mute)}
+.mn-a path{stroke:var(--petrol)}
+.mn-f{margin-top:0;padding:22px 20px calc(30px + env(safe-area-inset-bottom));opacity:1}
+.mn-tags .tg.navy{background:var(--petrol);color:#fff}
+.mn-tags .tg.out{background:transparent!important;color:var(--petrol)!important;border-color:rgba(0,54,62,.3)}
+}
+@media (max-width:820px) and (max-height:740px){.mnav{padding-top:84px}.mn-l{padding-top:22px}.mn-l a{padding:10px 2px}.mn-t b{font-size:19px}.mn-t i{font-size:12px}.mn-f{padding-top:16px;gap:14px}.mn-cta{padding:11px 26px}}</style><link rel="canonical" href="https://hiving.me/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hiving">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://hiving.me/">
-<meta property="og:title" content="Hiving · Agence d'influence & maison de créateurs à Paris">
-<meta property="og:description" content="L'agence d'influence qui ne met pas en relation : on produit. 28 créateurs en exclusivité, 3 univers culturels, 145m² de studios à Clichy.">
+<meta property="og:title" content="Hiving, l’agence de talents lifestyle, sport et food">
+<meta property="og:description" content="Hiving accompagne 28 créateurs en exclusivité en lifestyle, sport et food. Une équipe qui imagine les campagnes avec eux, de l’idée à la diffusion, et deux studios de tournage à Clichy.">
 <meta property="og:image" content="https://hiving.me/media/hiving-rooftop.jpg">
 <meta property="og:image:width" content="1080">
 <meta property="og:image:height" content="720">
-
-<!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Hiving · Agence d'influence & maison de créateurs à Paris">
-<meta name="twitter:description" content="L'agence d'influence qui produit : 28 créateurs en exclusivité, 3 univers culturels, 145m² de studios à Clichy.">
-<meta name="twitter:image" content="https://hiving.me/media/hiving-rooftop.jpg">
-
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&amp;family=Bodoni+Moda:ital,opsz,wght@1,6..96,400;1,6..96,500;1,6..96,600;1,6..96,700&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=Caveat:wght@500;600;700&amp;display=swap">
-<link rel="stylesheet" href="hiving.css?v=20261110">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "@id": "https://hiving.me/#website",
-  "name": "Hiving",
-  "alternateName": ["hiving.me", "Hiving · House of Influence"],
-  "url": "https://hiving.me/",
-  "inLanguage": "fr-FR",
-  "publisher": { "@id": "https://hiving.me/#organization" }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://hiving.me/#organization",
-  "name": "Hiving",
-  "alternateName": "Hiving · House of Influence",
-  "url": "https://hiving.me/",
-  "logo": {
-    "@type": "ImageObject",
-    "url": "https://hiving.me/logo-hiving.png",
-    "width": 1535,
-    "height": 496
-  },
-  "image": "https://hiving.me/media/hiving-rooftop.jpg",
-  "description": "Agence d'influence et maison de créateurs à Paris (Clichy) : 28 talents en exclusivité, 145m² de studios, production intégrée. Stratégie, casting, production et diffusion de campagnes.",
-  "slogan": "House of Influence",
-  "knowsAbout": ["Marketing d'influence", "Production de contenu", "Brand content", "UGC", "Gestion de talents"],
-  "areaServed": "FR",
-  "email": "contact@hiving.me",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "4 Rue Mozart",
-    "postalCode": "92110",
-    "addressLocality": "Clichy",
-    "addressCountry": "FR"
-  },
-  "sameAs": ["https://hivingfood.fr", "https://hivingstudio.fr", "https://www.instagram.com/hivingfr/", "https://www.tiktok.com/@hivingfr", "https://fr.linkedin.com/company/hivingfr"]
-}
-</script>
+<link rel="manifest" href="/manifest.webmanifest">
 </head>
-<body class="temp-equilibre motion-vivant">
-<a class="skip-link" href="#contenu">Aller au contenu</a>
-<div class="grain"></div>
-
-<!-- logo symbol (reused) -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 667.56 215.43"><g fill="currentColor"><path d="M85.65,176.3c-2.09,0-3.78-1.69-3.78-3.78v-68.26c0-8.67-1.93-15.22-5.8-19.63-3.86-4.42-9.34-6.63-16.42-6.63s-12.68,2.21-16.79,6.63-6.16,10.96-6.16,19.63v68.26c0,2.09-1.69,3.78-3.78,3.78H3.78c-2.09,0-3.78-1.69-3.78-3.78V3.78C0,1.69,1.69,0,3.78,0h29.15c2.09,0,3.78,1.69,3.78,3.78v61.58c2.09-2.76,4.38-5.39,6.88-7.91,2.49-2.51,5.27-4.74,8.33-6.69,3.06-1.95,6.44-3.49,10.15-4.62,3.7-1.14,7.88-1.7,12.56-1.7,14.01,0,24.83,4.27,32.48,12.8,7.65,8.53,11.47,20.29,11.47,35.26v80.02c0,2.09-1.69,3.78-3.78,3.78h-29.15Z"/><path d="M134.27,23.79v-14.97c0-4.87,3.95-8.82,8.82-8.82h21.01c4.87,0,8.82,3.95,8.82,8.82v14.97c0,4.87-3.95,8.82-8.82,8.82h-21.01c-4.87,0-8.82-3.95-8.82-8.82ZM135.24,167.49V55.67c0-4.87,3.95-8.82,8.82-8.82h27.89v129.45h-27.89c-4.87,0-8.82-3.95-8.82-8.82Z"/><path d="M348.53,23.79v-14.97c0-4.87,3.95-8.82,8.82-8.82h21.01c4.87,0,8.82,3.95,8.82,8.82v14.97c0,4.87-3.95,8.82-8.82,8.82h-21.01c-4.87,0-8.82-3.95-8.82-8.82ZM349.49,176.3V46.85h27.89c4.87,0,8.82,3.95,8.82,8.82v111.82c0,4.87-3.95,8.82-8.82,8.82h-27.89Z"/><path d="M494.52,176.3c-4.87,0-8.82-3.95-8.82-8.82v-63.22c0-8.67-1.93-15.22-5.8-19.63-3.86-4.42-9.34-6.63-16.42-6.63s-12.68,2.21-16.79,6.63c-4.11,4.42-6.16,10.96-6.16,19.63v63.22c0,4.87-3.95,8.82-8.82,8.82h-19.08c-4.87,0-8.82-3.95-8.82-8.82V55.67c0-4.87,3.95-8.82,8.82-8.82h19.08c4.87,0,8.82,3.95,8.82,8.82v9.69c2.09-2.76,4.38-5.39,6.88-7.91,2.49-2.51,5.27-4.74,8.33-6.69,3.06-1.95,6.44-3.49,10.15-4.62,3.7-1.14,7.88-1.7,12.56-1.7,14.01,0,24.83,4.27,32.48,12.8,7.65,8.53,11.47,20.29,11.47,35.26v74.99c0,4.87-3.95,8.82-8.82,8.82h-19.08Z"/><path d="M663.09,178.35c-2.98,8.61-7.49,15.66-13.53,21.13-6.04,5.47-13.56,9.5-22.58,12.08-9.02,2.57-19.56,3.86-31.64,3.86-10.63,0-20.77-1.17-30.43-3.5-6.52-1.58-12.72-3.61-18.58-6.11-4.59-1.95-6.7-7.28-4.63-11.81l5.17-11.33c2.04-4.48,7.32-6.33,11.8-4.3,4.12,1.86,8.25,3.42,12.39,4.69,6.84,2.09,14.61,3.14,23.31,3.14,12.56,0,21.86-2.98,27.89-8.94,6.04-5.96,9.06-14.73,9.06-26.33v-6.28c-5.48,6.6-11.43,11.75-17.87,15.46-6.44,3.7-14.57,5.55-24.39,5.55-7.57,0-14.81-1.33-21.73-3.98-6.93-2.66-13.04-6.56-18.35-11.71-5.31-5.15-9.54-11.47-12.68-18.96-3.14-7.49-4.71-16.06-4.71-25.72v-.48c0-9.66,1.61-18.23,4.83-25.72,3.22-7.49,7.49-13.8,12.8-18.96,5.31-5.15,11.43-9.06,18.35-11.71,6.92-2.66,14.09-3.99,21.49-3.99,9.98,0,18.19,1.85,24.64,5.55,6.44,3.7,12.15,8.29,17.15,13.76v-8.09c0-4.87,3.95-8.82,8.82-8.82h19.08c4.87,0,8.82,3.95,8.82,8.82v91.41c0,12.24-1.49,22.66-4.47,31.28ZM631.33,104.81c0-4.35-.81-8.37-2.42-12.07-1.61-3.7-3.83-6.88-6.64-9.54-2.82-2.66-6.16-4.71-10.02-6.16-3.86-1.45-8.05-2.17-12.56-2.17s-8.66.73-12.44,2.17c-3.79,1.45-7.09,3.5-9.9,6.16-2.82,2.66-5.03,5.84-6.64,9.54-1.61,3.7-2.42,7.73-2.42,12.07v.48c0,9.02,2.98,16.26,8.94,21.73,5.95,5.48,13.44,8.21,22.46,8.21,4.5,0,8.69-.73,12.56-2.17,3.86-1.45,7.2-3.5,10.02-6.16,2.81-2.66,5.03-5.83,6.64-9.54,1.61-3.7,2.42-7.73,2.42-12.07v-.48Z"/><path d="M343.25,46.74v30.23l-12.29-.1c-3.55-.03-6.75,1.94-8.04,5.26l-28.07,74.3c-5.48,14.01-18.99,23.24-34.04,23.24h0c-15.05,0-28.56-9.22-34.04-23.24l-28.07-74.3c-1.28-3.33-4.48-5.49-8.04-5.47l-12.29.1v-30.03l26.9.2c11.06,0,20.86,7.08,24.36,17.56l20.51,61.12c1.53,4.59,5.83,7.68,10.67,7.68h0c4.84,0,9.13-3.09,10.67-7.68l20.51-61.32c3.5-10.48,13.3-17.36,24.36-17.36l26.9-.2Z"/></g></symbol></svg>
-
-<!-- ============================== NAV ============================== -->
-<nav class="nav">
-  <a class="nav__logo" href="#top" aria-label="Hiving · accueil">
-    <svg viewBox="0 0 667.56 215.43" role="img" aria-label="hiving"><use href="#logo"></use></svg>
-    <span class="tag">Agence d'influence</span>
-  </a>
-  <div class="nav__links">
-    <a href="#univers">La Maison</a>
-    <a href="#talents">Talents</a>
-    <a href="#studios">Studios</a>
-    <a href="#work">Cases</a>
-  </div>
-  <a href="#contact" class="nav__cta">Travaillons ensemble <span>→</span></a>
-  <button class="nav__burger" data-nav-burger aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
-</nav>
-
-<!-- mobile menu -->
-<div class="nav__mobile" data-nav-mobile aria-hidden="true">
-  <a href="#univers">La Maison</a>
-  <a href="#talents">Talents</a>
-  <a href="#studios">Studios</a>
-  <a href="#work">Cases</a>
-  <a href="cases.html">Toutes les cases</a>
-  <a href="#contact" class="nav__mobile-cta">Travaillons ensemble →</a>
-</div>
-
-<!-- ============================== HERO (scroll-expand) ============================== -->
-<main id="contenu" tabindex="-1">
-<header class="hero hero--expand" id="top">
-  <div class="se" data-se>
-    <!-- fading background photo -->
-    <div class="se__bg" data-se-bg>
-      <picture><source type="image/avif" srcset="media/hiving-rooftop.avif"><source type="image/webp" srcset="media/hiving-rooftop.webp"><img src="media/hiving-rooftop.jpg" alt="Hiving Night, rooftop au coucher de soleil" width="1080" height="720" decoding="async"></picture>
-      <div class="se__bg-scrim"></div>
-    </div>
-
-    <!-- stage: expanding video + parting title -->
-    <div class="se__stage">
-      <div class="se__media" data-se-media>
-        <video class="se__video" src="media/hiving-cannes-2026.mp4?v=2" poster="media/hiving-night.webp"
-               autoplay muted loop playsinline preload="auto"
-               disablepictureinpicture disableremoteplayback></video>
-        <div class="se__media-scrim"></div>
-        <button type="button" class="se__toggle" data-se-toggle aria-label="Mettre la vidéo en pause" hidden>
-          <svg class="se__toggle-pause" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3.5" y="2.5" width="3" height="11" rx=".8" fill="currentColor"/><rect x="9.5" y="2.5" width="3" height="11" rx=".8" fill="currentColor"/></svg>
-          <svg class="se__toggle-play" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M4.5 2.6 L13 8 L4.5 13.4 Z" fill="currentColor"/></svg>
-        </button>
-      </div>
-
-      <h1 class="se__heading" style="margin:0">
-        <span class="se__line se__line--1">House of</span>
-        <span class="se__line se__line--2 ital">Influence.</span>
-      </h1>
-    </div>
-  </div>
-
-  <!-- content revealed once the film fills the screen -->
-  <div class="se__reveal" data-se-reveal>
-    <div class="wrap hero__content">
-      <span class="hero__scribble script-accent">on construit la culture
-        <svg viewBox="0 0 120 40" fill="none"><path d="M4 30 C 40 10, 80 8, 112 22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M100 12 L 114 22 L 99 30" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </span>
-      <div class="hero__row">
-        <p class="hero__sub">
-          Hiving est une agence d'influence, mais pas comme les autres. <b>On développe les créateurs qui façonnent la culture</b> :
-          talents, studios, production et médias sous <span class="x-mark">un même toit</span>, à Clichy.
-        </p>
-        <div class="hero__actions">
-          <a href="#talents" class="btn btn--lime">Explorer l'écosystème</a>
-          <a href="#work" class="btn btn--ghost"><span class="ic"><svg viewBox="0 0 10 10"><path d="M2 1 L9 5 L2 9 Z" fill="var(--paper)"></path></svg></span> Voir le showreel</a>
-        </div>
-      </div>
-    </div>
-  </div>
+<body>
+<header class="top">
+ <a class="logo" href="#" aria-label="hiving, accueil"><img src="logo-hiving-bleu.png" alt="hiving"></a>
+ <nav aria-label="Menu principal"><a href="roster/index.html">LE ROSTER</a><a href="campagnes/index.html">NOS CAMPAGNES</a><a href="https://hivingstudio.fr/" target="_blank" rel="noopener">NOS STUDIOS</a><a href="https://www.hivingfood.fr" target="_blank" rel="noopener">HIVING FOOD</a></nav>
+ <a class="pill lime" href="#brief">CONTACT</a>
+ <button class="burg" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span class="bw">MENU</span><span class="bl"><i></i><i></i></span></button>
 </header>
+<div class="mnav" id="mnav" aria-hidden="true"><nav class="mn-l" aria-label="Menu mobile">
+<a href="roster/index.html"><span class="mn-n">01</span><span class="mn-t"><b>Le roster</b><i>Nos 28 talents en exclusivité</i></span><span class="mn-a" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span></a>
+<a href="campagnes/index.html"><span class="mn-n">02</span><span class="mn-t"><b>Nos campagnes</b><i>Ce qu'on a fait avec les marques</i></span><span class="mn-a" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span></a>
+<a href="https://hivingstudio.fr/" target="_blank" rel="noopener"><span class="mn-n">03</span><span class="mn-t"><b>Nos studios</b><i>Nos propres plateaux de tournage</i></span><span class="mn-a" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span></a>
+<a href="https://www.hivingfood.fr" target="_blank" rel="noopener"><span class="mn-n">04</span><span class="mn-t"><b>Hiving Food</b><i>Notre pôle dédié à la food</i></span><span class="mn-a" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span></a>
+</nav><div class="mn-f"><div class="mn-tags"><span class="tg pole lime"><i style="--m:url(pole-lifestyle.png);--r:1055/215" role="img" aria-label="hiving lifestyle"></i></span><span class="tg pole navy"><i style="--m:url(pole-sport.png);--r:798/199" role="img" aria-label="hiving sport"></i></span><span class="tg pole out"><i style="--m:url(pole-food.png);--r:732/195" role="img" aria-label="hiving food"></i></span></div><a class="pill lime mn-cta" href="#brief">LANCER UN BRIEF</a></div></div>
 
-<!-- ============================== SCALE ============================== -->
-<section class="scale">
-  <div class="wrap">
-    <div class="scale__panel">
-      <span class="plus tl"></span><span class="plus br"></span>
-      <div class="stat" data-reveal>
-        <div class="stat__num" data-count="28"><span class="val">28</span></div>
-        <div class="stat__lab">Talents en exclusivité</div>
-        <div class="stat__sub">14 Hiving · 14 Hiving Food</div>
-      </div>
-      <div class="stat" data-reveal data-reveal-d="1">
-        <div class="stat__num" data-count="3"><span class="val">0</span></div>
-        <div class="stat__lab">Univers culturels</div>
-        <div class="stat__sub">Lifestyle · Sport · Food</div>
-      </div>
-      <div class="stat" data-reveal data-reveal-d="2">
-        <div class="stat__num" data-count="145"><span class="val">0</span><span class="u">m²</span></div>
-        <div class="stat__lab">De studios à Clichy</div>
-        <div class="stat__sub">2 plateaux · production intégrée</div>
-      </div>
-      <div class="stat" data-reveal data-reveal-d="3">
-        <div class="stat__num" data-count="500"><span class="val">0</span><span class="u">M+</span></div>
-        <div class="stat__lab">Vues cumulées / mois</div>
-        <div class="stat__sub">Reels, lives, brand content, formats longs</div>
-      </div>
-      <div class="stat" data-reveal data-reveal-d="4">
-        <div class="stat__num" data-count="32"><span class="val">0</span><span class="u">M+</span></div>
-        <div class="stat__lab">Audience cumulée</div>
-        <div class="stat__sub">Abonnés TikTok · Insta · YouTube</div>
-      </div>
-    </div>
-  </div>
+<section class="home">
+ <div class="deco" aria-hidden="true">
+  <div class="blob blob-a"></div><div class="blob blob-b"></div>
+  <div class="dots dots-a"></div><div class="dots dots-b"></div>
+  <svg class="plus" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22"/></svg>
+ </div>
+ <div class="stage">
+ <div class="home-txt">
+    <h1 class="home-t">On développe<br>les créateurs<br>qui façonnent<br><span>la culture.</span></h1>
+  <p class="home-p">28 talents en exclusivité en lifestyle, sport et food, une équipe qui imagine les campagnes avec eux et nos propres studios de tournage.</p>
+  <div class="home-cta"><a class="pill lime" href="#brief">LANCER UN BRIEF</a><a class="pill" href="roster/index.html">VOIR LES TALENTS</a></div>
+  <a class="home-kit" href="#"><span class="hk-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM2 11h20M9 7V4m3 3V3m3 4V4"/></svg></span><span class="hk-t"><b>Côté cuisine ?</b><i>Découvrez Hiving Food et nos talents food</i></span><span class="hk-a">→</span></a>
+ </div>
+
+ <div class="wall"><img class="col" src="collage.webp" alt="Les talents Hiving en shooting, entourés d’objets lifestyle, beauté, sport et food"><div class="ob fl" data-k="0.35" style="--x:4.98%;--y:-0.30%;--w:21.57%;--t:7s;--dl:0s;--r:-3deg"><img src="f-appareil.webp" alt=""></div><div class="ob fl" data-k="0.5" style="--x:64.11%;--y:-1.78%;--w:13.76%;--t:8s;--dl:-2s;--r:4deg"><img src="f-rouge.webp" alt=""></div><div class="ob fl" data-k="0.3" style="--x:3.72%;--y:53.50%;--w:10.71%;--t:7.5s;--dl:-3s;--r:-4deg"><img src="f-parfum.webp" alt=""></div><div class="ob fl" data-k="0.6" style="--x:92.51%;--y:43.59%;--w:7.14%;--t:6s;--dl:-1s;--r:0deg"><img src="f-balle.webp" alt=""></div><div class="ob fl" data-k="0.45" style="--x:60.24%;--y:92.34%;--w:15.17%;--t:6.5s;--dl:-4s;--r:3deg"><img src="f-citron.webp" alt=""></div></div>
+ </div>
+ <div class="home-tags"><span class="tg pole lime"><i style="--m:url(pole-lifestyle.png);--r:1055/215" role="img" aria-label="hiving lifestyle"></i></span><span class="tg pole navy"><i style="--m:url(pole-sport.png);--r:798/199" role="img" aria-label="hiving sport"></i></span><span class="tg pole out"><i style="--m:url(pole-food.png);--r:732/195" role="img" aria-label="hiving food"></i></span></div>
+ <div class="home-hint">DÉFILEZ, ON VOUS PRÉSENTE LA MAISON<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
 </section>
-
-<!-- ============================== UNIVERSES ============================== -->
-<section class="universes" id="univers">
-  <div class="wrap">
-    <div class="universes__head">
-      <h2 data-reveal>Deux <span class="ital">univers.</span> Une maison.</h2>
-      <div class="eyebrow" data-reveal data-reveal-d="2"><span class="rule"></span> Nos terrains de culture</div>
-    </div>
-    <div class="uni-list">
-      <div class="uni" data-slot="uni-lifestyle" data-label="Lifestyle · mode, art de vivre & divertissement">
-        <span class="uni__arrow">→</span><span class="uni__no">01</span>
-        <span class="uni__name">Lifestyle</span>
-        <span class="uni__meta">Mode · Beauté · Art de vivre · Divertissement<br><b>13 talents</b></span>
-      </div>
-      <div class="uni" data-slot="uni-sport" data-label="Sport · performance & outdoor">
-        <span class="uni__arrow">→</span><span class="uni__no">02</span>
-        <span class="uni__name">Sport</span>
-        <span class="uni__meta">Performance · Outdoor · Wellness<br><b>2 talents</b></span>
-      </div>
-    </div>
-
-    <!-- FOOD vertical -->
-    <div class="food" data-reveal>
-      <div class="food__main">
-        <span class="food__tag"><span class="dot"></span> La verticale spécialisée</span>
-        <h3>Et puis il y a <span class="ital">Hiving Food.</span></h3>
-        <p>Notre branche food, avec sa propre identité et son propre site. Première agence d'influence 100% food en France : 14 créateurs culinaires en exclusivité, 2 studios cuisine pro, une obsession : faire saliver les audiences.</p>
-        <a href="https://hivingfood.fr" target="_blank" rel="noopener" class="btn btn--dark">Découvrir Hiving Food ↗</a>
-      </div>
-      <div class="food__side">
-        <div class="food__logo"><svg viewBox="0 0 667.56 215.43"><use href="#logo"></use></svg><span class="f">food</span></div>
-        <div class="food__stat"><span class="k">Créateurs food</span><span class="v">14</span></div>
-        <div class="food__stat"><span class="k">Vues produites</span><span class="v">420M+</span></div>
-        <div class="food__stat"><span class="k">Studios cuisine</span><span class="v">2</span></div>
-      </div>
-    </div>
-  </div>
+<section class="poles" id="poles">
+ <div class="hd rv">
+  <div class="sec-tags"><span class="tg lime">01</span><span class="tg navy">NOS PÔLES</span><span class="tg out">3 UNIVERS</span></div>
+  <h2>Trois univers<br><span class="st">bien</span> distincts.</h2>
+  <p class="sec-s">Chaque pôle a ses talents, son équipe et ses codes.</p><p class="sec-p">On ne mélange pas les genres, on les fait briller chacun à leur façon.</p>
+  <div class="bub"><a href="pole/lifestyle.html"><img src="p-lifestyle.webp" alt="" style="object-position:46% 18%"><i class="lg" style="--m:url(pole-lifestyle.png);--r:1055/215" role="img" aria-label="hiving lifestyle"></i></a><a href="pole/sport.html"><img src="p-sport.webp" alt="" style="object-position:50% 25%"><i class="lg" style="--m:url(pole-sport.png);--r:798/199" role="img" aria-label="hiving sport"></i></a><a href="https://www.hivingfood.fr" target="_blank" rel="noopener" aria-label="hiving food, nouvel onglet"><img src="p-food.webp" alt="" style="object-position:50% 30%"><i class="lg" style="--m:url(pole-food.png);--r:732/195" role="img" aria-label="hiving food"></i></a></div>
+ </div>
+ <div class="cols">
+  <a class="col rv" href="pole/lifestyle.html">
+   <img class="ph" src="p-lifestyle.webp" alt="Créatrice en robe blanche sur le tapis rose de Canneseries" style="object-position:50% 30%">
+   <span class="num">01</span>
+   
+   <i class="logo-p" style="--m:url(pole-lifestyle.png);--r:1055/215" role="img" aria-label="hiving lifestyle"></i>
+   <p>Mode, beauté, voyage et quotidien. Des créateurs qui donnent envie de vivre comme eux.</p>
+   <div class="tags"><span>MODE</span><span>BEAUTÉ</span><span>VOYAGE</span></div>
+   <span class="pill w">DÉCOUVRIR LE PÔLE ↗</span>
+  </a>
+  <a class="col rv" href="pole/sport.html">
+   <img class="ph" src="p-sport.webp" alt="Pablo en studio, lunettes de sport roses" style="object-position:50% 22%">
+   <span class="num">02</span>
+   
+   <i class="logo-p" style="--m:url(pole-sport.png);--r:798/199" role="img" aria-label="hiving sport"></i>
+   <p>Tennis, trail, running. Des athlètes et des passionnés qui font vivre la performance au quotidien.</p>
+   <div class="tags"><span>TENNIS</span><span>TRAIL</span><span>RUNNING</span></div>
+   <span class="pill w">DÉCOUVRIR LE PÔLE ↗</span>
+  </a>
+  <a class="col rv" href="https://www.hivingfood.fr" target="_blank" rel="noopener">
+   <img class="ph" src="p-food.webp" alt="Soirée Hiving Night Halloween, un plateau de croque-monsieur tout juste sorti du four" style="object-position:50% 50%">
+   <span class="num">03</span>
+   
+   <i class="logo-p" style="--m:url(pole-food.png);--r:732/195" role="img" aria-label="hiving food"></i>
+   <p>Chefs, pâtissiers et créateurs culinaires, avec nos propres cuisines de tournage à Clichy.</p>
+   <div class="tags"><span>CHEFS</span><span>PÂTISSERIE</span><span>RECETTES</span></div>
+   <span class="pill w">DÉCOUVRIR LE PÔLE ↗</span>
+  </a>
+ </div>
 </section>
-
-<!-- ============================== TALENT ECOSYSTEM (WOW) ============================== -->
-<section class="eco" id="talents">
-  <div class="wrap">
-    <div class="eco__head">
-      <div>
-        <div class="eyebrow"><span class="dot"></span> Le roster · l'écosystème vivant</div>
-        <h2 data-reveal style="margin-top:26px">Pas des influenceurs. <span class="ital">Des médias.</span></h2>
-      </div>
-      <p class="lead" data-reveal data-reveal-d="2">Survolez le réseau. Chaque talent est un univers, une communauté, un partenaire de marque. Reliés par leurs terrains de culture.</p>
-    </div>
-
-    <div class="eco__filters" data-reveal>
-      <button class="eco__chip active" data-f="Tous">Tous</button>
-      <button class="eco__chip" data-f="Lifestyle">Lifestyle</button>
-      <button class="eco__chip" data-f="Sport">Sport</button>
-      <button class="eco__chip" data-f="Food">Food</button>
-    </div>
-
-    <div class="eco__stage">
-      <svg class="eco__lines"></svg>
-      <!-- nodes injected by JS -->
-      <div class="eco__panel">
-        <div class="pv-uv">Lifestyle</div>
-        <div class="pv-nm">Aimie</div>
-        <div class="pv-hd">—</div>
-        <p class="pv-desc">—</p>
-        <div class="pv-row">
-          <div><div class="v pv-reach">—</div><div class="k">Audience totale</div></div>
-          <div><div class="v">×&nbsp;Hiving</div><div class="k">Exclusivité</div></div>
-        </div>
-        <div class="pv-metrics"></div>
-        <div class="pv-aud"></div>
-        <div class="pv-socials"></div>
-        <a class="pv-mail" href="#"><span class="pv-mail-txt">Contacter <b class="pv-mail-addr">—</b></span><span class="pv-mail-ar">↗</span></a>
-      </div>
-    </div>
-
-    <div class="eco__foot">
-      <a href="talents/" class="btn btn--ghost">Toutes les fiches talents →</a>
-      <span class="note script-accent">une maison, pas un catalogue ↗</span>
-    </div>
-  </div>
+<script>
+/* objets en apesanteur, meme logique que la maquette Food : ils jaillissent du collage, flottent, s'ecartent de la souris et remontent au defilement */
+(function(){
+ var obs=[].slice.call(document.querySelectorAll('.ob.fl'));
+ if(!obs.length)return;
+ var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ var wall=document.querySelector('.wall');
+ var mx=-9999,my=-9999,t0=null;
+ addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY},{passive:true});
+ addEventListener('pointerleave',function(){mx=my=-9999});
+ var its=obs.map(function(el,i){return{el:el,i:i,ph:i*1.37,ox:0,oy:0,k:parseFloat(el.dataset.k)||.4,r:parseFloat(getComputedStyle(el).getPropertyValue('--r'))||0}});
+ function ease(x){x=Math.min(1,Math.max(0,x));return 1-Math.pow(1-x,4)}
+ function loop(t){
+  if(t0===null)t0=t;var tt=t/1000,el0=(t-t0)/1000,sy=scrollY;
+  var wr=wall.getBoundingClientRect(),wcx=wr.left+wr.width/2,wcy=wr.top+wr.height/2;
+  var touch=matchMedia('(hover:none)').matches;
+  its.forEach(function(it){
+   var kin=reduce?1:ease((el0-0.25-it.i*0.07)/1.4);
+   var base=it.el.getBoundingClientRect();
+   /* position de repos (sans transform) */
+   var cx=base.left+base.width/2-(it.tx||0),cy=base.top+base.height/2-(it.ty||0);
+   var fx=reduce?0:Math.sin(tt*0.5+it.ph)*8*kin,fy=reduce?0:Math.cos(tt*0.42+it.ph*1.3)*7*kin;
+   var x=wcx+(cx-wcx)*kin+fx,y=wcy+(cy-wcy)*kin+fy;
+   var dx=x-mx,dy=y-my,dd=Math.hypot(dx,dy),R=touch?0:230;
+   var push=dd<R&&!reduce?(1-dd/R)*55:0;
+   it.ox+=((dd?dx/dd*push:0)-it.ox)*0.08;it.oy+=((dd?dy/dd*push:0)-it.oy)*0.08;
+   var tx=(x-cx)+it.ox,ty=(y-cy)+it.oy-(reduce?0:sy*it.k);
+   it.tx=tx;it.ty=ty+(reduce?0:sy*it.k)*0;
+   var rot=(1-kin)*(it.i%2?40:-40)+it.r+(reduce?0:Math.sin(tt*0.35+it.ph)*3);
+   var sc=0.3+0.7*kin;
+   it.el.style.transform='translate('+tx.toFixed(1)+'px,'+ty.toFixed(1)+'px) rotate('+rot.toFixed(2)+'deg) scale('+sc.toFixed(3)+')';
+   it.el.style.opacity=Math.min(1,kin*3);
+  });
+  requestAnimationFrame(loop);
+ }
+ requestAnimationFrame(loop);
+})();
+</script>
+<script>
+(function(){var els=[].slice.call(document.querySelectorAll('.rv'));if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});els.forEach(function(e){io.observe(e)})})();
+document.querySelectorAll('a[href="#"]').forEach(function(a){if(/VOIR LES TALENTS|LANCER/.test(a.textContent))return});
+</script>
+<section class="tal" id="talents">
+ <div class="t-head rv">
+  <div><div class="sec-tags"><span class="tg lime">02</span><span class="tg navy wh">NOS TALENTS</span><span class="tg out wh">28 EN EXCLUSIVITÉ</span></div><h2>Ils créent,<br>on les fait grandir.</h2></div>
+  <div class="t-r"><p class="sec-s">Des visages que leur communauté suit les yeux fermés.</p><p class="sec-p">On les accompagne au quotidien, du premier brief jusqu'à la diffusion.</p><a class="pill lime" href="roster/index.html">VOIR TOUT LE ROSTER ↗</a></div>
+ </div>
+ <div class="row rv"><div class="tr" id="tr1"></div></div>
+ <div class="row rev rv"><div class="tr" id="tr2"></div></div>
 </section>
-
-<!-- ============================== WORK / CASES ============================== -->
-<section class="work" id="work">
-  <div class="wrap">
-    <div class="work__head">
-      <div>
-        <div class="eyebrow"><span class="rule"></span> Cases · nos campagnes</div>
-        <h2 data-reveal style="margin-top:24px">Des campagnes pensées <span class="ital">comme des productions.</span></h2>
-      </div>
-      <a href="cases.html" class="btn btn--ghost" data-reveal data-reveal-d="2">Voir les cases ↗</a>
-    </div>
-  </div>
-
-  <div class="hscroll" data-hscroll>
-    <div class="hscroll__sticky">
-      <div class="hscroll__track" data-hscroll-track>
-        <article class="hcase">
-          <div class="hcase__media">
-            <video class="hcase__video" src="media/rabanne.mp4" muted loop playsinline preload="none" disablepictureinpicture></video>
-            <div class="hcase__tag"><span class="ctag ctag--green">Rabanne</span><span class="ctag">Noé</span></div>
-          </div>
-          <div class="hcase__info">
-            <h3 class="hcase__title">Campagne couture</h3>
-            <p class="hcase__desc">Conçue, tournée et produite en interne, du brief à la diffusion.</p>
-            <div class="hcase__stats"><div><b>11M</b><span>Vues</span></div><div><b>8,3%</b><span>Engagement</span></div></div>
-          </div>
-        </article>
-        <article class="hcase">
-          <div class="hcase__media">
-            <video class="hcase__video" src="media/celio-camaieu.mp4" muted loop playsinline preload="none" disablepictureinpicture></video>
-            <div class="hcase__tag"><span class="ctag ctag--green">Célio × Camaïeu</span><span class="ctag">Aimie &amp; Pablo</span></div>
-          </div>
-          <div class="hcase__info">
-            <h3 class="hcase__title">Outfit of the Day</h3>
-            <p class="hcase__desc">Duo lifestyle, looks du jour et contenus mode taillés pour la performance.</p>
-            <div class="hcase__stats"><div><b>12M</b><span>Vues</span></div><div><b>6,5%</b><span>Engagement</span></div></div>
-          </div>
-        </article>
-        <article class="hcase">
-          <div class="hcase__media">
-            <video class="hcase__video" src="media/adidas-pablo.mp4" muted loop playsinline preload="none" disablepictureinpicture></video>
-            <div class="hcase__tag"><span class="ctag ctag--green">adidas</span><span class="ctag">Pablo</span></div>
-          </div>
-          <div class="hcase__info">
-            <h3 class="hcase__title">Drop streetwear</h3>
-            <p class="hcase__desc">Lancement produit porté par l'énergie de Pablo.</p>
-            <div class="hcase__stats"><div><b>9,4M</b><span>Vues</span></div><div><b>7,1%</b><span>Engagement</span></div></div>
-          </div>
-        </article>
-        <article class="hcase">
-          <div class="hcase__media">
-            <video class="hcase__video" src="media/dolce-gabbana.mp4" muted loop playsinline preload="none" disablepictureinpicture></video>
-            <div class="hcase__tag"><span class="ctag ctag--green">Dolce &amp; Gabbana</span><span class="ctag">Mayer</span></div>
-          </div>
-          <div class="hcase__info">
-            <h3 class="hcase__title">Beauté couture</h3>
-            <p class="hcase__desc">Film beauté premium, direction artistique signée maison.</p>
-            <div class="hcase__stats"><div><b>6,8M</b><span>Vues</span></div><div><b>5,9%</b><span>Engagement</span></div></div>
-          </div>
-        </article>
-        <article class="hcase">
-          <div class="hcase__media">
-            <video class="hcase__video" src="media/laroche-gael.mp4" muted loop playsinline preload="none" disablepictureinpicture></video>
-            <div class="hcase__tag"><span class="ctag ctag--green">La Roche-Posay</span><span class="ctag">Gaël Monfils</span></div>
-          </div>
-          <div class="hcase__info">
-            <h3 class="hcase__title">Skincare &amp; performance</h3>
-            <p class="hcase__desc">La routine d'un champion, mise en scène pour la marque.</p>
-            <div class="hcase__stats"><div><b>7,5M</b><span>Vues</span></div><div><b>6,2%</b><span>Engagement</span></div></div>
-          </div>
-        </article>
-        <article class="hcase">
-          <div class="hcase__media">
-            <video class="hcase__video" src="media/levis-dricecook.mp4" muted loop playsinline preload="none" disablepictureinpicture></video>
-            <div class="hcase__tag"><span class="ctag ctag--green">Levi's</span><span class="ctag">Dricecook</span></div>
-          </div>
-          <div class="hcase__info">
-            <h3 class="hcase__title">Une journée en Levi's</h3>
-            <p class="hcase__desc">Une journée habillée Levi's avec Dricecook (Hiving Food).</p>
-            <div class="hcase__stats"><div><b>5,3M</b><span>Vues</span></div><div><b>8,8%</b><span>Engagement</span></div></div>
-          </div>
-        </article>
-        <a class="hcase hcase--cta" href="cases.html">
-          <span class="hcase-cta__k">Et bien d'autres…</span>
-          <span class="hcase-cta__t">Découvrir +</span>
-        </a>
-      </div>
-      <div class="hscroll__hint" data-reveal>Faites défiler →</div>
-    </div>
-  </div>
+<script>
+(function(){
+var L={lifestyle:'--m:url(pole-lifestyle.png);--r:1055/215',sport:'--m:url(pole-sport.png);--r:798/199',food:'--m:url(pole-food.png);--r:732/195'};
+var A=[['shana','Shana','lifestyle'],['chefologue','Le Chefologue','food'],['chester','Chester Foodies','food'],['vsalur','Vincent Salur','food'],['perle','Perle','lifestyle'],['xela','Xela','lifestyle'],['amandine','Amandine','lifestyle'],['julios','Julios','food'],['romane','Romane','lifestyle'],['dorian','Dorian','food'],['vincent','Vincent','lifestyle'],['kilian','Kilian','food'],['andji','Andji','food'],['lola','Lola','lifestyle']];
+var B=[['sfc','Swiss Fit Cook','food'],['matteo','Matteo','lifestyle'],['gael','Gaël Monfils','sport'],['pablo','Pablo','sport','lifestyle'],['aleratable','Alex et Laura','food'],['bash','Cook With Bash','food'],['flo','By Flo','food'],['aimie','Aimie','lifestyle','sport'],['qistoh','Qistoh','food'],['ethan','Ethan','lifestyle'],['timos','Timos','food'],['miel','Miel','lifestyle'],['abellini','Abellini','food'],['drice','Dricecook','food']];
+var TK={sfc:'swiss',vsalur:'salur'};
+function c(t){return '<a class="card" href="talents/'+(TK[t[0]]||t[0])+'.html"><div class="im"><img src="t/'+t[0]+'.webp" alt="'+t[1]+'" loading="lazy"></div><b>'+t[1]+'</b><small><i class="lg" style="'+L[t[2]]+'" role="img" aria-label="hiving '+t[2]+'"></i>'+(t[3]?' <i class="lg" style="'+L[t[3]]+'" role="img" aria-label="hiving '+t[3]+'"></i>':'')+'</small></a>'}
+document.getElementById('tr1').innerHTML=A.map(c).join('').repeat(2);
+document.getElementById('tr2').innerHTML=B.map(c).join('').repeat(2);
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+[].forEach.call(document.querySelectorAll('.tal .rv'),function(el){io.observe(el)});
+})();
+</script>
+<section class="pjs" id="projets">
+ <div class="p-head rv"><div><div class="sec-tags"><span class="tg lime">03</span><span class="tg navy">NOS PROJETS</span><span class="tg out">+500 MARQUES</span></div><h2>Ce qu'on a fait<br>avec les marques.</h2></div><div class="p-r"><p class="sec-s">Des campagnes pensées avec nos talents.</p><p class="sec-p">De l'idée au tournage, jusqu'à la diffusion.</p></div></div>
+ <div class="wrap rv"><button class="nav prev" aria-label="Projets précédents">←</button><div class="rail" id="prail"></div><button class="nav next" aria-label="Projets suivants">→</button></div>
 </section>
-
-<!-- ============================== STUDIOS ============================== -->
-<section class="studios" id="studios">
-  <div class="wrap">
-    <div class="studios__head">
-      <div class="l">
-        <div class="eyebrow">145M² · CLICHY 92 · PRODUCTION INTÉGRÉE</div>
-        <h2 data-reveal style="margin-top:24px">On ne met pas en relation.<br><span class="mark">On produit.</span></h2>
-        <p class="lead" data-reveal data-reveal-d="2"><b>Deux plateaux</b>, une équipe technique, de la direction artistique à la post-production. La preuve, en mètres carrés, qu'on fait vraiment le travail.</p>
-      </div>
-      <span class="studios__scribble script-accent">survolez pour explorer ↘</span>
-    </div>
-    <div class="plateaux">
-      <article class="plateau" data-reveal>
-        <div class="polaroid" style="--rot:-2.5deg">
-          <span class="tape" style="--trot:-4deg"></span>
-          <div class="polaroid__media"><image-slot id="studio-1" placeholder="Studio Pro · 80m²" shape="rect" fit="cover"></image-slot></div>
-          <div class="polaroid__cap"><span class="h">studio pro</span><span class="n">N°01</span></div>
-        </div>
-        <div class="spec">
-          <div class="spec__top"><span>Studio pro · brand films</span><span>80 m²</span></div>
-          <div class="spec__name">Studio <span class="ital">Pro.</span></div>
-          <p class="spec__desc">Plafond technique, grill lumière, fond modulable. Pour brand films, pubs et formats high-end.</p>
-          <div class="spec__foot"><span class="price">850€ HT <small>/ jour</small></span><span class="crew">2 réa · 8 crew</span></div>
-        </div>
-      </article>
-      <article class="plateau" data-reveal data-reveal-d="1">
-        <div class="polaroid" style="--rot:1.8deg">
-          <span class="tape lime" style="--trot:3deg"></span>
-          <div class="polaroid__media"><image-slot id="studio-2" placeholder="Studio Famille · 65m²" shape="rect" fit="cover"></image-slot></div>
-          <div class="polaroid__cap"><span class="h">studio famille</span><span class="n">N°02</span></div>
-        </div>
-        <div class="spec">
-          <div class="spec__top"><span>Cuisine famille · UGC</span><span>65 m²</span></div>
-          <div class="spec__name">Studio <span class="ital">Famille.</span></div>
-          <p class="spec__desc">Cuisine habitée, lumière douce, ambiances chaleureuses. Format UGC, contenus food et séries web.</p>
-          <div class="spec__foot"><span class="price">1 000€ HT <small>/ jour</small></span><span class="crew">1 talent · 5 crew</span></div>
-        </div>
-      </article>
-    </div>
-    <div class="studios__cta">
-      <a href="https://hivingstudio.fr" target="_blank" rel="noopener" class="btn btn--dark">Réserver un plateau ↗</a>
-      <span class="script-accent script" style="color:var(--forest); font-size:22px;">tournage clé en main ↗</span>
-    </div>
-  </div>
+<script>
+(function(){
+var P=[
+{u:'campagnes/gael-and-friends-roland-garros.html',img:'campagnes/media/gf-equipe.webp',pos:'50% 50%',br:'Gaël & Friends',lt:'ROLAND-GARROS',t:'Gaël Monfils',ti:'t/gael.webp',tag:'ÉVÉNEMENT',k:'15 000 personnes réunies'},
+{u:'campagnes/gq-stella-artois.html',img:'campagnes/media/gq-gael.webp',pos:'50% 25%',br:'GQ × Stella Artois',lt:'SOIRÉE',t:'Gaël Monfils',ti:'t/gael.webp',tag:'ÉVÉNEMENT'},
+{u:'campagnes/boss-amandine.html',img:'campagnes/media/boss-amandine-poster.jpg',pos:'50% 30%',br:'BOSS',lt:'PARFUM',t:'Amandine',ti:'t/amandine.webp',tag:'FILM'},
+{u:'campagnes/deezer-amandine.html',img:'campagnes/media/deezer-amandine-mix.webp',pos:'50% 30%',br:'Deezer',lt:'MUSIQUE',t:'Amandine',ti:'t/amandine.webp',tag:'FILM'},
+{u:'campagnes/cerave-shana.html',img:'campagnes/media/cerave-shana-poster.jpg',pos:'50% 30%',br:'CeraVe',lt:'SOIN',t:'Shana',ti:'t/shana.webp',tag:'FILM'},
+{u:'campagnes/dolce-gabbana-mayer.html',img:'campagnes/media/mayer-dg-cover.webp',pos:'50% 55%',br:'Dolce & Gabbana',lt:'PARFUM',t:'Mayer',tag:'FILM'},
+{u:'campagnes/leamo-hugoch.html',img:'campagnes/media/leamo-cover.webp',pos:'50% 40%',br:'Leamo',lt:'BOISSON',t:'Hugoch',tag:'FILM'},
+{u:'campagnes/cerruti-hugoch.html',img:'campagnes/media/hugoch-ceruti-poster.jpg',pos:'50% 30%',br:'Cerruti 1881',lt:'PARFUM',t:'Hugoch',tag:'FILM'},
+{img:'pj/dorian-krups-12-opt.webp',pos:'50% 30%',lt:'SOIRÉE',br:'Krups',t:'Dorian',ti:'t/dorian.webp',tag:'ÉVÉNEMENT'},
+{img:'pj/qistoh-captain-opt.webp',pos:'50% 45%',logo:'pj/cm-logo-0.webp',br:'Captain Morgan',t:'Qistoh',ti:'t/qistoh.webp',tag:'RECETTE, REEL'}];
+function card(x){return '<a class="pj" href="'+(x.u||'campagnes/index.html')+'"><img class="ph" src="'+x.img+'" style="object-position:'+x.pos+'" alt="'+x.br+' avec '+x.t+'" loading="lazy">'+(x.logo?'<img class="lo" src="'+x.logo+'" alt="">':'<span class="lo-t">'+x.lt+'</span>')+'<div class="pin"><span class="tag">'+x.tag+'</span><b class="br">'+x.br+'</b><span class="who">'+(x.ti?'<img src="'+x.ti+'" alt="">':'')+'avec '+x.t+'</span>'+(x.k?'<span class="kpi">'+x.k+'</span>':'')+'</div></a>'}
+var r=document.getElementById('prail');r.innerHTML=P.map(card).join('');
+var pv=document.querySelector('.pjs .prev'),nx=document.querySelector('.pjs .next');
+function step(){var c=r.querySelector('.pj');return c?c.offsetWidth+18:340}
+pv.onclick=function(){r.scrollBy({left:-step(),behavior:'smooth'})};nx.onclick=function(){r.scrollBy({left:step(),behavior:'smooth'})};
+function upd(){pv.disabled=r.scrollLeft<5;nx.disabled=r.scrollLeft+r.clientWidth>=r.scrollWidth-5}
+r.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+[].forEach.call(document.querySelectorAll('.pjs .rv'),function(el){io.observe(el)});
+})();
+</script>
+<section class="mqs" id="marques" aria-label="Les marques avec qui on travaille">
+ <div class="m-hd"><div><h2>Les marques<br>qui nous font <span>confiance.</span></h2></div><div class="m-n"><b>+500</b><small>MARQUES ACCOMPAGNÉES</small></div></div>
+ <div class="rows" id="mrows"></div>
 </section>
-
-<!-- ============================== METHOD ============================== -->
-<section class="method">
-  <div class="wrap">
-    <div class="eyebrow"><span class="rule"></span> Notre méthode · sous un même toit</div>
-    <h2 data-reveal>Du brief à la <span class="ital">diffusion.</span> Sans intermédiaire.</h2>
-    <div class="method__grid">
-      <div class="step" data-reveal><div class="step__no">01</div><div class="step__name">Stratégie</div><p class="step__desc">On lit votre marque, vos objectifs, votre cible. On définit l'angle culturel et le bon format.</p></div>
-      <div class="step" data-reveal data-reveal-d="1"><div class="step__no">02</div><div class="step__name">Casting</div><p class="step__desc">Short-list de talents qui incarnent réellement votre univers. Affinité avant audience.</p></div>
-      <div class="step" data-reveal data-reveal-d="2"><div class="step__no">03</div><div class="step__name">Production</div><p class="step__desc">Tournage dans nos studios, direction artistique, montage, post-prod. Toute la chaîne, en interne.</p></div>
-      <div class="step" data-reveal data-reveal-d="3"><div class="step__no">04</div><div class="step__name">Diffusion</div><p class="step__desc">Publication coordonnée multi-plateformes, activation paid si besoin, reporting à lecture business.</p></div>
-    </div>
-  </div>
+<script>
+(function(){
+var L=[['Nike','nike'],['adidas','adidas'],['Airbnb','si-airbnb'],["McDonald's",'mcdonalds'],['Burger King','burgerking'],['Coca-Cola','si-cocacola'],['Deezer','deezer'],['Cupra','w-cupra'],['Peugeot','peugeot'],['Lidl','si-lidl'],['Volkswagen','volkswagen'],
+['Krups','krups'],['BeReal','si-bereal'],['Hollister','hollister-logo-blanc'],['Boss','w-boss'],['Samsung','samsung'],['Carrefour','si-carrefour'],['Subway','w-subway'],['Garnier','w-garnier'],['Strava','si-strava'],['Maybelline','w-maybelline'],["L'Oréal",'w-loreal'],
+['Timberland','w-timberland'],['Huawei','si-huawei'],['DJI','dji'],['Eucerin','w-eucerin'],['Gemini','si-googlegemini'],['Fnac','fnac'],['JBL','jbl'],['Hisense','w-hisense'],['Meta','si-meta'],['IKEA','ikea']];
+function row(list){var t='<div class="trk">'+list.map(function(l){return '<span class="lgo" role="img" aria-label="'+l[0]+'" title="'+l[0]+'" data-src="mq/'+l[1]+'.svg"></span>'}).join('')+'</div>';return t+t.replace('class="trk"','class="trk" aria-hidden="true"')}
+var n=Math.ceil(L.length/3),box=document.getElementById('mrows');
+box.innerHTML='<div class="row r1">'+row(L.slice(0,n))+'</div><div class="row r2">'+row(L.slice(n,2*n))+'</div><div class="row r3">'+row(L.slice(2*n))+'</div>';
+var cache={};
+box.querySelectorAll('.lgo').forEach(function(el){var s=el.dataset.src;el.style.setProperty('--u','url("'+s+'")');
+ function set(r){r=Math.min(Math.max(r,.6),5.5);el.style.aspectRatio=String(r);el.style.setProperty('--k',Math.min(1,Math.pow(r,-.38)).toFixed(3))}
+ if(!cache[s])cache[s]=new Promise(function(res){var im=new Image();im.onload=function(){res(im.naturalWidth&&im.naturalHeight?im.naturalWidth/im.naturalHeight:2.5)};im.onerror=function(){res(2.5)};im.src=s});cache[s].then(set)});
+})();
+</script>
+<section class="meth" id="methode">
+ <div class="m-head"><div><div class="sec-tags"><span class="tg lime">04</span><span class="tg navy wh">NOTRE MÉTHODE</span><span class="tg out wh">4 ÉTAPES</span></div><h2>Quatre étapes,<br>puis <span class="hl">la diffusion.</span></h2></div>
+ <div class="m-r"><p class="sec-s">Une seule équipe, du brief au bilan.</p><p class="sec-p">On gère tout avec nos talents, depuis nos studios de Clichy jusqu'aux quatre coins du monde.</p></div></div>
+ <div class="road" id="road">
+  <svg viewBox="0 0 1000 1600" preserveAspectRatio="none" aria-hidden="true">
+   <path d="M500,0 C500,130 380,130 380,256 C380,430 620,470 620,640 C620,810 380,850 380,1024 C380,1195 620,1235 620,1408 C620,1510 500,1520 500,1600" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="13" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+   <path id="live" d="M500,0 C500,130 380,130 380,256 C380,430 620,470 620,640 C620,810 380,850 380,1024 C380,1195 620,1235 620,1408 C620,1510 500,1520 500,1600" fill="none" stroke="#C6EE8B" stroke-width="13" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+  </svg>
+  <div class="vz v1" style="top:17%"><div class="ph"><img src="pj/brief-studio.webp" alt="Réunion de brief dans le studio Hiving" loading="lazy" style="object-position:62% 50%"></div></div>
+  <div class="vz v2" style="top:41%"><div class="cpl" style="--r:-7deg;--tr:5deg"><span class="tp"></span><div class="cph"><img src="roster/m/aimie.webp" alt="Aimie" loading="lazy"></div><div class="nm"><b>Aimie</b><i class="pt" style="--pm:url(pole-lifestyle.png);--pr:1055/215" role="img" aria-label="lifestyle"></i></div><div class="net"><span title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.2 1.7 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.1V15a6 6 0 1 1-6-6v3.3a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg>1,4 M</span><span title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>612 K</span><span title="Snapchat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3c3.3 0 5 2.4 5 5.3v2.2l1.8-.6.6 1.4-2.3 1.2c.5 1.5 1.7 2.6 3.4 3.1l-.4 1.2-2.2.4-.5 1.5-2.4-.3c-.9.6-1.9 1.4-3 1.4s-2.1-.8-3-1.4l-2.4.3-.5-1.5-2.2-.4-.4-1.2c1.7-.5 2.9-1.6 3.4-3.1L4.6 11.3l.6-1.4 1.8.6V8.3C7 5.4 8.7 3 12 3z"/></svg>166 K</span></div></div><div class="cpl" style="--r:1.5deg;--tr:-4deg"><span class="tp dk"></span><div class="cph"><img src="roster/m/pablo.webp" alt="Pablo" loading="lazy"></div><div class="nm"><b>Pablo</b><i class="pt" style="--pm:url(pole-sport.png);--pr:798/199" role="img" aria-label="sport"></i></div><div class="net"><span title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.2 1.7 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.1V15a6 6 0 1 1-6-6v3.3a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg>1,4 M</span><span title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>585 K</span><span title="Snapchat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3c3.3 0 5 2.4 5 5.3v2.2l1.8-.6.6 1.4-2.3 1.2c.5 1.5 1.7 2.6 3.4 3.1l-.4 1.2-2.2.4-.5 1.5-2.4-.3c-.9.6-1.9 1.4-3 1.4s-2.1-.8-3-1.4l-2.4.3-.5-1.5-2.2-.4-.4-1.2c1.7-.5 2.9-1.6 3.4-3.1L4.6 11.3l.6-1.4 1.8.6V8.3C7 5.4 8.7 3 12 3z"/></svg>114 K</span></div></div><div class="cpl" style="--r:8deg;--tr:3deg"><span class="tp"></span><div class="cph"><img src="roster/m/dorian.webp" alt="Dorian" loading="lazy"></div><div class="nm"><b>Dorian</b><i class="pt" style="--pm:url(pole-food.png);--pr:732/195" role="img" aria-label="food"></i></div><div class="net"><span title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.2 1.7 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.1V15a6 6 0 1 1-6-6v3.3a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg>792 K</span><span title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>561 K</span></div></div></div>
+  <div class="vz v3" style="top:65%"><div class="ph"><img src="pj/creation-tournage.webp" alt="Tournage dans la cuisine Hiving, le cadreur filme le chef au dressage" loading="lazy" style="object-position:58% 50%"></div></div>
+  <div class="vz v4" style="top:87%"><div class="dif"><span class="ri ig" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></span><span class="ri tt" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.2 1.7 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.1V15a6 6 0 1 1-6-6v3.3a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg></span><span class="ri yt" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.4-1.2.4-3.8.4-3.8s0-2.6-.4-3.8zM10 15V9l5.2 3z"/></svg></span><span class="ri sc" aria-label="Snapchat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3c3.3 0 5 2.4 5 5.3v2.2l1.8-.6.6 1.4-2.3 1.2c.5 1.5 1.7 2.6 3.4 3.1l-.4 1.2-2.2.4-.5 1.5-2.4-.3c-.9.6-1.9 1.4-3 1.4s-2.1-.8-3-1.4l-2.4.3-.5-1.5-2.2-.4-.4-1.2c1.7-.5 2.9-1.6 3.4-3.1L4.6 11.3l.6-1.4 1.8.6V8.3C7 5.4 8.7 3 12 3z"/></svg></span><span class="cnt lime" data-v="1240000" data-s="900" style="left:4%;top:2%;--dx:18px;--dy:-14px;--d:6s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><b>0</b> VUES</span><span class="cnt " data-v="84210" data-s="60" style="left:56%;top:0%;--dx:-16px;--dy:12px;--d:5s"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.6 3.3 5 6.8 5c2 0 3.4 1.1 4.2 2.4C11.8 6.1 13.2 5 15.2 5c3.5 0 5.6 3.6 4.3 6.8C17.5 16.4 12 21 12 21z"/></svg><b>0</b></span><span class="cnt " data-v="12480" data-s="9" style="left:62%;top:44%;--dx:14px;--dy:16px;--d:7s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><b>0</b> ABONNÉS</span><span class="cnt " data-v="3912" data-s="4" style="left:0%;top:62%;--dx:-12px;--dy:-18px;--d:5.5s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg><b>0</b> PARTAGES</span><span class="cnt " data-v="438700" data-s="350" style="left:30%;top:88%;--dx:20px;--dy:-10px;--d:6.5s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><b>0</b> VUES</span><span class="cnt lime" data-v="27400" data-s="25" style="left:70%;top:80%;--dx:-18px;--dy:-14px;--d:4.8s"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.6 3.3 5 6.8 5c2 0 3.4 1.1 4.2 2.4C11.8 6.1 13.2 5 15.2 5c3.5 0 5.6 3.6 4.3 6.8C17.5 16.4 12 21 12 21z"/></svg><b>0</b></span></div></div>
+ </div>
 </section>
-
-<!-- ============================== CLIENTS ============================== -->
-<section class="clients">
-  <div class="eyebrow"><span class="rule"></span> Ils nous font confiance <span class="rule"></span></div>
-  <div class="marquee">
-    <div class="marquee__track">
-      <span>METRO</span><i>✦</i><span>PRÉSIDENT</span><i>✦</i><span>BMW</span><i>✦</i><span>PICARD</span><i>✦</i><span>FEASTABLES</span><i>✦</i><span>UBER&nbsp;EATS</span><i>✦</i><span>TEFAL</span><i>✦</i><span>LEVI'S</span><i>✦</i><span>NIKE</span><i>✦</i><span>COCA-COLA</span><i>✦</i><span>RABANNE</span><i>✦</i><span>CELIO</span><i>✦</i><span>DECATHLON</span><i>✦</i>
-      <span>METRO</span><i>✦</i><span>PRÉSIDENT</span><i>✦</i><span>BMW</span><i>✦</i><span>PICARD</span><i>✦</i><span>FEASTABLES</span><i>✦</i><span>UBER&nbsp;EATS</span><i>✦</i><span>TEFAL</span><i>✦</i><span>LEVI'S</span><i>✦</i><span>NIKE</span><i>✦</i><span>COCA-COLA</span><i>✦</i><span>RABANNE</span><i>✦</i><span>CELIO</span><i>✦</i><span>DECATHLON</span><i>✦</i>
-    </div>
-  </div>
+<script>
+(function(){
+var S=[{n:'01',t:'Le brief',p:"Trente minutes pour comprendre la marque, l'objectif et le ton. Le devis part sous 48h.",at:.14},
+{n:'02',t:'Le casting',p:"On propose le talent dont l'univers colle vraiment au sujet, pas celui qui a le plus gros chiffre.",at:.39},
+{n:'03',t:'La création',p:"Des contenus pensés avec nos talents, tournés dans nos studios et nos cuisines à Clichy, ou partout en France et dans le monde. On s'adapte à chaque projet.",at:.64},
+{n:'04',t:'La diffusion',p:"Publication, suivi des résultats et bilan remis à la marque à la fin de la campagne.",at:.87}];
+var road=document.getElementById('road'),live=document.getElementById('live'),L=live.getTotalLength();
+live.style.strokeDasharray=L;live.style.strokeDashoffset=L;
+var Y=[.16,.40,.64,.88],X=[.38,.62,.38,.62];
+S.forEach(function(s,i){var lo=0,best=1e9;for(var a=0;a<=L;a+=L/600){var p=live.getPointAtLength(a),d=Math.abs(p.y-Y[i]*1600)+Math.abs(p.x-X[i]*1000);if(d<best){best=d;lo=a}}s.at=lo/L;
+ var st=document.createElement('span');st.className='stop';st.innerHTML='<i style="--u:url(ico/'+['carnet','loupe','clap','telephone'][i]+'.svg)"></i>';st.setAttribute('aria-label','Étape '+s.n);st.style.left=(X[i]*100)+'%';st.style.top=(Y[i]*100)+'%';road.appendChild(st);
+ var d=document.createElement('div'),left=X[i]<.5;d.className='step '+(left?'l':'r');d.innerHTML='<span class="tg lime">ÉTAPE '+s.n+'</span><h3>'+s.t+'</h3><p>'+s.p+'</p>';
+ d.style.top=(Y[i]*100)+'%';if(left){d.style.right=(100-X[i]*100+7)+'%'}else{d.style.left=(X[i]*100+7)+'%'}
+ road.appendChild(d)});
+var stops=road.querySelectorAll('.stop'),steps=road.querySelectorAll('.step'),vzs=road.querySelectorAll('.vz');
+function u(){var r=road.getBoundingClientRect(),k=(innerHeight*.8-r.top)/r.height;k=Math.max(0,Math.min(1,k));live.style.strokeDashoffset=L*(1-k);
+ S.forEach(function(s,i){var on=k>=s.at-.02;stops[i].classList.toggle('on',on);steps[i].classList.toggle('on',on);if(vzs[i])vzs[i].classList.toggle('on',on)})}
+addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u();
+})();
+</script>
+<section class="stu" id="studios">
+ <div class="s-head rv"><div><div class="sec-tags"><span class="tg lime">05</span><span class="tg navy">NOS STUDIOS</span><span class="tg out">CLICHY</span></div><h2>Nos studios,<br>à <span>louer.</span></h2></div>
+ <div class="s-r"><p class="sec-s">Deux plateaux équipés, ouverts à toutes les marques.</p><p class="sec-p">Agences, photographes, vidéastes et créateurs, avec ou sans nos talents, à la journée.</p></div></div>
+ <div class="pick rv"><div class="pick-b"><button type="button" data-k="0" class="on">Cuisine Pro</button><button type="button" data-k="1">Cuisine Famille</button></div><div class="pick-s"><figure class="on" data-k="0"><img src="cuisine-pro.webp" alt="Cuisine Pro" loading="lazy"><figcaption><b>Cuisine Pro</b><span class="sub">Inox et lumière</span><span class="ds">Tout inox sous un plafond noir, pour les recettes de chef et les plans les plus pros.</span><div class="kp"><span class="kp-t">80 m² · Inox pro</span><span class="kp-p"><b>850 € HT</b> / jour</span></div><a class="pill lime kp-b" href="https://hivingstudio.fr/" target="_blank" rel="noopener">RÉSERVER CE PLATEAU ↗</a></figcaption></figure><figure class="" data-k="1"><img src="cuisine-famille.webp" alt="Cuisine Famille" loading="lazy"><figcaption><b>Cuisine Famille</b><span class="sub">Comme à la maison</span><span class="ds">Plan de travail en bois, parquet en chevrons et softboxes, pour les recettes comme à la maison.</span><div class="kp"><span class="kp-t">65 m² · Lifestyle</span><span class="kp-p"><b>1 000 € HT</b> / jour</span></div><a class="pill lime kp-b" href="https://hivingstudio.fr/" target="_blank" rel="noopener">RÉSERVER CE PLATEAU ↗</a></figcaption></figure></div></div>
 </section>
-
-<!-- ============================== CTA ============================== -->
-<section class="cta" id="contact">
-  <div class="cta__trail" data-cta-trail aria-hidden="true"></div>
-  <div class="wrap">
-    <div class="eyebrow"><span class="dot"></span> On en parle ? Réponse sous 24h</div>
-    <h2>Construisons la <br><span class="ital">prochaine</span> référence.</h2>
-    <svg class="cta__scribble script-accent" viewBox="0 0 120 40" fill="none"><path d="M6 28 C 36 12, 84 12, 114 24" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M102 14 L 116 24 L 101 32" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <p class="cta__sub">Brief en 30 min, devis sous 48h. Une maison qui pense, caste, produit et diffuse, pour les marques qui veulent compter dans la culture.</p>
-    <div class="cta__actions">
-      <a href="mailto:contact@hiving.me" class="btn btn--dark">contact@hiving.me ↗</a>
-    </div>
-    <form class="cta__form" data-hv-form="contact" action="/api/contact" method="post" novalidate aria-labelledby="cta-form-titre">
-      <p class="cta__form-titre" id="cta-form-titre">Ou laissez-nous un message</p>
-      <div class="cta__form-grid">
-        <div class="cta__form-champ">
-          <label for="cf-name">Nom *</label>
-          <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120">
-        </div>
-        <div class="cta__form-champ">
-          <label for="cf-email">E-mail *</label>
-          <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="254">
-        </div>
-        <div class="cta__form-champ cta__form-plein">
-          <label for="cf-company">Société</label>
-          <input id="cf-company" name="company" type="text" autocomplete="organization" maxlength="160">
-        </div>
-        <div class="cta__form-champ cta__form-plein">
-          <label for="cf-message">Message *</label>
-          <textarea id="cf-message" name="message" rows="4" required maxlength="5000"></textarea>
-        </div>
-      </div>
-      <div class="hv-piege" aria-hidden="true"><label for="cf-website">Ne pas remplir</label><input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-      <button type="submit" class="btn btn--dark">Envoyer le message →</button>
-      <p class="hv-statut" role="status" aria-live="polite"></p>
-    </form>
+<script>
+(function(){var pk=document.querySelector('.stu .pick');pk.querySelector('.pick-b').addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;pk.querySelectorAll('.pick-b button').forEach(function(x){x.classList.toggle('on',x===b)});pk.querySelectorAll('.pick-s figure').forEach(function(f){f.classList.toggle('on',f.dataset.k===b.dataset.k)})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});document.querySelectorAll('.stu .rv').forEach(function(el){io.observe(el)})})();
+</script>
+<section class="brf" id="brief">
+ <div class="brf-in">
+  <div class="brf-l rv">
+   <div class="sec-tags"><span class="tg lime">06</span><span class="tg navy wh">VOTRE BRIEF</span><span class="tg out wh">RÉPONSE SOUS 48H</span></div>
+   <h2>Parlons de<br>votre <span class="hl">projet.</span></h2>
+   <p class="sec-s">Un produit, une campagne, une idée ? Envoyez-nous le brief.</p>
+   <p class="sec-p">On revient vers vous sous 48h avec un premier retour et un devis clair.</p>
+   <div class="bf rv" id="bfBox"></div>
+   <div class="brf-ct"><b>Agence Hiving</b><span>·</span><a href="mailto:contact@hiving.me">contact@hiving.me</a><span>·</span>01 88 47 98 06<span>·</span>4 rue Mozart, 92110 Clichy</div>
   </div>
+ </div>
 </section>
+<script>
+(function(){
+var TYPES=['Campagne influence','Production de contenus','Location de studio','Talents / créateurs','Événementiel','Autre'];
+var BUDGETS=['Moins de 5 000 € HT','5 000 à 15 000 € HT','15 000 à 50 000 € HT','Plus de 50 000 € HT','À définir'];
+var ECH=['Dès que possible','Sous 1 mois','1 à 3 mois','Plus de 3 mois','Pas encore fixée'];
+function chips(name,list){return '<div class="bf-chips" role="radiogroup">'+list.map(function(v){return '<label><input type="radio" name="'+name+'" value="'+v+'"><span>'+v+'</span></label>'}).join('')+'</div>'}
+var box=document.getElementById('bfBox');
+box.innerHTML='<form novalidate>'
+ +'<div class="bf-k" id="bfK">BRIEF EN 3 ÉTAPES · ÉTAPE 1 / 3</div><div class="bf-bar"><i class="on"></i><i></i><i></i></div>'
+ +'<div class="bf-st on" data-s="1"><h3>Votre demande</h3><div class="bf-f"><span class="bf-l">TYPE DE DEMANDE *</span>'+chips('type',TYPES)+'</div><div class="bf-f"><span class="bf-l">LE PÔLE CONCERNÉ</span>'+chips('pole',['Lifestyle','Sport','Food','Plusieurs'])+'</div></div>'
+ +'<div class="bf-st" data-s="2"><h3>Votre marque et votre cadre</h3>'
+  +'<div class="bf-f"><label class="bf-l" for="bfCo">MARQUE / SOCIÉTÉ *</label><input type="text" id="bfCo" name="company" autocomplete="organization"></div>'
+  +'<div class="bf-f"><span class="bf-l">BUDGET INDICATIF (HT) *</span>'+chips('budget',BUDGETS)+'</div>'
+  +'<div class="bf-f"><label class="bf-l" for="bfDl">ÉCHÉANCE *</label><select id="bfDl" name="deadline"><option value="">Choisir…</option>'+ECH.map(function(v){return '<option>'+v+'</option>'}).join('')+'</select></div></div>'
+ +'<div class="bf-st" data-s="3"><h3>Votre projet</h3>'
+  +'<div class="bf-f"><label class="bf-l" for="bfMs">TON MESSAGE *</label><textarea id="bfMs" name="message" placeholder="Produit, cible, objectifs, formats envisagés…"></textarea></div>'
+  +'<div class="bf-f"><label class="bf-l" for="bfEm">E-MAIL *</label><input type="email" id="bfEm" name="email" autocomplete="email" placeholder="votre@email.com"></div>'
+  +'<div class="bf-f"><label class="bf-l" for="bfNm">NOM (FACULTATIF)</label><input type="text" id="bfNm" name="name" autocomplete="name"></div></div>'
+ +'<label class="bf-hp" aria-hidden="true">Ne pas remplir<input type="text" name="website" tabindex="-1" autocomplete="off"></label>'
+ +'<p class="bf-msg" id="bfMsg" role="status" aria-live="polite"></p>'
+ +'<div class="bf-act"><button type="button" class="pill ghost" id="bfBack" style="visibility:hidden">← RETOUR</button><button type="submit" class="pill dark" id="bfGo">SUIVANT →</button></div>'
+ +'</form><div class="bf-ok"><span class="st">BRIEF ENVOYÉ</span><h3>Merci, on s’en occupe.</h3><p id="bfOkP">On revient vers vous sous 48h avec un premier retour et un devis clair.</p></div>';
+var f=box.querySelector('form'),step=1,msg=document.getElementById('bfMsg'),go=document.getElementById('bfGo'),back=document.getElementById('bfBack');
+function val(n){var e=f.elements[n];if(!e)return'';if(e.length&&!e.tagName){var c=[].filter.call(e,function(x){return x.checked})[0];return c?c.value:''}return (e.value||'').trim()}
+function mark(el,bad){if(el&&el.classList)el.classList.toggle('bad',bad)}
+function check(s){var er='';
+ if(s===1&&!val('type'))er='Choisissez un type de demande.';
+ if(s===2){mark(f.elements.company,!val('company'));mark(f.elements.deadline,!val('deadline'));
+  if(!val('company'))er='Indiquez votre marque ou votre société.';else if(!val('budget'))er='Choisissez un budget indicatif.';else if(!val('deadline'))er='Choisissez une échéance.'}
+ if(s===3){var okM=val('message').length>=10,okE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val('email'));mark(f.elements.message,!okM);mark(f.elements.email,!okE);
+  if(!okM)er='Décrivez votre projet en quelques mots (10 caractères minimum).';else if(!okE)er='Adresse e-mail invalide.'}
+ msg.className='bf-msg';msg.textContent=er;return !er}
+function show(s){step=s;[].forEach.call(box.querySelectorAll('.bf-st'),function(x){x.classList.toggle('on',+x.dataset.s===s)});
+ [].forEach.call(box.querySelectorAll('.bf-bar i'),function(x,i){x.classList.toggle('on',i<s)});
+ document.getElementById('bfK').textContent='BRIEF EN 3 ÉTAPES · ÉTAPE '+s+' / 3';back.style.visibility=s>1?'visible':'hidden';go.textContent=s<3?'SUIVANT →':'ENVOYER MON BRIEF →';msg.textContent=''}
+back.addEventListener('click',function(){show(step-1)});
 
-<!-- ============================== FOOTER ============================== -->
-</main>
-
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer__grid">
-      <div class="footer__brand">
-        <svg viewBox="0 0 667.56 215.43" role="img" aria-label="hiving"><use href="#logo"></use></svg>
-        <div class="tl">Agence d'influence &amp; maison de créateurs.</div>
-        <p>28 créateurs en exclusivité, 3 univers culturels, 145m² de studio à Clichy. Une agence d'influence avec une obsession : façonner la culture, pas juste l'audience.</p>
-        <div class="socials"><a href="https://www.instagram.com/hivingfr/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/@hivingfr" target="_blank" rel="noopener">TikTok ↗</a><a href="https://fr.linkedin.com/company/hivingfr" target="_blank" rel="noopener">LinkedIn ↗</a></div>
-      </div>
-      <div class="footer__col">
-        <h2>La maison</h2>
-        <a href="#univers">L'agence</a><a href="talents/">Talents</a><a href="#work">Cases</a><a href="#studios">Studios</a>
-      </div>
-      <div class="footer__col">
-        <h2>Ressources</h2>
-        <a href="agence-influence-paris/">Agence d'influence Paris</a><a href="/agence-tiktok/">Agence TikTok</a><a href="/agence-ugc/">Agence UGC</a><a href="/agence-influence-beaute/">Influence beauté</a><a href="/agence-influence-mode/">Influence mode et luxe</a><a href="https://hivingfood.fr" target="_blank" rel="noopener">Hiving Food ↗</a><a href="https://www.sense.contact/" target="_blank" rel="noopener">SËNSE · agence social media ↗</a><a href="https://hivingstudio.fr" target="_blank" rel="noopener">Réserver un plateau ↗</a><a href="#contact">Contact</a>
-      </div>
-      <div class="footer__news">
-        <h2>La newsletter</h2>
-        <p>Une fois par mois : les coulisses de la maison, les nouveaux talents et les insights culture.</p>
-        <form class="field" data-hv-form="newsletter" action="/api/newsletter" method="post" novalidate>
-          <input type="email" name="email" placeholder="votre@email.com" aria-label="Votre adresse e-mail" autocomplete="email" required maxlength="254">
-          <span class="hv-piege" aria-hidden="true"><input name="website" type="text" tabindex="-1" autocomplete="off" aria-label="Ne pas remplir"></span>
-          <button type="submit">S'abonner →</button>
-        </form>
-        <p class="hv-statut hv-statut--d" role="status" aria-live="polite"></p>
-        <div class="footer__addr"><b>Email</b>contact@hiving.me<b style="margin-top:10px">Adresse</b>4 Rue Mozart · 92110 Clichy</div>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <span>© 2026 Hiving · Agence d'influence &amp; maison de créateurs · Fait ♥ à Clichy</span>
-      <span class="links"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a></span>
-    </div>
+(function(){var q=new URLSearchParams(location.search),tk=q.get('talent'),pl=q.get('pole'),PN={lifestyle:'Lifestyle',sport:'Sport',food:'Food'};
+ var TN={aimie:['Aimie','lifestyle'],amandine:['Amandine','lifestyle'],ethan:['Ethan','lifestyle'],lola:['Lola','lifestyle'],matteo:['Matteo','lifestyle'],miel:['Miel','lifestyle'],perle:['Perle','lifestyle'],romane:['Romane','lifestyle'],shana:['Shana','lifestyle'],vincent:['Vincent','lifestyle'],xela:['Xela','lifestyle'],gael:['Gaël Monfils','sport'],pablo:['Pablo','sport'],qistoh:['Qistoh','food'],drice:['Dricecook','food'],bash:['Cook With Bash','food'],kilian:['Kilian','food'],julios:['Julios','food'],chefologue:['Le Chefologue','food'],dorian:['Dorian','food'],salur:['Vincent Salur','food'],timos:['Timos','food'],chester:['Chester Foodies','food'],andji:['Andji','food'],flo:['By Flo','food'],abellini:['Abellini','food'],swiss:['Swiss Fit Cook','food'],aleratable:['Alex et Laura','food']};
+ function pick(n,v){var r=[].filter.call(f.elements[n]||[],function(x){return x.value===v})[0];if(r)r.checked=true}
+ if(tk&&TN[tk]){pick('type','Talents / créateurs');pick('pole',PN[TN[tk][1]]);f.elements.message.value='Envie de bosser avec '+TN[tk][0]+'. '}
+ else if(pl&&PN[pl]){pick('pole',PN[pl])}})();
+f.addEventListener('change',function(){if(msg.textContent)check(step)});
+f.addEventListener('submit',function(e){e.preventDefault();if(!check(step))return;if(step<3){show(step+1);return}
+ var d={type:val('type'),pole:val('pole'),company:val('company'),budget:val('budget'),deadline:val('deadline'),message:val('message'),email:val('email'),name:val('name')};
+ var body='Type de demande, '+d.type+'\nPôle, '+(d.pole||'non précisé')+'\nMarque / société, '+d.company+'\nBudget indicatif, '+d.budget+'\nÉchéance, '+d.deadline+'\n\n'+d.message+'\n\n'+(d.name?d.name+'\n':'')+d.email;
+ /* envoi par la fonction Vercel /api/contact (voir docs/formulaires.md) ; en cas de panne, le mail reste possible */
+ var sujet='Brief '+d.company+' · '+d.type;
+ go.disabled=true;msg.className='bf-msg';msg.textContent='Envoi en cours…';
+ fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:d.name||d.company,email:d.email,company:d.company,message:body,subject:sujet,source:'brief-accueil',website:val('website')})})
+ .then(function(r){if(!r.ok)throw r.status;msg.textContent='';box.classList.add('sent')})
+ .catch(function(){go.disabled=false;msg.textContent='';var a=document.createElement('a');a.href='mailto:contact@hiving.me?subject='+encodeURIComponent(sujet)+'&body='+encodeURIComponent(body);a.textContent='contact@hiving.me';msg.appendChild(document.createTextNode('Envoi momentanément indisponible, écrivez-nous à '));msg.appendChild(a)})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});document.querySelectorAll('.brf .rv').forEach(function(el){io.observe(el)});
+})();
+</script>
+<section class="fq" id="faq" aria-label="Vos questions">
+ <div class="fq-in">
+  <div class="fq-hd"><div class="sec-tags"><span class="tg lime">07</span><span class="tg navy">FAQ</span><span class="tg out">8 QUESTIONS</span></div><h2>Vos <span class="hl">questions.</span></h2><p class="sec-s">Tout ce qu'il faut savoir avant de travailler avec nous.</p></div>
+  <div class="fq-list" id="fqList"></div>
+ </div>
+</section>
+<script>
+(function(){
+var Q=[
+['Combien coûte une campagne d’influence ?','Chaque campagne est chiffrée sur mesure. Le prix dépend du nombre de talents, des formats, de la production et de la diffusion. Envoyez-nous votre brief, on revient vers vous avec un devis précis sous 48h.'],
+['Vos talents sont-ils en exclusivité ?','Oui. Les 28 talents du roster sont accompagnés en exclusivité par Hiving, en lifestyle, en sport et en food. On travaille avec eux au quotidien et c’est nous qui gérons leurs partenariats, du premier échange jusqu’au bilan.'],
+['Quels talents travaillent en lifestyle et en sport ?','En lifestyle, Aimie, Amandine, Ethan, Lola, Matteo, Miel, Perle, Romane, Shana, Vincent et Xela, entre mode, beauté, voyage et quotidien. En sport, Gaël Monfils et Pablo, autour du tennis et du trail.'],
+['En combien de temps livrez-vous une campagne ?','Le délai dépend du brief, du casting, de la production et des validations côté marque. Après le premier échange, on vous donne un planning précis, et on le tient.'],
+['Quels types de contenus produisez-vous ?','Reels Instagram, TikTok, YouTube Shorts, stories, UGC, brand content long format, photos et événements. On gère tout de bout en bout, de l’idée au tournage jusqu’à la diffusion.'],
+['Peut-on louer un studio sans faire appel à vos talents ?','Oui. Nos deux studios à Clichy sont ouverts aux marques, agences, photographes, vidéastes et créateurs. La Cuisine Pro (80 m²) est à 850 € HT la journée, la Cuisine Famille (65 m²) à 1 000 € HT la journée. La réservation se fait sur hivingstudio.fr.'],
+['Comment mesurez-vous les performances ?','Vous recevez un reporting complet en fin de campagne, avec les vues, la portée, l’engagement, le CPM et le CPV, et quand c’est possible l’impact sur les ventes ou le trafic de votre site.'],
+['Travaillez-vous avec des marques hors France ?','Oui. On accompagne des marques internationales sur leur lancement en France ou en Europe, et nos campagnes peuvent être tournées partout.']];
+function pad(i){return (i<9?'0':'')+(i+1)}
+var l=document.getElementById('fqList');
+l.innerHTML=Q.map(function(q,i){return '<div class="fq-it"><button class="fq-q" type="button" aria-expanded="false" aria-controls="fqa'+i+'" id="fqq'+i+'"><span class="n">'+pad(i)+'</span><span>'+q[0]+'</span><span class="pl" aria-hidden="true">+</span></button><div class="fq-a" id="fqa'+i+'" role="region" aria-labelledby="fqq'+i+'"><div><p>'+q[1]+'</p></div></div></div>'}).join('');
+l.addEventListener('click',function(e){var b=e.target.closest('.fq-q');if(!b)return;var it=b.parentNode,open=!it.classList.contains('open');
+ [].forEach.call(l.querySelectorAll('.fq-it.open'),function(x){x.classList.remove('open');x.firstChild.setAttribute('aria-expanded','false')});
+ if(open){it.classList.add('open');b.setAttribute('aria-expanded','true')}});
+})();
+</script>
+<footer class="ft" id="foot">
+ <div class="ft-in">
+  <div class="mm">
+   <div class="mm-hd"><span class="tg out wh">LE GROUPE</span><h3>Une même maison, trois métiers.</h3></div>
+   <div class="mm-r here"><span class="n">01</span><span class="mm-lk"><i class="hv" style="--u:url(grp/hiving-white.webp);--a:1200/387" role="img" aria-label="hiving"></i><span class="sep"></span><span class="subs"><i class="sb" style="--u:url(grp/hiving-lifestyle-sub-white.webp);--a:1055/215" role="img" aria-label="lifestyle"></i><i class="sb" style="--u:url(grp/hiving-sport-sub-white.webp);--a:798/199" role="img" aria-label="sport"></i></span></span><span class="d">Lifestyle et sport, l'agence de talents du groupe.</span><span class="ar">ICI</span></div>
+   <a class="mm-r" href="https://www.hivingfood.fr" target="_blank" rel="noopener" aria-label="hiving food, nouvel onglet"><span class="n">02</span><span class="mm-lk"><i class="hv" style="--u:url(grp/hiving-white.webp);--a:1200/387" role="img" aria-label="hiving"></i><span class="sep"></span><i class="sb" style="--u:url(grp/hiving-food-sub-white.webp);--a:732/195" role="img" aria-label="food"></i></span><span class="d">Chefs, pâtissiers et food creators.</span><span class="ar" aria-hidden="true">→</span></a>
+   <a class="mm-r" href="https://sense.contact" target="_blank" rel="noopener" aria-label="SËNSE, studio créatif, nouvel onglet"><span class="n">03</span><span class="mm-lk"><i class="sn" style="--u:url(grp/sense-white.webp);--a:1000/302" role="img" aria-label="SËNSE"></i></span><span class="d">Le studio créatif, stratégie, prod et amplification.</span><span class="ar" aria-hidden="true">→</span></a>
   </div>
+  <div class="rsx"><span class="rsx-k">RESSOURCES</span><nav><a href="carnet/index.html">Le carnet <span aria-hidden="true">→</span></a><a href="expertises/index.html">Nos expertises <span aria-hidden="true">→</span></a><a href="expertises/glossaire.html">Le glossaire <span aria-hidden="true">→</span></a><a href="roster/index.html">Le roster <span aria-hidden="true">→</span></a><a href="campagnes/index.html">Nos campagnes <span aria-hidden="true">→</span></a><a href="https://hivingstudio.fr/" target="_blank" rel="noopener">Nos studios <span aria-hidden="true">→</span></a><a href="https://www.hivingfood.fr" target="_blank" rel="noopener">Hiving Food <span aria-hidden="true">→</span></a></nav></div>
+  <div class="ft-mid">
+   <nav><a href="#poles">Nos pôles</a><a href="#talents">Nos talents</a><a href="#projets">Nos projets</a><a href="#methode">Notre méthode</a><a href="#studios">Nos studios</a><a href="#brief">Votre brief</a><a href="#faq">FAQ</a></nav>
+   <div class="ft-soc"><a href="https://www.instagram.com/hivingfr/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a><a href="https://fr.linkedin.com/company/hivingfr" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3 9h3v12H3zM9 9h2.9v1.7c.4-.8 1.5-1.9 3.4-1.9 3.2 0 3.7 2.1 3.7 4.8V21h-3v-6.6c0-1.6 0-3.6-2.2-3.6s-2.5 1.7-2.5 3.5V21H9z"/></svg></a></div>
+  </div>
+  <div class="ft-bot"><span>© 2026 Hiving. Tous droits réservés.</span><div><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Politique de confidentialité</a></div></div>
+ </div>
 </footer>
-
-<script src="image-slot.js?v=20261110"></script>
-<script src="hiving.js?v=20261110"></script>
-
-</body>
+<script>
+(function(){var h=document.querySelector('.top'),ds=[document.getElementById('talents'),document.getElementById('methode'),document.getElementById('brief'),document.getElementById('foot')];
+function u(){h.classList.toggle('dark',ds.some(function(t){var r=t.getBoundingClientRect();return r.top<40&&r.bottom>40}))}
+addEventListener('scroll',u,{passive:true});u()})();
+</script>
+<script>
+(function(){var c=[].slice.call(document.querySelectorAll('.meth .cnt'));if(!c.length)return;
+function f(n){n=Math.round(n);return n>=1e6?(n/1e6).toFixed(2).replace('.',',')+' M':n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ')}
+c.forEach(function(e){e._v=+e.dataset.v;e._s=+e.dataset.s;e.querySelector('b').textContent=f(e._v)});
+setInterval(function(){c.forEach(function(e){if(Math.random()<.55){e._v+=e._s*(.3+Math.random()*1.7);e.querySelector('b').textContent=f(e._v)}})},140)})();
+</script>
+<script id="acc">/* titres en capitales avec accents ou cedille, un peu plus d air entre les lignes pour que rien ne se touche */(function(){function run(){document.querySelectorAll("h1,h2,h3").forEach(function(e){var c=getComputedStyle(e);if(c.textTransform!=="uppercase")return;if(!/[àâäéèêëîïôöùûüçœ]/i.test(e.textContent))return;var fs=parseFloat(c.fontSize),lh=parseFloat(c.lineHeight);if(lh/fs<1.02)e.style.lineHeight="1.02"})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run()})();</script><!-- ===== barre du menu : un fond dès qu'on défile, blanc sur les sections claires, vert foncé sur les sombres ===== -->
+<style id="topbg">.top{transition:color .35s,background-color .35s,box-shadow .35s}
+.top.sc{background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(0,54,62,.08)}
+.top.sc.dark{background:rgba(0,54,62,.92);box-shadow:0 1px 0 rgba(255,255,255,.08)}</style>
+<script id="topsc">(function(){var t=document.getElementById('top')||document.querySelector('.top');if(!t)return;function u(){t.classList.toggle('sc',scrollY>10)}addEventListener('scroll',u,{passive:true});u()})();</script>
+<!-- ===== flèches du site : uniquement le petit chevron, sans tige (commun à toutes les pages) ===== -->
+<style id="chv-css">svg.chv{position:static!important;display:inline-block!important;width:1em!important;height:1em!important;margin:0!important;vertical-align:-.15em;fill:none!important;stroke:currentColor!important;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;animation:none!important;flex:none;overflow:visible}svg.chv path{fill:none!important;stroke:currentColor!important;stroke-width:2.6!important;stroke-dasharray:none!important}</style>
+<script id="chv">
+(function(){
+var P={'\u2192':'M9 5l7 7-7 7','\u2190':'M15 5l-7 7 7 7','\u2197':'M9 5l7 7-7 7','\u2193':'M5 9l7 7 7-7','\u2191':'M5 15l7-7 7 7'},RE=/[\u2190-\u2193\u2197]/,SP=/([\u2190-\u2193\u2197])/,NS='http://www.w3.org/2000/svg';
+function svg(c){var s=document.createElementNS(NS,'svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('class','chv');s.setAttribute('aria-hidden','true');var p=document.createElementNS(NS,'path');p.setAttribute('d',P[c]);s.appendChild(p);return s}
+function one(n){var par=n.parentNode;if(!par||/^(SCRIPT|STYLE|TEXTAREA|OPTION|TITLE)$/.test(par.nodeName)||!RE.test(n.nodeValue))return;
+ var f=document.createDocumentFragment();n.nodeValue.split(SP).forEach(function(t){if(P[t])f.appendChild(svg(t));else if(t)f.appendChild(document.createTextNode(t))});par.replaceChild(f,n)}
+function fix(root){if(root.nodeType===3){one(root);return}if(root.nodeType!==1)return;var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),n,L=[];while(n=w.nextNode())if(RE.test(n.nodeValue))L.push(n);L.forEach(one)}
+function go(){fix(document.body);new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='characterData')one(m.target);else m.addedNodes.forEach(fix)})}).observe(document.body,{childList:true,subtree:true,characterData:true})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
+</script>
+<!-- ===== methode sur mobile : les 4 etapes en frise verticale ===== -->
+<style id="meth-m">@media (max-width:760px){
+ .meth .road{height:auto!important;display:grid;grid-template-columns:56px 1fr;column-gap:18px;row-gap:34px;padding:6px 0 10px}
+ .meth .road svg{display:none}
+ .meth .road::before{content:"";position:absolute;left:27px;top:28px;bottom:28px;width:3px;border-radius:3px;background:rgba(198,238,139,.3)}
+ .meth .stop{position:relative!important;left:auto!important;top:auto!important;transform:none!important;width:56px!important;height:56px!important;align-self:start;z-index:1}
+ .meth .stop.on{transform:none!important}
+ .meth .step{position:relative!important;left:auto!important;right:auto!important;top:auto!important;transform:none!important;width:auto!important;text-align:left!important;opacity:1!important;padding-top:4px}
+ .meth .step .tg{margin-bottom:10px}
+ .meth .step h3{font-size:26px!important;margin-bottom:8px}
+ .meth .step p{font-size:14px!important}
+}</style>
+<style id="mn-al">.mqs .m-hd.wrapd .m-n{text-align:left}</style><script id="mn-js">(function(){function f(){var h=document.querySelector('.mqs .m-hd');if(!h)return;var a=h.querySelector('h2'),b=h.querySelector('.m-n');h.classList.toggle('wrapd',b.getBoundingClientRect().left<a.getBoundingClientRect().right-4)}addEventListener('load',f);addEventListener('resize',f);document.addEventListener('DOMContentLoaded',f)})()</script><script id="burg-js">(function(){var b=document.querySelector('.top .burg');if(!b)return;function t(o){document.body.classList.toggle('mopen',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');b.querySelector('.bw').textContent=o?'FERMER':'MENU';document.getElementById('mnav').setAttribute('aria-hidden',o?'false':'true')}b.addEventListener('click',function(){t(!document.body.classList.contains('mopen'))});document.querySelectorAll('#mnav a').forEach(function(a){a.addEventListener('click',function(){t(false)})});document.getElementById('mnav').addEventListener('click',function(e){if(e.target===this)t(false)})})()</script></body>
 </html>
+

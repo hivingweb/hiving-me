@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agence UGC à Paris · Hiving</title>
+<meta name="description" content="Des vidéos UGC tournées par des créateurs, dans nos studios ou chez eux, pour vos comptes et vos publicités. Droits d’usage cadrés dès le départ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--petrol:#00363E;--petrol2:#0B4650;--lime:#C6EE8B;--paper:#F6F3EC;--paper2:#EFEAE0;--kraft:#C9A578;--mute:#5A6383;--line:rgba(0,54,62,.14)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+html,body{margin:0;background:var(--paper);color:var(--petrol);font-family:Poppins,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+.mono{font-family:Poppins,sans-serif;font-weight:600}
+a:focus-visible,button:focus-visible{outline:2px solid var(--petrol);outline-offset:3px}
+.top{position:fixed;left:0;right:0;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px max(20px,3vw);background:rgba(246,243,236,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo img{height:22px;width:auto;display:block}
+.logo img+img{height:18px;padding-left:12px;border-left:1.5px solid var(--petrol)}
+.top nav{display:flex;gap:22px;font-size:11px;font-weight:800;letter-spacing:.16em}
+.top nav a{text-decoration:none;opacity:.75}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:2px solid currentColor;background:transparent;font-size:11px;font-weight:800;letter-spacing:.18em;white-space:nowrap;text-decoration:none;color:var(--petrol)}
+.pill.lime{background:var(--lime);border-color:var(--lime)}
+.tg{display:inline-block;padding:7px 15px;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.18em;line-height:1.2;white-space:nowrap}
+.tg.lime{background:var(--lime)}.tg.navy{background:var(--petrol);color:#fff}
+.tg.out{border:1.5px solid rgba(0,54,62,.3);color:var(--mute);letter-spacing:.3em;padding:6px 15px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(20px,3vw)}
+
+.hero{padding:clamp(110px,15vh,150px) 0 40px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:center;border-bottom:1.5px dashed rgba(0,54,62,.3)}
+.crumb{font-size:11px;letter-spacing:.1em;color:var(--mute)}
+.crumb a{text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.hero h1{margin:18px 0 0;font-size:clamp(38px,5.2vw,74px);font-weight:800;letter-spacing:-.045em;line-height:.98}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--lime) 0)}
+.hero .upd{margin-top:16px;font-size:11px;letter-spacing:.1em;color:var(--mute)}
+.plate{position:relative;aspect-ratio:1;border-radius:50%;background:var(--paper2)}
+.plate img{position:absolute;inset:6%;width:88%;height:88%;object-fit:contain;mix-blend-mode:multiply}
+.plate .tg{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%)}
+
+.layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(30px,5vw,80px);padding:44px 0 20px;align-items:start}
+.toc{position:sticky;top:96px}
+.toc b{display:block;font-size:10px;font-weight:800;letter-spacing:.2em;color:var(--mute);margin-bottom:12px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:t}
+.toc li{counter-increment:t}
+.toc ol a{display:grid;grid-template-columns:28px 1fr;gap:4px;padding:8px 0;font-size:13px;font-weight:600;line-height:1.35;text-decoration:none;border-bottom:1px solid var(--line);opacity:.6;transition:opacity .2s}
+.toc ol a::before{content:counter(t,decimal-leading-zero);font-family:Poppins,sans-serif;font-weight:600;font-size:10px;padding-top:2px}
+.toc a:hover,.toc a.on{opacity:1}
+.toc a.on{color:var(--petrol)}
+.toc .cta{margin-top:22px;width:100%;justify-content:center}
+
+.c{max-width:740px}
+.c .lead p:first-child{font-size:clamp(19px,1.7vw,22px);line-height:1.55;font-weight:600;letter-spacing:-.01em}
+.c p{margin:14px 0 0;font-size:17px;line-height:1.75;color:#173f45}
+.c h2{margin:54px 0 0;font-size:clamp(26px,2.6vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.c h3{margin:30px 0 0;font-size:20px;font-weight:800;letter-spacing:-.02em}
+.c a.in{font-weight:600;text-decoration:none;background:linear-gradient(transparent 70%,var(--lime) 0)}
+.bul{list-style:none;margin:18px 0 0;padding:0;counter-reset:b;border-top:1.5px dashed rgba(0,54,62,.28)}
+.bul li{counter-increment:b;position:relative;padding:16px 0 16px 58px;border-bottom:1.5px dashed rgba(0,54,62,.28);font-size:16px;line-height:1.6;color:#173f45}
+.bul li::before{content:counter(b,decimal-leading-zero);position:absolute;left:0;top:50%;transform:translateY(-50%);font-family:Poppins,sans-serif;font-weight:600;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--petrol);background:var(--lime);border-radius:6px;padding:4px 8px}
+.bul li b{display:block;font-weight:800;color:var(--petrol);font-size:17px;margin-bottom:2px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.trio div{background:var(--petrol);color:#fff;border-radius:18px;padding:20px 18px}
+.trio b{display:block;font-size:17px;font-weight:800;letter-spacing:-.01em}
+.trio span{display:block;margin-top:8px;font-size:14px;line-height:1.55;color:rgba(255,255,255,.8)}
+.trio small{display:block;font-size:10px;font-weight:800;letter-spacing:.2em;color:var(--lime);margin-bottom:10px}
+.law{margin-top:22px;background:var(--paper2);border-radius:20px;padding:22px 22px 8px;border:1.5px solid rgba(0,54,62,.12)}
+.law .k{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;background:var(--petrol);color:var(--lime);font-size:10px;font-weight:800;letter-spacing:.2em;line-height:1}
+.law ol{margin:14px 0 0;padding:0;list-style:none}
+.law li{padding:12px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.6}
+.law li span{display:inline-block;margin-right:8px;font-family:Poppins,sans-serif;font-weight:600;font-size:10px;font-weight:700;background:var(--lime);border-radius:6px;padding:3px 7px;vertical-align:2px}
+.steps{list-style:none;margin:22px 0 0;padding:0;position:relative}
+.steps::before{content:"";position:absolute;left:21px;top:10px;bottom:10px;width:2px;background:repeating-linear-gradient(var(--petrol) 0 6px,transparent 6px 12px);opacity:.35}
+.steps li{position:relative;display:grid;grid-template-columns:44px 1fr;gap:16px;padding:12px 0}
+.steps li i{position:relative;z-index:1;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--petrol);color:var(--lime);font-style:normal;font-family:Poppins,sans-serif;font-weight:600;font-size:13px;font-weight:700}
+.steps li p{margin:8px 0 0;font-size:16px}
+.steps li b{font-weight:800}
+.faq{margin-top:20px;border-top:1.5px solid rgba(0,54,62,.18)}
+.fi{border-bottom:1.5px solid rgba(0,54,62,.18)}
+.fq{width:100%;display:grid;grid-template-columns:1fr 34px;align-items:center;gap:12px;padding:18px 0;background:none;border:0;text-align:left;font:700 17px/1.35 Poppins,sans-serif;color:var(--petrol)}
+.fq .pl{width:32px;height:32px;border-radius:50%;border:1.5px solid rgba(0,54,62,.3);display:grid;place-items:center;font-size:19px;font-weight:400;transition:transform .35s,background .25s,border-color .25s}
+.fi.open .pl{transform:rotate(45deg);background:var(--lime);border-color:var(--lime)}
+.fa{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s cubic-bezier(.2,.7,.2,1)}
+.fi.open .fa{grid-template-rows:1fr}
+.fa>div{overflow:hidden}
+.fa p{margin:0;padding:0 40px 20px 0;font-size:16px}
+.end{margin:56px 0 0;background:var(--petrol);color:#fff;border-radius:26px;padding:clamp(28px,4vw,48px);display:flex;justify-content:space-between;align-items:flex-end;gap:22px;flex-wrap:wrap}
+.end p{margin:12px 0 0;max-width:520px;font-size:clamp(18px,1.6vw,22px);line-height:1.45;font-weight:600;color:#fff}
+.end .tg.out{border-color:rgba(255,255,255,.35);color:#cfdadb}
+.more{margin-top:70px}
+.more h2{margin:0 0 18px;font-size:clamp(24px,2.4vw,34px);font-weight:800;letter-spacing:-.03em}
+.mrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mrow a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 20px;background:#fff;border-radius:16px;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(0,54,62,.05);transition:transform .3s,background .25s}
+.mrow a:hover{transform:translateY(-3px);background:var(--lime)}
+.mrow a span{font-size:10px;font-weight:800;letter-spacing:.16em;color:var(--mute)}
+.mrow a.here{background:var(--petrol);color:#fff}
+.mrow a.here span{color:var(--lime)}
+.foot{margin-top:60px;padding:26px 0 40px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--mute)}
+.foot a{text-decoration:none}
+@media (max-width:960px){
+ .top nav{display:none}
+ .hero{grid-template-columns:1fr}.plate{width:200px;justify-self:start}
+ .layout{grid-template-columns:1fr}.toc{position:static}.toc ol{display:none}.toc .cta{display:none}.toc b{display:none}
+ .trio,.mrow{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+
+.rule{margin-top:24px;background:var(--petrol);border-radius:20px;padding:22px 24px}
+.rule span{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.2em;color:var(--petrol);background:var(--lime);border-radius:999px;padding:7px 13px;line-height:1}
+.c .rule p{margin:14px 0 0;color:#fff;font-size:18px;font-weight:600;line-height:1.55}
+.rule b{color:var(--lime)}.rule a.in{color:#fff}
+.cases,.tal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.cases a,.tal a{display:flex;flex-direction:column;gap:6px;background:#fff;border-radius:18px;padding:20px 20px 18px;text-decoration:none;box-shadow:0 6px 18px rgba(0,54,62,.05);transition:transform .3s,box-shadow .3s}
+.cases a:hover,.tal a:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(0,54,62,.1)}
+.cases small,.tal small{font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--mute)}
+.cases b{font-size:30px;font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.tal b{font-size:21px;font-weight:800;letter-spacing:-.02em}
+.cases span,.tal span{font-size:14px;line-height:1.55;color:#173f45}
+.cases em,.tal em{margin-top:auto;padding-top:8px;font-style:normal;font-size:10px;font-weight:800;letter-spacing:.16em}
+.cases a:first-child{background:var(--lime)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.duo div{background:var(--paper2);border:1.5px solid rgba(0,54,62,.12);border-radius:18px;padding:18px 20px}
+.duo small{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.2em;color:var(--petrol);background:var(--lime);border-radius:999px;padding:6px 11px;line-height:1}
+.c .duo p{margin:12px 0 0;font-size:15px;line-height:1.6}
+.chk{list-style:none;margin:16px 0 0;padding:0}
+.chk li{position:relative;padding:11px 0 11px 42px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.6;color:#173f45}
+.chk li::before{position:absolute;left:0;top:50%;transform:translateY(-50%);width:26px;height:24px;border-radius:6px;display:grid;place-items:center;font-size:13px;font-weight:800}
+.chk.yes li::before{content:"✓";background:var(--lime);color:var(--petrol)}
+.chk.no li::before{content:"✕";background:var(--petrol);color:var(--lime)}
+.src{list-style:none;margin:16px 0 0;padding:0;counter-reset:s}
+.src li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.5}
+.src li::before{content:counter(s,decimal-leading-zero);font-family:Poppins,sans-serif;font-weight:600;font-size:10px;font-weight:700;color:var(--mute);padding-top:3px}
+.src a.in{background:none;font-weight:600}.src a.in::after{content:" ↗";color:var(--mute)}
+.c p.small{font-size:11px;letter-spacing:.06em;color:var(--mute);line-height:1.6}
+.gloss-link{margin-top:14px}
+.plate img{inset:29%!important;width:42%!important;height:42%!important;mix-blend-mode:normal!important}
+.mrow a{justify-content:flex-start!important}.mrow a span{margin-left:auto}
+.mrow a .mi{width:22px;height:22px;flex:none}.mrow a.here .mi{filter:brightness(0) invert(1)}
+.bul li.il b{display:inline;font-size:16px}
+@media (max-width:960px){.cases,.tal,.duo{grid-template-columns:1fr}}
+</style>
+<style id="ctr">/* textes bien centres dans les bulles */.sec-tags{align-items:center}.tg{text-indent:.18em}.tg.out{text-indent:.3em}.tg.pole{text-indent:0}.pill{text-indent:.17em}.lg-tabs a{text-indent:.14em}.fmt span{text-indent:.12em}.cnt{text-indent:.08em}</style><link rel="canonical" href="https://hiving.me/expertises/ugc.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hiving">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://hiving.me/expertises/ugc.html">
+<meta property="og:title" content="Agence UGC à Paris · Hiving">
+<meta property="og:description" content="Des vidéos UGC tournées par des créateurs, dans nos studios ou chez eux, pour vos comptes et vos publicités. Droits d’usage cadrés dès le départ.">
+<meta property="og:image" content="https://hiving.me/media/hiving-rooftop.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+</head>
+<body>
+<header class="top">
+ <a class="logo" href="/" aria-label="hiving, accueil"><img src="logo-hiving-bleu.png" alt="hiving"></a>
+ <nav><a href="../roster/index.html">LE ROSTER</a><a href="index.html">NOS EXPERTISES</a><a href="../carnet/index.html">LE CARNET</a></nav>
+ <a class="pill lime" href="/#brief">CONTACT</a>
+</header>
+
+<div class="wrap">
+ <section class="hero">
+  <div>
+   <nav class="crumb mono" aria-label="Fil d’Ariane"><a href="/">ACCUEIL</a> › <a href="index.html">NOS EXPERTISES</a> › AGENCE UGC</nav>
+   <h1>Agence <em>UGC</em></h1>
+   <div class="upd mono">MIS A JOUR LE 29 NOVEMBRE 2026 · PAR L’ÉQUIPE HIVING</div>
+  </div>
+  <div class="plate"><img src="ico/clap.svg" alt=""><span class="tg navy">EXPERTISE</span></div>
+ </section>
+
+ <div class="layout">
+  <aside class="toc" aria-label="Sommaire"><b>SUR CETTE PAGE</b><ol id="toc"></ol><a class="pill lime cta" href="/#brief">PARLER DE VOTRE MARQUE</a></aside>
+  <article class="c">
+   <div class="lead"><p>L’UGC, ce sont des vidéos tournées par des créateurs que la marque publie elle-même, sur ses comptes ou en publicité. Le ton reste celui d’une vraie personne, mais la diffusion est entre vos mains.</p><p>Chez Hiving, on écrit, on caste, on tourne et on livre, avec des droits d’usage cadrés dès le départ.</p></div>
+<h2 id="s1">UGC ou campagne d’influence</h2>
+<p>Dans une campagne d’influence, la marque s’appuie sur la communauté du créateur. En UGC, elle achète un contenu et le droit de l’utiliser. Les deux se combinent très bien. On vous explique tout dans notre <a class="in" href="../carnet/index.html#ugc-ou-influence">article dédié</a>.</p>
+<h2 id="s2">Ce qu’on produit</h2>
+<ul class="bul">
+ <li><b>Des vidéos face caméra</b> pour présenter un produit avec les mots d’un vrai utilisateur.</li>
+ <li><b>Des démonstrations</b> pour montrer comment ça marche.</li>
+ <li><b>Des variantes d’accroche</b> pour tester ce qui fonctionne le mieux en publicité.</li>
+</ul>
+<h2 id="s3">Des vidéos tournées en studio</h2>
+<p>Quand la marque veut un rendu plus soigné, on tourne dans nos studios à Clichy, avec la lumière et le son maîtrisés. Le créateur garde son ton, l’image gagne en qualité.</p>
+<h2 id="s4">Les droits d’usage, à cadrer dès le départ</h2>
+<ul class="bul">
+ <li><b>Les supports.</b> Réseaux de la marque, publicités, site, magasin.</li>
+ <li><b>La durée et le territoire.</b> Combien de temps et dans quels pays.</li>
+ <li><b>Les modifications.</b> Ce que la marque peut couper ou adapter.</li>
+ <li><b>L’exclusivité.</b> Si le créateur peut travailler avec un concurrent pendant la période.</li>
+</ul>
+<h2 id="s5">Du brief à la livraison</h2>
+<ol class="steps">
+ <li><i>01</i><p><b>Le brief.</b> On part de votre objectif, de votre cible et de vos contraintes. Si vous n’avez pas encore de brief, notre <a class="in" href="../carnet/index.html#brief-campagne-influence-modele">modèle de brief</a> vous aide à le poser.</p></li>
+ <li><i>02</i><p><b>Le casting.</b> On vous propose les talents de notre roster dont l’univers colle vraiment à votre marque, avec la raison de chaque choix.</p></li>
+ <li><i>03</i><p><b>La création et la production.</b> Les idées viennent des créateurs, cadrées par votre message. On tourne chez le créateur, en extérieur ou dans nos studios à Clichy.</p></li>
+ <li><i>04</i><p><b>La validation et la diffusion.</b> Vous validez chaque contenu avant publication. On vérifie les mentions obligatoires et on cale le calendrier.</p></li>
+ <li><i>05</i><p><b>La mesure.</b> Un reporting avec les indicateurs fixés au départ, et des recommandations pour la suite.</p></li>
+</ol>
+<h2 id="s6">Questions fréquentes</h2>
+   <div class="faq" id="faq"></div>
+   <div class="end"><div><span class="tg out">À VOUS DE JOUER</span><p>Besoin de vidéos pour vos publicités ou vos réseaux ? On écrit, on caste et on tourne pour vous.</p></div><a class="pill lime" href="/#brief">PARLER DE VOTRE MARQUE</a></div>
+  </article>
+ </div>
+
+ <section class="more"><h2>Nos autres expertises</h2><div class="mrow" id="mrow"></div><a class="pill gloss-link" href="glossaire.html">LE GLOSSAIRE DE L’INFLUENCE →</a></section>
+ <footer class="foot"><span>© 2026 Hiving. Tous droits réservés.</span><span><a href="/mentions-legales.html">Mentions légales</a> · <a href="/confidentialite.html">Politique de confidentialité</a></span></footer>
+</div>
+
+<script>
+var FAQ=[["Qu’est-ce qu’une agence UGC ?", "Une agence qui produit des vidéos de créateurs pour les comptes et les publicités d’une marque, en gérant le casting, les scripts, le tournage et les droits."], ["Les vidéos UGC sont-elles publiées sur le compte du créateur ?", "Pas forcément. Le plus souvent, c’est la marque qui les publie. On peut aussi prévoir une publication chez le créateur."], ["Combien de temps peut-on utiliser une vidéo UGC ?", "Ça dépend des droits négociés. On fixe la durée, les supports et le territoire dans le contrat avant le tournage."], ["Faut-il une mention publicité sur une vidéo UGC ?", "Quand la vidéo est diffusée comme une publicité de la marque, son caractère publicitaire doit être clair pour le public."]];
+var faq=document.getElementById('faq');
+faq.innerHTML=FAQ.map(function(q,i){return '<div class="fi"><button class="fq" type="button" aria-expanded="false" aria-controls="fa'+i+'">'+q[0]+'<span class="pl" aria-hidden="true">+</span></button><div class="fa" id="fa'+i+'" role="region"><div><p>'+q[1]+'</p></div></div></div>'}).join('');
+faq.addEventListener('click',function(e){var b=e.target.closest('.fq');if(!b)return;var it=b.parentNode,o=!it.classList.contains('open');it.classList.toggle('open',o);b.setAttribute('aria-expanded',o)});
+/* sommaire automatique a partir des titres */
+var hs=[].slice.call(document.querySelectorAll('.c h2[id]')),toc=document.getElementById('toc');
+toc.innerHTML=hs.map(function(h){return '<li><a href="#'+h.id+'">'+h.textContent+'</a></li>'}).join('');
+var links=[].slice.call(toc.querySelectorAll('a'));
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-20% 0px -70% 0px'});
+hs.forEach(function(h){io.observe(h)});
+var EXP=[["Agence d’influence Paris", "index.html", "fusee"], ["Influence lifestyle", "lifestyle.html", "flamme"], ["Influence sport", "sport.html", "haltere"], ["Agence TikTok", "tiktok.html", "telephone"], ["Agence UGC", "ugc.html", "clap"], ["Influence beauté", "beaute.html", "bouclier"], ["Influence mode et luxe", "mode.html", "ticket"]];
+var HERE=location.pathname.split("/").pop()||"index.html";
+document.getElementById('mrow').innerHTML=EXP.map(function(e){var h=e[1]===HERE||(HERE.indexOf('.html')<0&&e[1]==='index.html');return '<a href="'+e[1]+'"'+(h?' class="here" aria-current="page"':'')+'><img class="mi" src="ico/'+e[2]+'.svg" alt="">'+e[0]+'<span>'+(h?'ICI':'→')+'</span></a>'}).join('');
+</script>
+<!-- ===== bouton « retourner où vous en étiez » (commun à toutes les pages) ===== -->
+<style>
+#hv-ret{all:unset;position:fixed;right:20px;bottom:20px;z-index:150;box-sizing:border-box;display:flex;align-items:center;gap:12px;max-width:calc(100vw - 32px);padding:8px 10px 8px 8px;border-radius:999px;background:#00363E;color:#fff;font-family:Poppins,Helvetica,Arial,sans-serif;text-align:left;cursor:pointer;box-shadow:0 12px 30px rgba(0,30,35,.22);transform:translateY(14px);opacity:0;pointer-events:none;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .45s}
+#hv-ret.in{transform:none;opacity:1;pointer-events:auto}
+#hv-ret *{box-sizing:border-box;margin:0;padding:0;font-family:inherit}
+#hv-ret .hvr-ar{width:auto;flex:none;padding-left:8px;background:none;color:#C6EE8B;font-size:18px;font-weight:700;line-height:1;letter-spacing:0;transition:transform .3s}
+#hv-ret:hover .hvr-ar{transform:translateX(-3px)}
+#hv-ret .hvr-t{display:flex;flex-direction:column;gap:2px;min-width:0}
+#hv-ret .hvr-t b{display:block;font-size:10.5px;font-weight:800;letter-spacing:.12em;line-height:1.2;white-space:nowrap;color:#fff}
+#hv-ret .hvr-t i{display:block;font-style:normal;font-size:12px;font-weight:600;letter-spacing:0;line-height:1.2;color:rgba(255,255,255,.7);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:240px}
+#hv-ret .hvr-x{width:26px;height:26px;flex:none;border-radius:8px;display:grid;place-items:center;font-size:16px;line-height:1;color:rgba(255,255,255,.55)}
+#hv-ret .hvr-x:hover{color:#fff;background:rgba(255,255,255,.12)}
+#hv-ret:focus-visible{outline:2px solid #C6EE8B;outline-offset:3px}
+@media (max-width:700px){#hv-ret{right:16px;bottom:16px}}
+@media (prefers-reduced-motion:reduce){#hv-ret{transition:none}}
+</style>
+<script>
+(function(){
+var K='hv-from',RK='hv-restore';
+function g(k){try{return sessionStorage.getItem(k)}catch(e){return null}}
+function s(k,v){try{v==null?sessionStorage.removeItem(k):sessionStorage.setItem(k,v)}catch(e){}}
+function here(){return location.pathname+location.hash}
+var hashPages=document.body.hasAttribute('data-hashpages');
+function title(){var t=document.title.split('·')[0].trim();if(/Hiving Burger/.test(t))t='L’accueil';var h=document.querySelector('#art:not([hidden]) h1');return hashPages&&h?h.textContent.trim():t}
+/* le bouton */
+var b=document.createElement('button');b.type='button';b.id='hv-ret';b.setAttribute('aria-label','Retourner où vous en étiez');
+b.innerHTML='<span class="hvr-ar" aria-hidden="true">←</span><span class="hvr-t"><b>RETOURNER OÙ VOUS EN ÉTIEZ</b><i></i></span><span class="hvr-x" role="button" aria-label="Masquer">×</span>';
+document.body.appendChild(b);
+/* on retient d'ou l'on part, et a quelle hauteur */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||e.defaultPrevented&&!a.hasAttribute('data-ret'))return;
+ var h=a.getAttribute('href')||'';if(a.target==='_blank'||/^(mailto:|tel:|https?:|javascript:)/i.test(h))return;
+ if(h.charAt(0)==='#'&&!hashPages)return;if(a.hasAttribute('data-back')&&b._f&&b.classList.contains('in')){e.preventDefault();e.stopImmediatePropagation();b.click();return}if(a.closest('#hv-ret')||a.hasAttribute('data-noret'))return;
+ s(K,JSON.stringify({u:here(),y:Math.round(scrollY),t:title()}))},true);
+function upd(){var f=g(K);if(f){try{f=JSON.parse(f)}catch(e){f=null}}
+ if(!f||f.u===here()){b.classList.remove('in');return}
+ b.querySelector('.hvr-t i').textContent=f.t||'Page précédente';b.classList.add('in');b._f=f}
+b.addEventListener('click',function(e){if(e.target.closest('.hvr-x')){s(K,null);b.classList.remove('in');return}
+ var f=b._f;if(!f)return;s(K,null);s(RK,String(f.y));b.classList.remove('in');
+ var p=f.u.split('#');if(p[0]===location.pathname&&hashPages){if(location.hash!=='#'+(p[1]||''))location.hash=p[1]||'';else rest()}else location.href=f.u});
+/* retour pile a la bonne hauteur, meme si la page se met en place un peu apres */
+function rest(){var y=g(RK);if(y==null)return;s(RK,null);y=+y;[30,250,700,1400].forEach(function(t){setTimeout(function(){scrollTo(0,y)},t)})}
+addEventListener('hashchange',function(){setTimeout(function(){rest();upd()},20)});
+addEventListener('pageshow',function(){rest();upd()});
+rest();upd();
+})();
+</script>
+
+<script id="acc">/* titres en capitales avec accents ou cedille, un peu plus d air entre les lignes pour que rien ne se touche */(function(){function run(){document.querySelectorAll("h1,h2,h3").forEach(function(e){var c=getComputedStyle(e);if(c.textTransform!=="uppercase")return;if(!/[àâäéèêëîïôöùûüçœ]/i.test(e.textContent))return;var fs=parseFloat(c.fontSize),lh=parseFloat(c.lineHeight);if(lh/fs<1.02)e.style.lineHeight="1.02"})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run()})();</script><!-- ===== flèches du site : uniquement le petit chevron, sans tige (commun à toutes les pages) ===== -->
+<style id="chv-css">svg.chv{position:static!important;display:inline-block!important;width:1em!important;height:1em!important;margin:0!important;vertical-align:-.15em;fill:none!important;stroke:currentColor!important;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;animation:none!important;flex:none;overflow:visible}svg.chv path{fill:none!important;stroke:currentColor!important;stroke-width:2.6!important;stroke-dasharray:none!important}</style>
+<script id="chv">
+(function(){
+var P={'\u2192':'M9 5l7 7-7 7','\u2190':'M15 5l-7 7 7 7','\u2197':'M9 5l7 7-7 7','\u2193':'M5 9l7 7 7-7','\u2191':'M5 15l7-7 7 7'},RE=/[\u2190-\u2193\u2197]/,SP=/([\u2190-\u2193\u2197])/,NS='http://www.w3.org/2000/svg';
+function svg(c){var s=document.createElementNS(NS,'svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('class','chv');s.setAttribute('aria-hidden','true');var p=document.createElementNS(NS,'path');p.setAttribute('d',P[c]);s.appendChild(p);return s}
+function one(n){var par=n.parentNode;if(!par||/^(SCRIPT|STYLE|TEXTAREA|OPTION|TITLE)$/.test(par.nodeName)||!RE.test(n.nodeValue))return;
+ var f=document.createDocumentFragment();n.nodeValue.split(SP).forEach(function(t){if(P[t])f.appendChild(svg(t));else if(t)f.appendChild(document.createTextNode(t))});par.replaceChild(f,n)}
+function fix(root){if(root.nodeType===3){one(root);return}if(root.nodeType!==1)return;var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),n,L=[];while(n=w.nextNode())if(RE.test(n.nodeValue))L.push(n);L.forEach(one)}
+function go(){fix(document.body);new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='characterData')one(m.target);else m.addedNodes.forEach(fix)})}).observe(document.body,{childList:true,subtree:true,characterData:true})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
+</script>
+</body>
+</html>

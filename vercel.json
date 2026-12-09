@@ -59,6 +59,341 @@
       "permanent": false
     },
     {
+      "source": "/agence-influence-paris",
+      "destination": "/expertises/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-influence-paris/",
+      "destination": "/expertises/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-influence-paris/index.html",
+      "destination": "/expertises/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-influence-lifestyle",
+      "destination": "/expertises/lifestyle.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-influence-lifestyle/",
+      "destination": "/expertises/lifestyle.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-influence-lifestyle/index.html",
+      "destination": "/expertises/lifestyle.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-influence-sport",
+      "destination": "/expertises/sport.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-influence-sport/",
+      "destination": "/expertises/sport.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-influence-sport/index.html",
+      "destination": "/expertises/sport.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-influence-beaute",
+      "destination": "/expertises/beaute.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-influence-beaute/",
+      "destination": "/expertises/beaute.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-influence-beaute/index.html",
+      "destination": "/expertises/beaute.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-influence-mode",
+      "destination": "/expertises/mode.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-influence-mode/",
+      "destination": "/expertises/mode.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-influence-mode/index.html",
+      "destination": "/expertises/mode.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-tiktok",
+      "destination": "/expertises/tiktok.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-tiktok/",
+      "destination": "/expertises/tiktok.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-tiktok/index.html",
+      "destination": "/expertises/tiktok.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-ugc",
+      "destination": "/expertises/ugc.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-ugc/",
+      "destination": "/expertises/ugc.html",
+      "permanent": true
+    },
+    {
+      "source": "/agence-ugc/index.html",
+      "destination": "/expertises/ugc.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents",
+      "destination": "/roster/",
+      "permanent": true
+    },
+    {
+      "source": "/talents/",
+      "destination": "/roster/",
+      "permanent": true
+    },
+    {
+      "source": "/talents/index.html",
+      "destination": "/roster/",
+      "permanent": true
+    },
+    {
+      "source": "/talents/shana-b",
+      "destination": "/talents/shana.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/shana-b/",
+      "destination": "/talents/shana.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/shana-b/index.html",
+      "destination": "/talents/shana.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/hugo-chassaing",
+      "destination": "/roster/",
+      "permanent": true
+    },
+    {
+      "source": "/talents/hugo-chassaing/",
+      "destination": "/roster/",
+      "permanent": true
+    },
+    {
+      "source": "/talents/hugo-chassaing/index.html",
+      "destination": "/roster/",
+      "permanent": true
+    },
+    {
+      "source": "/talents/ethan-hazard",
+      "destination": "/talents/ethan.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/ethan-hazard/",
+      "destination": "/talents/ethan.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/ethan-hazard/index.html",
+      "destination": "/talents/ethan.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/amandine",
+      "destination": "/talents/amandine.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/amandine/",
+      "destination": "/talents/amandine.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/amandine/index.html",
+      "destination": "/talents/amandine.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/gael-monfils",
+      "destination": "/talents/gael.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/gael-monfils/",
+      "destination": "/talents/gael.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/gael-monfils/index.html",
+      "destination": "/talents/gael.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/pablo-brimeux",
+      "destination": "/talents/pablo.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/pablo-brimeux/",
+      "destination": "/talents/pablo.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/pablo-brimeux/index.html",
+      "destination": "/talents/pablo.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/lola-lachere",
+      "destination": "/talents/lola.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/lola-lachere/",
+      "destination": "/talents/lola.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/lola-lachere/index.html",
+      "destination": "/talents/lola.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/sharl",
+      "destination": "/roster/",
+      "permanent": true
+    },
+    {
+      "source": "/talents/sharl/",
+      "destination": "/roster/",
+      "permanent": true
+    },
+    {
+      "source": "/talents/sharl/index.html",
+      "destination": "/roster/",
+      "permanent": true
+    },
+    {
+      "source": "/talents/aimie-perino",
+      "destination": "/talents/aimie.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/aimie-perino/",
+      "destination": "/talents/aimie.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/aimie-perino/index.html",
+      "destination": "/talents/aimie.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/larzize-matteo",
+      "destination": "/talents/matteo.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/larzize-matteo/",
+      "destination": "/talents/matteo.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/larzize-matteo/index.html",
+      "destination": "/talents/matteo.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/bachelot",
+      "destination": "/roster/",
+      "permanent": true
+    },
+    {
+      "source": "/talents/bachelot/",
+      "destination": "/roster/",
+      "permanent": true
+    },
+    {
+      "source": "/talents/bachelot/index.html",
+      "destination": "/roster/",
+      "permanent": true
+    },
+    {
+      "source": "/talents/xela",
+      "destination": "/talents/xela.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/xela/",
+      "destination": "/talents/xela.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/xela/index.html",
+      "destination": "/talents/xela.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/perle",
+      "destination": "/talents/perle.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/perle/",
+      "destination": "/talents/perle.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/perle/index.html",
+      "destination": "/talents/perle.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/vincent-lvv",
+      "destination": "/talents/vincent.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/vincent-lvv/",
+      "destination": "/talents/vincent.html",
+      "permanent": true
+    },
+    {
+      "source": "/talents/vincent-lvv/index.html",
+      "destination": "/talents/vincent.html",
+      "permanent": true
+    },
+    {
+      "source": "/cases.html",
+      "destination": "/campagnes/",
+      "permanent": true
+    },
+    {
       "source": "/:file(.*\\.(?:mp4|glb))",
       "destination": "https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/:file",
       "permanent": false

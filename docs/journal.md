@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site, en attente de validation par Maxime, rien sur main). Sauvegarde préalable de main sur sauvegarde/ancien-site-2026-12-09. Ajout du site préparé le 08/12 (accueil, pole/, roster/, talents/*.html, campagnes/, carnet/, expertises/, images). Data du dépôt conservée : api/, docs/, tests/, media/, anciens talents/<slug>/, mentions légales et confidentialité du dépôt (dossier legal/ du nouveau site non repris), logo-hiving.png blanc gardé (logo bleu du nouveau site ajouté sous logo-hiving-bleu.png). Brief de l'accueil branché sur /api/contact (mailto proposé si l'envoi échoue), newsletter du carnet sur /api/newsletter. Bandeau cookies provisoire retiré (le site ne dépose aucun cookie de mesure). Balises canonical, Open Graph et favicon ajoutées sur les 50 pages. Redirections 301 des anciennes pages (agence-*, talents/, cases.html, fiches talents) dans vercel.json. Sitemap, docs/urls.md et liens de llms.txt à jour. Vidéos des campagnes hors Git, à envoyer sur Vercel Blob sous hiving-me/campagnes/media/.
+
 - 2026-12-07 · Maxime (avec Claude) · Formulaires (api/_mail.js) : les espaces du mot de passe d'application Google (SMTP_PASS, affiché par groupes de 4 lettres) sont retirés avant l'envoi. Variables SMTP_USER / SMTP_PASS prévues en variables partagées de l'équipe Vercel, reliées aux 3 sites.
 
 - 2026-12-07 · Maxime (avec Claude) · Lien SËNSE du pied de page (23 pages) : paramètres utm retirés, lien propre vers https://www.sense.contact/ (aucun outil de mesure ne lit les utm sur sense.contact ; un lien propre compte mieux pour le référencement de SËNSE).
