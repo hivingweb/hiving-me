@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Icône d’onglet : ajout de « ?v=2 » à l’adresse des icônes dans toutes les pages, pour que les navigateurs rechargent le nouveau symbole au lieu de garder l’ancien « h » en mémoire (le site demande un cache de 30 jours sur ces fichiers).
+
 - 2026-12-09 · Victor (avec Claude) · Image de couverture pour le partage des liens (WhatsApp, iMessage, LinkedIn), sur le modèle de celle de Hiving Food : media/og-hiving-v2.jpg, 1200 × 630, fond blanc, logo, six talents en rangée (Amandine, Gaël, Xela, Qistoh, Pablo, Dorian), les logos des trois pôles, « On développe les créateurs qui façonnent la culture. ». Elle remplace la photo du rooftop sur les 63 pages qui l'utilisaient (og:image et twitter:image). Les pages qui ont leur propre image ne changent pas.
 
 - 2026-12-09 · Victor (avec Claude) · Accueil, carrousel des projets : les 5 campagnes Hiving avec un talent du roster (GQ, BOSS, Deezer, CeraVe, adidas Vibes) y sont toujours, complétées par 7 campagnes Food tirées au hasard, le tout mélangé à chaque visite. Le tirage précédent pouvait ne sortir que du Food.
