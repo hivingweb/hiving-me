@@ -49,10 +49,8 @@ Pages `campagnes/*.html` (branche modif/nouveau-site). À envoyer à la main par
 
 | Taille | Chemin | Adresse Blob attendue |
 |---|---|---|
-| 3.4 Mo | `campagnes/media/boss-amandine-hd.mp4` | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/campagnes/media/boss-amandine-hd.mp4 |
 | 14.0 Mo | `campagnes/media/cerave-shana-hd.mp4` | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/campagnes/media/cerave-shana-hd.mp4 |
 | 11.1 Mo | `campagnes/media/deezer-amandine-hd.mp4` | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/campagnes/media/deezer-amandine-hd.mp4 |
-| 6.3 Mo | `campagnes/media/gael-friends-hd.mp4` | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/campagnes/media/gael-friends-hd.mp4 |
 | 7.2 Mo | `campagnes/media/hugoch-ceruti-hd.mp4` | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/campagnes/media/hugoch-ceruti-hd.mp4 |
 | 8.7 Mo | `campagnes/media/leamo-hugoch-hd.mp4` | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/campagnes/media/leamo-hugoch-hd.mp4 |
 | 3.8 Mo | `campagnes/media/mayer-dg-hd.mp4` | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/campagnes/media/mayer-dg-hd.mp4 |

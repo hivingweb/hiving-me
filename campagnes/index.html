@@ -175,18 +175,12 @@ a{color:inherit;text-decoration:none}button{font-family:inherit}
 <div class="fiche" id="fiche" aria-hidden="true"><div class="fc" role="dialog" aria-modal="true" aria-labelledby="fT"><button class="x" id="fx" aria-label="Fermer">×</button><div class="ph"><img id="fI" alt=""></div><div class="tx"><div class="sec-tags" id="fG"></div><h3 id="fT"></h3><div class="who" id="fW"></div><dl id="fD"></dl><div class="kpi" id="fK"></div><div class="acts"><a class="pill lime" href="/#brief">UNE CAMPAGNE COMME ÇA →</a><a class="pill" href="../roster/index.html">VOIR LE ROSTER</a></div></div></div></div>
 <script>
 var C=[
- {u:'gael-and-friends-roland-garros.html',img:'media/gf-gael-rire.webp',pos:'62% 30%',br:'Gaël & Friends',lt:'ROLAND-GARROS',t:'Gaël Monfils',tk:'gael',ty:'ÉVÉNEMENT',p:'sport',k:'15 000 personnes réunies'},
  {u:'gq-stella-artois.html',img:'media/gq-gael.webp',pos:'50% 25%',br:'GQ × Stella Artois',lt:'SOIRÉE',t:'Gaël Monfils',tk:'gael',ty:'ÉVÉNEMENT',p:'sport'},
- {u:'boss-amandine.html',img:'media/boss-amandine-poster.jpg',pos:'50% 30%',br:'BOSS',lt:'PARFUM',t:'Amandine',tk:'amandine',ty:'FILM',p:'lifestyle'},
  {u:'deezer-amandine.html',img:'media/deezer-amandine-mix.webp',pos:'50% 30%',br:'Deezer',lt:'MUSIQUE',t:'Amandine',tk:'amandine',ty:'FILM',p:'lifestyle'},
  {u:'cerave-shana.html',img:'media/cerave-shana-poster.jpg',pos:'50% 30%',br:'CeraVe',lt:'SOIN',t:'Shana',tk:'shana',ty:'FILM',p:'lifestyle'},
  {u:'dolce-gabbana-mayer.html',img:'media/mayer-dg-cover.webp',pos:'50% 55%',br:'Dolce & Gabbana',lt:'PARFUM',t:'Mayer',tk:'',ty:'FILM',p:'lifestyle'},
  {u:'leamo-hugoch.html',img:'media/leamo-cover.webp',pos:'50% 40%',br:'Leamo',lt:'BOISSON',t:'Hugoch',tk:'',ty:'FILM',p:'lifestyle'},
  {u:'cerruti-hugoch.html',img:'media/hugoch-ceruti-poster.jpg',pos:'50% 30%',br:'Cerruti 1881',lt:'PARFUM',t:'Hugoch',tk:'',ty:'FILM',p:'lifestyle'},
- {img:'../pj/dorian-krups-12-opt.webp',pos:'50% 30%',br:'Krups',logo:'../pj/krups-logo-white.svg',t:'Dorian',tk:'dorian',ty:'ÉVÉNEMENT',p:'food',
-  b:'Faire vivre la marque Krups le temps d’une soirée.',i:'Dorian aux commandes d’un dessert géant, servi en direct devant les invités, avec des contenus tournés sur place.'},
- {img:'../pj/qistoh-captain-opt.webp',pos:'50% 40%',br:'Captain Morgan',logo:'../pj/cm-logo-0.webp',t:'Qistoh',tk:'qistoh',ty:'RECETTE, REEL',p:'food',
-  b:'Installer Captain Morgan dans une recette qui donne envie.',i:'Une recette signée Qistoh, pensée pour Instagram, avec le produit au cœur du plat.'},
  {u:'https://www.hivingfood.fr/campagnes/drice-tui.html',img:'food/drice-tui.webp',pos:'50% 35%',br:'TUI',lt:'VOYAGE',t:'Dricecook',tk:'drice',ty:'FOOD',p:'food'},
  {u:'https://www.hivingfood.fr/campagnes/chester-ninja.html',img:'food/chester-ninja.webp',pos:'50% 35%',br:'Ninja',lt:'PRODUIT',t:'Chester Foodies',tk:'chester',ty:'FOOD',p:'food'},
  {u:'https://www.hivingfood.fr/campagnes/flo-shayz.html',img:'food/flo-shayz.webp',pos:'50% 35%',br:'Shay’z',lt:'RECETTE',t:'By Flo',tk:'flo',ty:'FOOD',p:'food'},
@@ -218,7 +212,7 @@ var C=[
 var TY=['TOUTES'];C.forEach(function(c){if(TY.indexOf(c.ty)<0)TY.push(c.ty)});
 document.getElementById('flt').innerHTML=TY.map(function(t,i){return '<button class="'+(i?'':'on')+'" data-t="'+t+'">'+t+'</button>'}).join('');
 function pad(i){return (i<9?'0':'')+(i+1)}
-document.getElementById('wall').innerHTML=C.map(function(c,i){return '<a class="cp" href="'+(c.u||'#')+'" data-i="'+i+'" data-t="'+c.ty+'"><img class="ph" src="'+c.img+'" style="object-position:'+c.pos+'" alt="'+c.br+' avec '+c.t+'" loading="lazy"><span class="no">N°'+pad(i)+'</span>'+(c.logo?'<img class="lo" src="'+c.logo+'" alt="">':'<span class="lt">'+c.lt+'</span>')+'<div class="in"><span class="ty">'+c.ty+'</span><h3>'+c.br+'</h3><span class="who">'+(c.tk?'<img src="../roster/m/'+c.tk+'.webp" alt="">':'')+'avec '+c.t+'</span>'+(c.k?'<span class="k">'+c.k+'</span>':'')+'</div><span class="op" aria-hidden="true">↗</span></a>'}).join('');
+document.getElementById('wall').innerHTML=C.map(function(c,i){return '<a class="cp" href="'+(c.u||'#')+'" data-i="'+i+'" data-t="'+c.ty+'"><img class="ph" src="'+c.img+'" style="object-position:'+c.pos+'" alt="'+c.br+' avec '+c.t+'" loading="lazy">'+(c.logo?'<img class="lo" src="'+c.logo+'" alt="">':'<span class="lt">'+c.lt+'</span>')+'<div class="in"><span class="ty">'+c.ty+'</span><h3>'+c.br+'</h3><span class="who">'+(c.tk?'<img src="../roster/m/'+c.tk+'.webp" alt="">':'')+'avec '+c.t+'</span>'+(c.k?'<span class="k">'+c.k+'</span>':'')+'</div><span class="op" aria-hidden="true">↗</span></a>'}).join('');
 document.getElementById('flt').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(this.children,function(x){x.classList.toggle('on',x===b)});var t=b.dataset.t;document.querySelectorAll('.cp').forEach(function(c){c.classList.toggle('off',!(t==='TOUTES'||c.dataset.t===t))})});
 var F=document.getElementById('fiche');
 document.getElementById('wall').addEventListener('click',function(e){var a=e.target.closest('.cp');if(!a)return;var c=C[+a.dataset.i];if(c.u)return;e.preventDefault();
