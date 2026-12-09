@@ -54,4 +54,5 @@ Pages `campagnes/*.html` (branche modif/nouveau-site). À envoyer à la main par
 | 7.5 Mo | `media/cerruti-hugo.mp4` (dans Blob, vidéo déjà présente) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/cerruti-hugo.mp4 |
 | 8.7 Mo | `media/leamo-hugoch-hd.mp4` (dans Blob) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/leamo-hugoch-hd.mp4 |
 | 3.8 Mo | `media/mayer-dg-hd.mp4` (dans Blob) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/mayer-dg-hd.mp4 |
-| 3.4 Mo | `media/boss-amandine-hd.mp4` (dans Blob) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/boss-amandine-hd.mp4 |
+| 3.4 Mo | `media/boss-amandine-hd.mp4` (dans Blob) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/boss-amandine-hd.mp4 |
+| 59.2 Mo | `media/tommy-noe-hd.mp4` (dans Blob, Noé × Tommy Jeans UGC V3, à envoyer) | https://xy8wkkceax6fodpg.public.blob.vercel-storage.com/hiving-me/media/tommy-noe-hd.mp4 |
