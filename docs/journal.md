@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : espace de 70px ajouté sous la section photos « En images » (GQ, BOSS), qui touchait le bloc « Une campagne comme celle-ci ? ».
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : les 10 pages campagne Hiving refaites sur le modèle exact des pages campagne Hiving Food (lecteur à gauche ; fil, étiquettes, logo, titre, « Avec » le talent, textes, livrables et boutons à droite ; bloc « Une campagne comme celle-ci ? » ; « D'autres campagnes à découvrir » avec précédente, suivante et 4 cartes). Plus de chiffres d'abonnés sur ces pages. Galeries photo de GQ et BOSS gardées.
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : campagnes retirées pour le moment, à revoir plus tard : BforBank, Mon Saint-Lazare, Tommy Jeans (les deux pages). Pages, cartes, sitemap, docs/urls.md, posters et logos qui ne servaient qu'à elles ; liens « D'autres campagnes » remplacés. La vidéo tommy-noe-hd.mp4 n'est donc plus à envoyer pour l'instant.
