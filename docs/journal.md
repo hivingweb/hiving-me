@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : bandeau cookies retiré à la demande de Victor (consent.js supprimé, liens « Gérer mes cookies » et onglet Cookies retirés). Le site ne dépose aucun cookie de mesure, comme le dit la politique de confidentialité. glowup/ et enquete/ remis à l'identique de main.
+
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : mentions légales, politique de confidentialité et page 404 passées au design du nouveau site (en-tête, pied de page, cartes) ; texte légal du dépôt repris mot pour mot, balises SEO conservées. Bandeau cookies identique à hivingfood.fr (consent.js copié du dépôt hivingfood-fr) sur toutes les pages, avec lien « Gérer mes cookies » en pied de page ; identifiants GTM, GA4 et pixel Meta laissés vides, donc aucun outil de mesure chargé tant que Maxime n'a pas donné son accord et les identifiants propres à hiving.me. glowup/ et enquete/ gardent leur design (pages événement), seul le bandeau y est ajouté.
 
 - 2026-12-09 · Victor (avec Claude) · Nouveau site (branche modif/nouveau-site) : carnet sur téléphone, le tampon incliné ne fait plus défiler la page de côté (13 px de trop).
