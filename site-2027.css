@@ -686,3 +686,11 @@ footer img{width:46%;margin:calc(46*var(--p)) 0 -3.2%}
 }
 @media(min-width:801px){.ec.r .s.ro{padding-top:calc(32*var(--p))}}
 @media(max-width:800px){.ec.r .s.ro{padding-top:40px}}
+/* talents : photos à leur taille, le bloc s'arrête juste après elles, même air en haut et en bas */
+@media(min-width:801px){
+.ec.r{min-height:0;height:auto;padding-bottom:calc(36*var(--p))}
+.ec.r .rw{flex:none}
+.ec.r .rl{flex:none}
+.ec.r .cr{height:auto}
+.ec.r .cr figure{flex:none;height:calc(211*var(--p))}
+}
