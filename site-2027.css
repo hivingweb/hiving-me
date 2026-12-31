@@ -674,10 +674,5 @@ footer img{width:46%;margin:calc(46*var(--p)) 0 -3.2%}
 /* le V de Hiving, en dernier carré de la phrase */
 .v_{flex:1;display:grid;place-items:center;background:#C6EE8B}
 .v_ svg{width:44%;height:44%;fill:#00363E;display:block}
-/* trois univers : le titre sur une ligne, et les premières photos montent à côté de lui */
-@media(min-width:801px){
-.ec.u{--ti:calc(4.68vw + 40*var(--p))}
-.ec.u .hd{display:block;padding:0;height:var(--ti);box-sizing:border-box}
-.ec.u h2{white-space:nowrap;font-size:4.25vw;line-height:1.1;margin:0 0 0 -3px;position:relative;top:.42em}
-.ec.u .po:first-child figure{align-self:stretch;margin-top:calc(-1*var(--ti));height:auto;position:relative}
-}
+/* trois univers : le titre sur une ligne */
+@media(min-width:801px){.ec.u h2{white-space:nowrap;font-size:4.25vw;line-height:1.1}}
