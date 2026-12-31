@@ -745,3 +745,39 @@ footer img{width:46%;margin:calc(46*var(--p)) 0 -3.2%}
 .m4 i{width:34px;height:34px;font-size:21px;grid-row:auto}
 .m4 h3{align-self:end}
 }
+/* les cuisines : un écran entier */
+.ec.kz{background:#F1F5F2;padding:calc(36*var(--p)) calc(48*var(--p)) calc(44*var(--p))}
+.kz .hd{display:grid;grid-template-columns:1fr auto;gap:calc(8*var(--p)) calc(40*var(--p));margin-bottom:calc(28*var(--p))}
+.kz .tx{margin:0;max-width:none;width:auto}
+.kz .bt{grid-row:1/3;grid-column:2;align-self:end;margin:0}
+.kg{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:calc(20*var(--p));min-height:calc(480*var(--p))}
+.kg article{position:relative;overflow:hidden}
+.kg figure{position:absolute;inset:0;margin:0;height:auto}
+.kg figure img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.kg article:hover img{transform:scale(1.03)}
+.kg .lk{position:absolute;inset:0;z-index:2}
+.kt{position:absolute;left:0;bottom:0;background:#fff;padding:calc(20*var(--p)) calc(28*var(--p)) calc(22*var(--p))}
+.kt h3{margin:0;font-size:calc(46*var(--p));line-height:1.05;letter-spacing:-.06em}
+.kt p{margin:calc(6*var(--p)) 0 0;color:#5A6383;font-size:max(14px,calc(18*var(--p)));line-height:1.45}
+.kp{position:absolute;right:0;bottom:0;background:#C6EE8B;color:#00363E;font-weight:800;letter-spacing:-.04em;white-space:nowrap;font-size:calc(30*var(--p));line-height:1.3;padding:calc(12*var(--p)) calc(20*var(--p))}
+@media(min-width:801px){.kz h2{white-space:nowrap;font-size:4.25vw;line-height:1.1}}
+@media(min-width:801px) and (max-width:1100px){.kp{bottom:auto;top:0}}
+@media(prefers-reduced-motion:reduce){.kg figure img{transition:none}}
+@media(max-width:800px){
+.ec.kz{padding:64px 0 0;min-height:0}
+.kz .hd{display:block;padding:0 20px;margin-bottom:30px}
+.kz .tx{margin-top:14px}
+.kz .bt{margin-top:22px}
+.kg{display:block;min-height:0}
+.kg article{height:400px}
+.kt{padding:14px 20px 16px;right:0}
+.kt h3{font-size:30px}
+.kp{bottom:auto;top:0;font-size:20px;padding:8px 14px}
+}
+@media(max-width:800px){
+.kz .bt{padding:0 22px 0 24px}
+.kg article{height:auto}
+.kg figure{position:relative;inset:auto;height:auto;aspect-ratio:4/3;overflow:hidden}
+.kg .kt{position:static;padding:14px 20px 22px}
+}
+@media(max-width:400px){.kz h2{font-size:11.2vw}}
