@@ -914,3 +914,14 @@ h2{font-size:calc(64*var(--p))}
 @media(min-width:801px) and (max-width:1200px){.kbs{grid-template-columns:1fr 1fr}.kb{height:260px}.kb h2{font-size:24px}.kbs.court .kb:nth-child(n+15){display:none}}
 @media(max-width:800px){.kbs{grid-template-columns:1fr;gap:12px;padding:0 20px 24px}.kb{height:206px;grid-template-columns:42% minmax(0,1fr)}.kb figcaption{padding:16px 14px 16px 16px}.kb h2{font-size:23px}.kb p{font-size:15px;margin-top:8px}.kb small{font-size:14px;padding-right:36px}.kb .rd{right:10px;bottom:10px}.kbs.court .kb:nth-child(n+11){display:none}.kbp{padding-bottom:48px}}
 @media(max-width:380px){.kc button{padding:12px 11px}.kc button>span{font-size:13.5px}.rd{width:28px;height:28px;right:7px;top:7px}}
+
+/* une couleur franche par pôle : lifestyle lime, sport pétrole, food vert pâle ; le bloc choisi est entouré et coché */
+.kc button,.kc .on{background:#F1F5F2}
+.kc .k-lifestyle,.kc .k-lifestyle.on,.kb-lifestyle{background:#C6EE8B}
+.kc .k-sport,.kc .k-sport.on{background:#00363E}
+.kc .k-food,.kc .k-food.on{background:#DCE7E0}
+.kc .k-sport.on img,.kc .k-sport:hover img{filter:brightness(0) invert(1)}
+.kc .k-sport>span,.kc .k-sport.on>span,.kc .k-sport:hover>span{color:#fff}
+.kc .on{box-shadow:0 0 0 3px #fff,0 0 0 6px #00363E}
+.kc .k-sport.on .rd{background:#C6EE8B;color:#00363E}
+@media(hover:hover){.kc button:not(.on):hover{background:#F1F5F2;box-shadow:0 0 0 3px #fff,0 0 0 5px #00363E}.kc .k-lifestyle:not(.on):hover{background:#C6EE8B}.kc .k-sport:not(.on):hover{background:#00363E}.kc .k-food:not(.on):hover{background:#DCE7E0}.kb-lifestyle:hover .rd{background:#00363E;color:#fff}}
