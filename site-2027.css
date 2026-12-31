@@ -243,6 +243,7 @@ figcaption{z-index:2;pointer-events:none}
 .cr figure>img{height:100%;margin:0;opacity:1}
 .esp{margin-top:calc(110*var(--p))}
 .mi{object-fit:cover}
+.tl_,.hc .mi.tl_{display:none}
 .vm{transition:background .2s}
 .vm .cv{transition:transform .2s}
 .vm:hover .cv{transform:translateX(5px)}
@@ -487,7 +488,12 @@ body.mn_{overflow:hidden}
 .solo{grid-template-columns:1fr;padding:70px 20px 0;gap:24px}
 .solo p{font-size:18px}
 .esp{margin-top:20px}
-.hc.mn h2{font-size:min(13.4vw,60px)}
+.hc.mn h2{font-size:min(12.8vw,60px)!important}
+.hc.mn h2 .mi:not(.tl_){display:none}
+.hc.mn h2 .mi.tl_{display:inline-block}
+br.tl_{display:inline}
+.od_{display:none}
+.hr .bt:not(.w){padding:0 18px 0 20px}
 .hr .bt.w{padding:0 4px;gap:9px}
 .bs .bt{font-size:15px;padding:0 18px 0 20px}
 .ok_ h3{font-size:34px}
