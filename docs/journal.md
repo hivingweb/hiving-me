@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2026-12-31 · Victor (avec Claude) · Refonte 2027, sur la branche d’essai modif/site-2027, PAS en ligne. Accueil, Talents, Campagnes et les 28 pages talents sur la nouvelle direction artistique (style partagé site-2027.css, comportements site-2027.js, Poppins hébergée dans /fonts, images dans /media/2027). Adresses, titres, descriptions et formulaire de brief inchangés. Les pages de campagne, le carnet, les expertises et les pôles gardent l’ancien style. Sauvegarde du site actuel, sauvegarde/ancien-site-2026-12-31.
+
 - 2026-12-09 · Victor (avec Claude) · Pages campagne : le halo vert du décor ne passe plus par-dessus la bande sombre « Une campagne comme celle-ci ? » (la bande est maintenant au-dessus du décor).
 
 - 2026-12-09 · Victor (avec Claude) · Icône d’onglet : ajout de « ?v=2 » à l’adresse des icônes dans toutes les pages, pour que les navigateurs rechargent le nouveau symbole au lieu de garder l’ancien « h » en mémoire (le site demande un cache de 30 jours sur ces fichiers).
