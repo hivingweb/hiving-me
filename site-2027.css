@@ -662,12 +662,12 @@ footer img{width:46%;margin:calc(46*var(--p)) 0 -3.2%}
 @keyframes relais{0%,42%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.ph_ img+img{animation:none;opacity:0}}
 @media(min-width:801px){
-.hc.mn{min-height:0;padding:calc(84*var(--p)) calc(48*var(--p))}
-.hc.mn h2{width:100%;font-size:min(calc(102*var(--p)),5.86vw);letter-spacing:-.07em;line-height:1;margin:0 0 0 -3px}
-.ln{display:flex;align-items:center;gap:.17em;height:1.16em;white-space:nowrap}
-.ln .ph_{flex:var(--n) 1 0;height:.92em;min-width:0;margin-top:.1em}
+.hc.mn{min-height:0;padding:calc(76*var(--p)) calc(48*var(--p))}
+.hc.mn h2{width:100%;font-size:6.12vw;letter-spacing:-.07em;line-height:1;margin:0 0 0 -3px}
+.ln{display:flex;align-items:center;justify-content:space-between;gap:.12em;height:1.16em;white-space:nowrap}
+.ln .ph_{flex:none;width:calc(var(--n)*.94em);height:.94em;margin-top:.2em}
 }
 @media(max-width:800px){
 .ln .ph_{display:none}
-.ln .ph_.fin{display:inline-flex;width:1em;height:.84em;vertical-align:-.08em;margin-left:.1em}
+.ln .ph_.fin{display:inline-flex;width:1.8em;height:.9em;vertical-align:-.15em;margin-left:.1em}
 }
