@@ -21,10 +21,13 @@ function ranger(){if(!mo)return;var v=tuiles.filter(function(f){return !f.hidden
  var n=tel?2:Math.max(1,Math.min(6,v.length)),c=[],h=[];mo.textContent='';mo.dataset.n=n;
  for(var i=0;i<n;i++){c.push(mo.appendChild(document.createElement('div')));h.push(0)}
  v.forEach(function(f){var k=h.indexOf(Math.min.apply(0,h));c[k].appendChild(f);h[k]+=+f.dataset.h})}
+/* page campagnes : le bouton qui montre toutes les cartes */
+var kbs=$('.kbs'),kbp=$('.kbp');function tout(){if(kbs)kbs.classList.remove('court');if(kbp)kbp.hidden=true}
+if(kbp)kbp.addEventListener('click',function(){var n=$$('figure',kbs).filter(function(g){return !g.offsetHeight})[0];tout();if(n)$('.lk',n).focus({preventScroll:true})});
 if(fl)fl.addEventListener('click',function(e){var x=e.target.closest('button');if(!x)return;
  $$('button',fl).forEach(function(y){y.classList.toggle('on',y===x);y.setAttribute('aria-pressed',y===x)});
- var f=x.dataset.f,n=0;(mo?tuiles:$$('.tg figure')).forEach(function(g){g.hidden=!(f==='tout'||(' '+g.dataset.f+' ').indexOf(' '+f+' ')>=0);if(!g.hidden)n++});
- ranger();var c=$('#compte');if(c)c.textContent=n+(mo?' campagnes':' talents');var u=$('.un');if(u)u.hidden=!(f==='tout'||f==='sport'||f==='evenement')});
+ var f=x.dataset.f,n=0;(mo?tuiles:$$('.tg figure,.kbs figure')).forEach(function(g){g.hidden=!(f==='tout'||(' '+g.dataset.f+' ').indexOf(' '+f+' ')>=0);if(!g.hidden)n++});
+ ranger();tout();var c=$('#compte');if(c)c.textContent=n+(mo||kbs?' campagnes':' talents');var u=$('.un');if(u)u.hidden=!(f==='tout'||f==='sport'||f==='evenement')});
 if(mo){ranger();matchMedia('(max-width:800px)').addEventListener('change',ranger)}
 
 /* casting */
