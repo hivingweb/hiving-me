@@ -819,3 +819,21 @@ h2{font-size:calc(64*var(--p))}
 .br.grd .bph img{position:absolute;inset:0}
 }
 @media(max-width:800px){.br.grd .bph{margin-top:26px;aspect-ratio:3/2}}
+/* pages talents : une couleur par bloc */
+.solo.pe,.ab.pe{background:#00363E;color:#fff}
+.pe h2,.pe p b{color:#fff}
+.pe p{color:#c9d8d6}
+.ab.vg{background:#DCE7E0}
+.ab.vg p{color:#3f4d63}
+.ab.vg p b{color:#00363E}
+@media(max-width:800px){.dk_{display:none}}
+@media(min-width:801px){
+.br.tb h2{font-size:4vw}
+.s.au h2{white-space:nowrap;font-size:4.25vw;line-height:1.1}
+.s.au{padding-top:calc(48*var(--p));padding-bottom:calc(26*var(--p))}
+.solo.pe{padding:calc(76*var(--p)) calc(48*var(--p))}
+}
+.pe figcaption b{color:#00363E}
+@media(max-width:800px){.solo.pe{padding-bottom:64px}}
+@media(max-width:800px){.ab.esp.pe{margin:0;padding-top:0;padding-bottom:0}}
+.pe figcaption,.pe figcaption i{color:#00363E}
