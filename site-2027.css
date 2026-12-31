@@ -654,3 +654,19 @@ footer img{width:46%;margin:calc(46*var(--p)) 0 -3.2%}
 @media(min-width:801px){.u .po{flex:1 1 0}.u .pt{padding-right:calc(30*var(--p))}.tt{min-width:0}}
 @media(min-width:801px) and (max-width:1000px){.t1{grid-template-columns:calc(560*var(--p)) calc(176*var(--p)) 1fr}.tt{padding:0 20px 0 28px}.tt h1.l{font-size:calc(66*var(--p))}.bs .bt{font-size:14px;padding:0 16px}}
 @media(max-width:800px){.br .fo{margin:0 14px;padding:24px 18px}.br{padding-bottom:36px}.d2 label:first-child{margin-top:18px}}
+/* la grande phrase : les photos comblent chaque ligne jusqu'au bord, et deux talents se relaient par case */
+.ph_{display:flex}
+.ph_>span{position:relative;flex:1;overflow:hidden;background:#1b4a51}
+.ph_ img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph_ img+img{animation:relais 12s ease-in-out infinite;animation-delay:calc(var(--d)*.7s - 1s)}
+@keyframes relais{0%,42%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.ph_ img+img{animation:none;opacity:0}}
+@media(min-width:801px){
+.hc.mn h2{width:100%;font-size:min(calc(156*var(--p)),8.9vw);letter-spacing:-.07em;line-height:1;margin:0 0 0 -4px}
+.ln{display:flex;align-items:center;gap:calc(26*var(--p));height:calc(236*var(--p));white-space:nowrap}
+.ln .ph_{flex:1;height:calc(196*var(--p));min-width:0}
+}
+@media(max-width:800px){
+.ln .ph_{display:none}
+.ln:last-child .ph_{display:inline-flex;width:1em;height:.84em;vertical-align:-.08em;margin-left:.1em}
+}
