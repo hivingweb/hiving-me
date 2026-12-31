@@ -671,3 +671,6 @@ footer img{width:46%;margin:calc(46*var(--p)) 0 -3.2%}
 .ln .ph_{display:none}
 .ln .ph_.fin{display:inline-flex;width:1.8em;height:.9em;vertical-align:-.15em;margin-left:.1em}
 }
+/* le V de Hiving, en dernier carré de la phrase */
+.v_{flex:1;display:grid;place-items:center;background:#C6EE8B}
+.v_ svg{width:66%;height:66%;fill:#00363E;display:block}
