@@ -12,20 +12,20 @@ var b=$('.burg'),m=$('.mnu');
 if(b){var bas=function(o){m.hidden=!o;document.body.classList.toggle('mn_',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')};
 b.addEventListener('click',function(){bas(m.hidden)});m.addEventListener('click',function(e){if(e.target.closest('a'))bas(false)});
 addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){bas(false);b.focus()}});
-matchMedia('(min-width:701px)').addEventListener('change',function(e){if(e.matches)bas(false)})}
+matchMedia('(min-width:801px)').addEventListener('change',function(e){if(e.matches)bas(false)})}
 
 /* tris */
 var fl=$('.fl'),mo=$('.mo');
 var tuiles=mo?$$('figure',mo).sort(function(a,z){return a.dataset.i-z.dataset.i}):[];
-function ranger(){if(!mo)return;var v=tuiles.filter(function(f){return !f.hidden}),tel=matchMedia('(max-width:700px)').matches;
- var n=tel?2:Math.max(1,Math.min(4,v.length)),c=[],h=[];mo.textContent='';mo.dataset.n=n;
+function ranger(){if(!mo)return;var v=tuiles.filter(function(f){return !f.hidden}),tel=matchMedia('(max-width:800px)').matches;
+ var n=tel?2:Math.max(1,Math.min(6,v.length)),c=[],h=[];mo.textContent='';mo.dataset.n=n;
  for(var i=0;i<n;i++){c.push(mo.appendChild(document.createElement('div')));h.push(0)}
  v.forEach(function(f){var k=h.indexOf(Math.min.apply(0,h));c[k].appendChild(f);h[k]+=+f.dataset.h})}
 if(fl)fl.addEventListener('click',function(e){var x=e.target.closest('button');if(!x)return;
  $$('button',fl).forEach(function(y){y.classList.toggle('on',y===x);y.setAttribute('aria-pressed',y===x)});
  var f=x.dataset.f,n=0;(mo?tuiles:$$('.tg figure')).forEach(function(g){g.hidden=!(f==='tout'||(' '+g.dataset.f+' ').indexOf(' '+f+' ')>=0);if(!g.hidden)n++});
  ranger();var c=$('#compte');if(c)c.textContent=n+(mo?' campagnes':' talents');var u=$('.un');if(u)u.hidden=!(f==='tout'||f==='sport'||f==='evenement')});
-if(mo){ranger();matchMedia('(max-width:700px)').addEventListener('change',ranger)}
+if(mo){ranger();matchMedia('(max-width:800px)').addEventListener('change',ranger)}
 
 /* casting */
 var bar=$('.bar');
