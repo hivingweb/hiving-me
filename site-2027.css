@@ -837,3 +837,24 @@ h2{font-size:calc(64*var(--p))}
 @media(max-width:800px){.solo.pe{padding-bottom:64px}}
 @media(max-width:800px){.ab.esp.pe{margin:0;padding-top:0;padding-bottom:0}}
 .pe figcaption,.pe figcaption i{color:#00363E}
+
+/* page talents : le catalogue, 28 photos de la même taille */
+.tg.ct{grid-template-columns:repeat(7,1fr);grid-auto-rows:auto;grid-auto-flow:row;gap:calc(26*var(--p)) calc(16*var(--p));padding:calc(6*var(--p)) calc(48*var(--p)) calc(72*var(--p))}
+.ct figure{position:relative;overflow:visible;margin:0;min-width:0;height:auto;background:none;outline:0}
+.ct figure[hidden]{display:none}
+.ct .ph{aspect-ratio:9/10;overflow:hidden;position:relative}
+.ct .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.ct figcaption{position:static;display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 6px;padding:calc(10*var(--p)) 0 0;margin:0;background:none;color:#00363E}
+.ct figcaption b{background:none;padding:0;margin:0;font-size:max(15px,calc(20*var(--p)));letter-spacing:-.055em;line-height:1.2;white-space:nowrap}
+.ct .nb{background:#C6EE8B;font-weight:700;font-size:max(12px,calc(14.5*var(--p)));letter-spacing:-.03em;line-height:1;padding:4px 6px;white-space:nowrap}
+.ct small{grid-column:1/-1;font-size:max(13px,calc(15*var(--p)));color:#5A6383;line-height:1.3}
+.ct .ad{right:calc(9*var(--p));top:calc(9*var(--p))}
+.ct .sl .ph{box-shadow:0 0 0 4px #C6EE8B}
+@media(hover:hover){.ct figure:hover .ph img{transform:scale(1.04)}}
+.ct .lk:focus-visible{outline:3px solid #00363E;outline-offset:3px}
+@media(min-width:801px) and (max-width:1200px){.tg.ct{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:800px){.tg.ct{grid-template-columns:1fr 1fr;gap:24px 12px;padding:4px 20px 56px}.ct .ph{aspect-ratio:1}.ct figcaption{padding-top:9px}.ct figcaption b{font-size:17px}.ct .ad{width:40px;height:40px;right:8px;top:8px}}
+.ct .sl{outline:0;box-shadow:none}
+.ct .sl:before,.ct .sl:after{display:none}
+@media(max-width:800px){.tg.ct{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:370px){.ct figcaption b{font-size:14.5px}.ct figcaption{gap:2px 4px}.ct .nb{font-size:11px;padding:4px}}
