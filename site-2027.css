@@ -266,6 +266,7 @@ figcaption{z-index:2;pointer-events:none}
 .fl button.on{background:#00363E;color:#fff;font-weight:700;border-radius:99px;padding:0 22px}
 .fl button.on img{filter:brightness(0) invert(1)}
 .fl .sep{margin-left:auto}
+@media(max-width:900px){.fl{overflow-x:auto;scrollbar-width:none}}
 .ad{z-index:3;cursor:pointer;padding:0;transition:transform .15s}
 .ad:hover{transform:scale(1.1)}
 .ad .ok{display:none}
