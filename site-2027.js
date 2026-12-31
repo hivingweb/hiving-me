@@ -15,7 +15,7 @@ addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){bas(false
 matchMedia('(min-width:801px)').addEventListener('change',function(e){if(e.matches)bas(false)})}
 
 /* tris */
-var fl=$('.fl'),mo=$('.mo');
+var fl=$('.fl,.kc'),mo=$('.mo');
 var tuiles=mo?$$('figure',mo).sort(function(a,z){return a.dataset.i-z.dataset.i}):[];
 function ranger(){if(!mo)return;var v=tuiles.filter(function(f){return !f.hidden}),tel=matchMedia('(max-width:800px)').matches;
  var n=tel?2:Math.max(1,Math.min(6,v.length)),c=[],h=[];mo.textContent='';mo.dataset.n=n;
