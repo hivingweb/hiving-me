@@ -716,3 +716,10 @@ footer img{width:46%;margin:calc(46*var(--p)) 0 -3.2%}
 @media(max-width:800px){.lg{gap:26px;padding:36px 0 52px}.lt{height:34px;gap:44px;padding-right:44px}.lg i{height:calc(46px*var(--k))}}
 @media(prefers-reduced-motion:reduce){.lt{animation:none}.lr{overflow-x:auto}}
 .lg i.w{-webkit-mask-size:100% auto;mask-size:100% auto}
+/* une seule ligne de marques, calée sur les bords des photos */
+.lt{animation-duration:150s}
+.lr{-webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent);mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent)}
+@media(min-width:801px){
+.lg{padding:calc(34*var(--p)) calc(48*var(--p))}
+.lt{gap:calc(76*var(--p));padding-right:calc(76*var(--p));height:calc(34*var(--p))}
+}
