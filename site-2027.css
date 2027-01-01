@@ -925,3 +925,67 @@ h2{font-size:calc(64*var(--p))}
 .kc .on{box-shadow:0 0 0 3px #fff,0 0 0 6px #00363E}
 .kc .k-sport.on .rd{background:#C6EE8B;color:#00363E}
 @media(hover:hover){.kc button:not(.on):hover{background:#F1F5F2;box-shadow:0 0 0 3px #fff,0 0 0 5px #00363E}.kc .k-lifestyle:not(.on):hover{background:#C6EE8B}.kc .k-sport:not(.on):hover{background:#00363E}.kc .k-food:not(.on):hover{background:#DCE7E0}.kb-lifestyle:hover .rd{background:#00363E;color:#fff}}
+
+/* ===== page d'une campagne : le texte sur la couleur du pôle, la vidéo, puis la mosaïque ===== */
+.zcm{--q:clamp(.7px,min(.0694vw,calc((100svh - var(--hd))/727)),1.35px);display:grid;grid-template-columns:minmax(0,1fr) calc(409*var(--q)) calc(484*var(--q));height:calc(727*var(--q));background:#DCE7E0;color:#00363E;overflow:hidden}
+.zcm-lifestyle{background:#C6EE8B}.zcm-sport{background:#00363E;color:#fff}
+.zca{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:calc(26*var(--q)) calc(30*var(--q)) calc(34*var(--q)) calc(48*var(--p))}
+.zcb{display:inline-flex;gap:8px;align-items:center;font-weight:600;font-size:max(14px,calc(15.5*var(--q)));letter-spacing:-.03em;color:inherit;text-decoration:none}
+.zcb svg{width:13px;transform:rotate(180deg)}
+.zcb:hover{text-decoration:underline;text-underline-offset:4px}
+.zca h1{font-weight:800;font-size:calc(92*var(--q));line-height:1;letter-spacing:-.075em;margin:auto 0 0 -.06em}
+.zca h1.m{font-size:calc(70*var(--q))}.zca h1.l{font-size:calc(58*var(--q))}.zca h1.xl{font-size:calc(58*var(--q));letter-spacing:-.065em}
+.zch{margin:calc(18*var(--q)) 0 0;font-weight:800;font-size:calc(27*var(--q));line-height:1.28;letter-spacing:-.055em;text-wrap:balance}
+.zch mark{background:#C6EE8B;color:#00363E;padding:0 .2em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.zcm-lifestyle .zch mark{background:#fff}
+.zcx{margin:calc(14*var(--q)) 0 calc(24*var(--q))}
+.zcx p{margin:0;font-size:max(14px,calc(16.5*var(--q)));line-height:1.5;letter-spacing:-.01em;color:#2c4a45}
+.zcx p+p{margin-top:.6em}
+.zcm-sport .zcx p{color:#d5e1df}
+.zca .bt{margin-bottom:auto}
+.zcm-sport .zca .bt{background:#C6EE8B;color:#00363E}.zcm-sport .zca .bt .cv{color:#00363E}
+.zcv{position:relative;overflow:hidden;min-height:0}
+.zcv img,.zcg img{width:100%;height:100%;object-fit:cover;display:block}
+.zcv .lk{position:absolute;inset:0}
+.zcv .lk:focus-visible,.zct:focus-visible{outline:4px solid #C6EE8B;outline-offset:-4px}
+.zpj{position:absolute;left:50%;top:50%;width:calc(84*var(--q));height:calc(84*var(--q));transform:translate(-50%,-50%);border-radius:50%;background:#C6EE8B;color:#00363E;display:grid;place-items:center;transition:transform .2s}
+.zpj svg{width:40%;margin-left:5%}
+.zcg{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));min-height:0}
+.zcg>*{position:relative;overflow:hidden;min-width:0;min-height:0}
+.zct{background:#fff;color:#00363E;text-decoration:none;display:block}
+.zct span{position:absolute;white-space:nowrap;left:calc(14*var(--q));bottom:calc(14*var(--q));background:#C6EE8B;font-weight:800;letter-spacing:-.045em;font-size:max(14px,calc(18*var(--q)));line-height:1;padding:.42em .5em}
+.zct i{position:absolute;right:calc(12*var(--q));top:calc(12*var(--q));width:calc(34*var(--q));height:calc(34*var(--q));border-radius:50%;background:#00363E;color:#fff;display:grid;place-items:center}
+.zct i svg{width:42%}
+.zcf{display:flex;flex-direction:column;background:#00363E;color:#fff;padding:calc(18*var(--q))}
+.zcf b{font-weight:800;font-size:calc(21*var(--q));letter-spacing:-.05em;line-height:1.14}
+.zcf small{margin-top:auto;font-size:max(13px,calc(15*var(--q)));color:#c9d8d6}
+.zcm-sport .zcf{background:#C6EE8B;color:#00363E}.zcm-sport .zcf small{color:#2c4a45}
+.zcl{background:#fff;display:grid;place-items:center}
+.zcl span{width:70%;height:44%;background:#00363E;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.zcs{background:#F1F5F2;color:#00363E;padding:calc(50*var(--p)) 0 calc(54*var(--p))}
+.zcs h2{margin:0 0 calc(26*var(--p));padding:0 calc(48*var(--p));font-weight:800;font-size:calc(48*var(--p));line-height:1;letter-spacing:-.065em}
+.zcs .kbs{padding-bottom:0}
+.kb h3{margin:0;font-weight:800;font-size:calc(30*var(--p));line-height:1.05;letter-spacing:-.06em}
+.zcs .kb{display:grid!important}
+@media(hover:hover){.zcv:hover .zpj{transform:translate(-50%,-50%) scale(1.08)}.zct[href]:hover i{background:#C6EE8B;color:#00363E}}
+@media(min-width:801px) and (max-width:1150px){.zcm{--q:clamp(.7px,min(.088vw,calc((100svh - var(--hd))/727)),1px);grid-template-columns:minmax(0,1fr) calc(409*var(--q)) calc(242*var(--q))}.zcg{grid-template-columns:1fr}.zci{display:none}.kb h3{font-size:24px}.zcs h2{font-size:36px}.zcs .kb:nth-child(3){display:none!important}}
+@media(max-width:800px){
+.zcm{--q:1px;display:flex;flex-direction:column;height:auto;background:#fff;color:#00363E;padding-bottom:32px}
+.zca{display:contents}.zca>*{order:3;margin-left:20px;margin-right:20px}
+.zca .zcb{order:0;margin:16px 20px 12px;align-self:flex-start;font-size:15px}
+.zca h1,.zca h1.m,.zca h1.l,.zca h1.xl{order:0;margin:0 20px 0 17px;font-size:min(16.5vw,66px)}
+.zca h1.m{font-size:min(13.4vw,54px)}.zca h1.l{font-size:min(11.8vw,47px)}.zca h1.xl{font-size:min(11.8vw,47px)}
+.zca .zch{order:0;font-size:23px;margin:10px 20px 18px}
+.zcm-lifestyle .zch mark{background:#C6EE8B}
+.zcv{order:1;aspect-ratio:9/14}
+.zcg{order:2;grid-template-columns:1fr 1fr;grid-template-rows:180px}
+.zci,.zcl{display:none}
+.zcm-sport .zcf{background:#00363E;color:#fff}.zcm-sport .zcf small{color:#c9d8d6}
+.zcf b{font-size:19px}
+.zca .zcx{margin:22px 20px 22px}.zcx p,.zcm-sport .zcx p{font-size:17px;color:#5A6383}
+.zca .bt,.zcm-sport .zca .bt{align-self:flex-start;margin-bottom:0;background:#00363E;color:#fff}.zca .bt .cv,.zcm-sport .zca .bt .cv{color:#C6EE8B}
+.zcs{padding:32px 0}.zcs h2{font-size:32px;padding:0 20px;margin-bottom:18px}.zcs .kbs{padding-bottom:0}.kb h3{font-size:23px}
+}
+@media(min-width:375px){.zch mark{white-space:nowrap}}
+@media(max-width:800px){.zct span{font-size:15px;left:12px;bottom:12px}}
+@media(max-width:380px){.zcf{padding:14px}.zcf b{font-size:16.5px}}

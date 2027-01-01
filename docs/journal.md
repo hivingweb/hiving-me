@@ -2,6 +2,8 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2027-01-01 · Victor (avec Claude) · Les 37 pages de campagne passent sur la refonte 2027, toujours sur la branche d’essai modif/site-2027, PAS en ligne. Le texte sur la couleur du pôle, la vidéo, puis une mosaïque (trois images tirées de la vidéo dans /media/2027/c, le talent, le format, le logo de la marque). Adresses, titres, descriptions et textes inchangés.
+
 - 2026-12-31 · Victor (avec Claude) · Refonte 2027, sur la branche d’essai modif/site-2027, PAS en ligne. Accueil, Talents, Campagnes et les 28 pages talents sur la nouvelle direction artistique (style partagé site-2027.css, comportements site-2027.js, Poppins hébergée dans /fonts, images dans /media/2027). Adresses, titres, descriptions et formulaire de brief inchangés. Les pages de campagne, le carnet, les expertises et les pôles gardent l’ancien style. Sauvegarde du site actuel, sauvegarde/ancien-site-2026-12-31.
 
 - 2026-12-09 · Victor (avec Claude) · Pages campagne : le halo vert du décor ne passe plus par-dessus la bande sombre « Une campagne comme celle-ci ? » (la bande est maintenant au-dessus du décor).
