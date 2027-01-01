@@ -2,7 +2,7 @@
 
 Le plus récent en haut : date, qui, quoi.
 
-- 2027-01-01 · Victor (avec Claude) · Site 2027, version d’essai, page introuvable avec le néon Hiving et les photos de la maison, articles du carnet en pleine largeur.
+- 2027-01-01 · Victor (avec Claude) · Site 2027, version d’essai, page introuvable avec le néon Hiving en fond et une bande de liens, articles du carnet en pleine largeur.
 - 2027-01-01 · Victor (avec Claude) · Site 2027, dernières pages sur la version d’essai, expertises, glossaire, carnet, mentions légales, confidentialité et page introuvable. Textes légaux inchangés, adresses inchangées.
 - 2027-01-01 · Victor (avec Claude) · Les pages des pôles lifestyle et sport passent sur la refonte 2027, toujours sur la branche d’essai modif/site-2027, PAS en ligne. Mosaïque des talents reprise de la page 1 du roster 2027. Les pages des pôles et des campagnes sont toutes sur fond blanc, la couleur par pôle ne sert plus que sur les pages où les pôles sont mélangés.
 
