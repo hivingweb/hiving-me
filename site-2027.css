@@ -1100,7 +1100,7 @@ main>.zxn{background:#F1F5F2;padding:calc(20*var(--p)) calc(48*var(--p))}
 .zgb{position:sticky;top:var(--hd);z-index:3;display:flex;justify-content:space-between;align-items:center;gap:20px;background:#00363E;padding:calc(14*var(--p)) calc(48*var(--p))}
 .zgb nav{display:flex;gap:4px}.zgb a{display:grid;place-items:center;width:36px;height:36px;color:#fff;font-weight:800;font-size:17px;text-decoration:none}
 @media(hover:hover){.zgb a:hover{background:#C6EE8B;color:#00363E}}
-.zgb input,.znm input[type=email]{font:600 16px Poppins,sans-serif;letter-spacing:-.02em;color:#00363E;background:#fff;border:0;border-radius:99px;padding:0 20px;height:44px;width:300px;max-width:100%}
+.zgb input{font:600 16px Poppins,sans-serif;letter-spacing:-.02em;color:#00363E;background:#fff;border:0;border-radius:99px;padding:0 20px;height:44px;width:300px;max-width:100%}
 .zgl{background:#fff;color:#00363E}
 .zgl section{display:grid;grid-template-columns:calc(200*var(--p)) minmax(0,1fr);padding:calc(36*var(--p)) calc(48*var(--p));scroll-margin-top:calc(var(--hd) + 66px)}
 .zgl section:nth-of-type(even){background:#F1F5F2}.zgl section[hidden],.zgt article[hidden]{display:none}
@@ -1132,10 +1132,6 @@ main>.zxn{background:#F1F5F2;padding:calc(20*var(--p)) calc(48*var(--p))}
 .zna p{margin:calc(10*var(--p)) calc(22*var(--p)) calc(16*var(--p));font-size:max(15px,calc(17.5*var(--p)));line-height:1.45;letter-spacing:-.01em;color:#3c4f55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .zna small{margin:auto calc(22*var(--p)) 0;font-size:max(13px,calc(15.5*var(--p)));color:#5A6383}
 @media(hover:hover){.zna:hover img,.znu:hover img{transform:scale(1.03)}}
-.znm{display:grid;grid-template-columns:1fr 1fr;gap:calc(60*var(--p));align-items:center;background:#00363E;color:#fff;padding:calc(50*var(--p)) calc(48*var(--p))}
-.znm h2{margin:0;font-weight:800;font-size:calc(50*var(--p));line-height:1.05;letter-spacing:-.065em}.znm p{margin:.7em 0 0;font-size:max(15px,calc(19*var(--p)));line-height:1.48;color:#d5e1df}
-.znm form>div{display:flex;gap:8px}.znm form>div[hidden]{display:none}.znm input[type=email]{flex:1;min-width:0;width:auto;height:54px}.znm .bt{background:#C6EE8B;color:#00363E;border:0;cursor:pointer;white-space:nowrap}.znm .bt .cv{color:#00363E}
-.znm .zne{font-size:15px}
 .znh{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);min-height:calc(480*var(--p));background:#fff;color:#00363E}
 .znh>div:first-child{display:flex;flex-direction:column;align-items:flex-start;padding:calc(26*var(--p)) calc(60*var(--p)) calc(40*var(--p)) calc(48*var(--p))}
 .znh .zcb{margin-bottom:auto}.znh span{margin-top:calc(30*var(--p))}
@@ -1167,11 +1163,9 @@ main>.zxn{background:#F1F5F2;padding:calc(20*var(--p)) calc(48*var(--p))}
 .znu{display:block;height:auto}.znu>div:first-child{height:76vw}.znu>div+div{padding:24px 20px 30px}.znu h2{font-size:32px}.znu p{font-size:16.5px}
 .znt,.znz{padding:26px 20px 34px}.znf{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -20px 18px;padding:0 20px}.znf button{flex:none}
 .zng{grid-template-columns:1fr;gap:12px}.zna{padding-bottom:18px}.zna>div{height:52vw}.zna span{margin:-14px 0 0 18px}.zna h2,.zna h4{margin:12px 18px 0;font-size:23px}.zna p{margin:8px 18px 12px;font-size:16px}.zna small{margin:auto 18px 0}
-.znm{display:block;padding:34px 20px}.znm h2{font-size:34px}.znm form{margin-top:20px}
 .znh{display:block}.znh>div:first-child{padding:16px 20px 24px}.znh span{margin-top:18px}.znh h2{font-size:36px;margin:12px 0 0 -2px}.znh p{font-size:17px;margin:12px 0}.znh>div+div{height:76vw}
 .zll{padding:6px 20px 30px}.zll section{display:block;padding:24px 0}.zll h2{margin-bottom:12px}
 }
-@media(max-width:400px){.znm form>div{flex-direction:column}.znm input[type=email]{flex:none}.znm .bt{align-self:flex-start}}
 .znu{height:auto;min-height:calc(500*var(--p));position:relative}.znu>div:first-child{position:relative}.znu>div:first-child img{position:absolute;inset:0}
 @media(min-width:801px) and (max-width:1150px){.zgb a{width:28px}.zgb input{width:210px}.zgb nav{gap:2px}}
 
