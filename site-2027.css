@@ -1212,5 +1212,5 @@ main>.zxn{background:#F1F5F2;padding:calc(20*var(--p)) calc(48*var(--p))}
 @media(hover:hover){.z4g a:hover{background:#C6EE8B}.z4g a:hover span{color:#2c4a45}}
 @media(max-width:800px){.z4g{grid-template-columns:1fr 1fr}.z4g a,.z4g a:first-child{padding:18px 18px 18px 20px}.z4g a:nth-child(odd){border-left:0}.z4g a:nth-child(n+3){border-top:2px solid #DCE7E0}}
 .z4g span{font-weight:500}@media(max-width:800px){.z4g{grid-template-columns:repeat(2,minmax(0,1fr))}.z4g a,.z4g a:first-child{padding:16px 16px 16px 20px}.z4g b{font-size:20px}.z4g span{font-size:14px}}
-@media(min-width:801px){.z4n picture img{object-position:50% 25%}.z4x h1{font-size:calc(74*var(--p))}.z4x p{max-width:19em}}
+@media(min-width:801px){.z4n picture img{object-position:50% 19%}.z4x h1{font-size:calc(74*var(--p))}.z4x p{max-width:19em}}
 @media(min-width:801px) and (max-width:1150px){.z4n{align-items:flex-end}.z4x{padding-bottom:26px;max-width:none}.z4x p{max-width:none;margin:12px 0 16px}}
