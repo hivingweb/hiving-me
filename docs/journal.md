@@ -2,6 +2,7 @@
 
 Le plus récent en haut : date, qui, quoi.
 
+- 2027-01-01 · Victor (avec Claude) · Site 2027, version d’essai, confidentialité mise à jour à la demande de Victor (formulaire de brief, sélection de talents, prestataire d’e-mails, Google Fonts). À faire relire avant la mise en ligne.
 - 2027-01-01 · Victor (avec Claude) · Site 2027, version d’essai, le bloc newsletter du carnet est enlevé, aucune newsletter n’est envoyée.
 - 2027-01-01 · Victor (avec Claude) · Site 2027, version d’essai, page introuvable avec le néon Hiving en fond et une bande de liens, articles du carnet en pleine largeur.
 - 2027-01-01 · Victor (avec Claude) · Site 2027, dernières pages sur la version d’essai, expertises, glossaire, carnet, mentions légales, confidentialité et page introuvable. Textes légaux inchangés, adresses inchangées.
