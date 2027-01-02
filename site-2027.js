@@ -61,10 +61,12 @@ if(f){var q=new URLSearchParams(location.search),tk=q.get('talent'),ms=$('.ms',f
   .catch(function(){go.disabled=false;ms.textContent='Envoi momentanément indisponible, écrivez-nous à ';var a=document.createElement('a');a.href='mailto:contact@hiving.me?subject='+encodeURIComponent(sujet)+'&body='+encodeURIComponent(corps);a.textContent='contact@hiving.me';ms.appendChild(a)})})}
 peindre();
 
-/* vidéos : le lien ouvre le lecteur, et reste un vrai lien vers la page de la campagne */
+/* vidéos : une campagne qui a sa page s'ouvre directement sur sa page, la fenêtre ne sert qu'aux vidéos qui n'ont pas de page */
 var dl=$('#lecteur');
 if(dl&&dl.showModal){var v=$('video',dl);
- document.addEventListener('click',function(e){var a=e.target.closest('a[data-v]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();
+ document.addEventListener('click',function(e){var a=e.target.closest('a[data-v]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;var pg=a.dataset.pg;if(pg&&pg!==location.pathname)return;e.preventDefault();
+  /* sur la page d'une campagne, la vidéo joue dans son cadre, sans fenêtre */
+  if(!pg&&/^\/campagnes\/[^/]+$/.test(location.pathname)&&!/\/index(\.html)?$/.test(location.pathname)){var w=document.createElement('video');w.controls=w.playsInline=true;w.src=a.dataset.v;w.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#00363E;z-index:3';var im=a.parentNode.querySelector('img');if(im)w.poster=im.currentSrc||im.src;var ic=a.parentNode.querySelector('.zpj');if(ic)ic.remove();a.replaceWith(w);var q=w.play();if(q)q.catch(function(){});w.focus();return}
   $('.t_',dl).textContent=a.dataset.b;$('.w_',dl).textContent=a.dataset.w;var p=$('.pg',dl);p.hidden=!a.dataset.pg;p.href=a.dataset.pg||'#';
   v.src=a.dataset.v;dl.showModal();var r=v.play();if(r)r.catch(function(){})});
  dl.addEventListener('close',function(){v.pause();v.removeAttribute('src');v.load()});
